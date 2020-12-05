@@ -1,0 +1,67 @@
+= Motivation für Variable =
+
+In der vorigen Aufgabe [[Dart-Eine-Programmiersprache#ein-formelrechner]] haben wir eine Wiederholung drin: 24*60*60 kommt 2 mal vor. Das machen wir jetzt anders: Wir merken uns das Zwischenergebnis von 24*60*60 und verwenden es zur Berechnung der Jahressekunden:
+<pre>void main() {
+  var day = 24*60*60;
+  var year = day * 365;
+  print('Tag: $day Jahr: $year');
+}
+</pre>
+* Wir definieren eine '''"Variable"''', das ist nichts anderes als ein Platzhalter für einen Wert. Das geschieht mit dem Wort '''var''' und einem Namen, hier "day".
+* der Variablen namens "day" weisen wir einen Wert zu, hier das Ergebnis der Formel 24*60*60: <code>var day = 24*60*60;</code>
+* Jetzt können wir statt der Formel die Variable verwenden, das machen wir bei der Zuweisung an die 2.te Variable: <code>var year = day*365;</code>
+* Wir können also die Variable day einfach in einer Formel verwenden. Der Compiler schaut nach, welchen Wert die Variable day hat und setzt diesen Wert in die Formel <code>day * 365</code> ein.
+* Wir dürfen Variablen auch in einem Text verwenden und zwar mit einem vorausgehenden Dollar '$'. Daher funktioniert die Anweisung <code>print('Tag: $day Jahr: $year');</code>
+
+= Variablentyp =
+
+Wir können den Wert einer Variable ändern:
+<pre>void main() {
+  var day = 24*60*60;
+  var year = day * 365;
+  print('Tag: $day Jahr: $year');
+  year = year + day;
+  print('Schaltjahr: $year');
+}
+</pre>
+* Wir addieren zu year einfach noch einen Tag und weisen das Ergebnis der Variablen year zu.
+* Da die Variable year ja schon existiert, darf kein "var" mehr davor stehen, das ist nur bei der ersten Verwendung, der Definition, notwendig.
+
+Da wir jetzt den Wert ändern können, probieren wir mal aus:
+<pre>void main() {
+  var day = 24*60*60;
+  day = 'Tag';
+}
+</pre>
+Dartpad unterstreicht jetzt <code>'Tag'</code>, was einen Fehler anzeigt: Rechts unten steht die Fehlermeldung:
+
+* A value of type 'String' can't be assigned to a variable of type 'int' - line 7
+* Der Wert des Typs 'String' darf nicht einer Variablen mit Typ 'int' zugewiesen werden - Zeile 7
+
+Wir haben der Variablen day zuerst eine Zahl zugewiesen, nämlich das Ergebnis der Formel 24*60*60.
+Dart ist eine "typisierte" Sprache, d.h. eine Variable darf ihren Datentyp nicht ändern. Das ist höchst sinnvoll, da damit viele
+Fehler schon vom Compiler erkannt werden können und nicht erst zur Laufzeit des Programms gemerkt werden.
+
+Dart kennt unter anderem folgende Datentypen:
+* '''int''': Ganzzahlen, auch negativ
+* '''double''': Kommazahlen
+* '''String''': Texte
+* '''bool''': Wahrheitswerte
+
+<pre>void main() {
+  var number = 33+2;
+  var pi = 3.1415926535;
+  var text = 'number: $number pi: $pi';
+  String text2;
+  print(text);
+  text2 = text + '!';
+  print(text2);
+}
+</pre>
+* Der Compiler erkennt den Typ oft selbstständig: die Formel 33+2 ist die Summe von 2 Ganzzahlen, was wieder eine Ganzzahl ist.
+* Wenn der Typ nicht erkannt werden kann, dann darf nicht "var" bei der Definition der Variablen verwendet werden, sondern der Datentyp: <code>String text2;</code>
+
+'''Hinweis:''' Es ist also ein Unterschied, ob <code>var number = 3;</code> oder <code>var number = 3.0;</code> dasteht.
+Im ersten Fall wird eine Variable mit Datentyp "int", im zweiten Fall mit Datentyp double vereinbart.
+
+Weiter geht es mit Kapitel [[Schleife]].

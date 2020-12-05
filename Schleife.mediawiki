@@ -151,4 +151,20 @@ Es gilt die obige Erklärung der '''while'''-Schleife, nur dass die Bedingung er
 
 Hinweis: Es gibt noch eine weitere for-Schleife, die mit Containerinhalten funktioniert. Diese wird später besprochen.
 
+= Spezielle Anweisungen für Schleifen: break und continue =
+
+Innerhalb einer Schleife (genauer: im Anweisungsblock einer Schleife) gibt es zusätzliche Anweisungen:
+
+== continue ==
+
+Wird im Programmablauf die Anweisung '''continue''' gefunden, wird sofort zur Prüfung der Bedingung "gesprungen", also alle Anweisungen im Schleifenblock danach werden ignoriert. In der gezählten Schleife wird vorher die Fortschaltung ausgeführt.
+
+Beispiele finden sich in anderen Kapiteln, da mit unserem derzeitigen Wissensstand nichts sinnvolles möglich ist.
+
+== break ==
+
+Wird im Programmablauf die Anweisung '''break''' gefunden, wird die Schleife sofort abgebrochen: keine Schleifenprüfung mehr. In der gezählten Schleife wird auch keine Fortschaltung getätigt.
+
+Unser derzeitiger Wissensstand reicht noch nicht für ein sinnvolles Beispiel, folgt später.
+
 Weiter geht es mit Kapitel [[Bedingte Anweisung (if und switch)]].

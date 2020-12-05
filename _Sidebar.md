@@ -3,3 +3,6 @@
 * [[Schleife]]
 * [[Bedingte Anweisung (if und switch)]]
 * [[Funktion]]
+* [[Formel]]
+* [[Container]]
+* [[Klasse]]

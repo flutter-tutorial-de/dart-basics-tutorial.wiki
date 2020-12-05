@@ -24,4 +24,6 @@ Wer Fragen hat, richtet diese an flutter_tutor@hamatoma.de
 * [[Schleife]]
 * [[Bedingte Anweisung (if und switch)]]
 * [[Funktion]]
-
+* [[Formel]]
+* [[Container]]
+* [[Klasse]]

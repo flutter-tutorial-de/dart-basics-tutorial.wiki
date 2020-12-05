@@ -1,0 +1,95 @@
+= Programmiersprache =
+
+Eine Programmiersprache ist eine formale (im Gegensatz zu natürlicher) Sprache, die ein Problem beschreibt, das ein Rechner lösen soll.
+Diese Problembeschreibung ("Programmcode" oder "Programm") wird von einem '''"Compiler"''' gelesen und in eine dem Rechner verständliche Form ("Binärcode") umgesetzt.
+
+Eine Programmiersprache ist also so ausgelegt, dass sowohl Mensch als auch Maschine (mittels Compiler) den Inhalt "verstehen" kann.
+Wegen der Maschinenlesbarkeit leiten sich strikte Regeln ab, die sogenannte '''"Syntax"'''. Der Compiler prüft die Regeln, werden sie nicht
+eingehalten, gibt er einen Fehler aus.
+
+== Formatfreiheit ==
+
+'''Dart''' ist eine formatfreie Sprache, d.h. die Sprachelemente können beliebig auf verschiedene Zeilen verteilt werden bzw. mit Leerzeichen ergänzt werden. Im Gegensatz dazu sind die Einrückungen in Python Teil der Syntax.
+
+Auf der anderen Seite gibt es ein Werkzeug, das ein Dart-Programm auf eine "normierte" Form bringen, das sogenannte "Formatieren".
+Ich rate '''dringenst''' dazu, dieses Werkzeug zu benutzen und nicht Zeit mit eigenem Formatieren zu verschwenden.
+
+= Das erste Programm =
+Für das erste Programm verwenden wir einen Browser mit der Adresse [https://dartpad.dev]. Öffne diese Adresse in einem 2.ten Fenster des Browsers, damit du diese Anleitung und das Dartpad gleichzeitig auf dem Bildschirm siehst.
+
+* klick rechts oben auf "Samples", dann den Eintrag "Hello World"
+
+Es erscheint dann links das Programm:
+<pre>void main() {
+  for (var i = 0; i < 4; i++) {
+    print('hello $i');
+  }
+}
+</pre>
+Das bitte ändern in:
+<pre>void main() {
+  print("Hi");
+}
+</pre>
+Danach auf den Button "Run" klicken. Es erscheint rechts:
+<pre>Hi
+</pre>
+Erklärung:
+* Jedes Dart-Programm muss die Definition einer Funktion main enthalten. 
+* Eine Funktion hat einen Namen, hier "main" und einen "Rumpf", der mit '{' anfängt und mit '}' aufhört.
+* Der genaue Aufbau einer Funktion wird später erklärt.
+* Im Rumpf gibt es "Anweisungen", englisch "statements".
+* Unser Rumpf hat die Anweisung <code>print("Hi");</code>, die dafür sorgt, das das, was zwischen den Klammern '(' und ')' steht, ausgegeben wird.
+* Der Compiler muss Programmcode von Texten unterscheiden können: Texte werden in Anführungszeichen gesetzt, entweder Gänsefüßchen " oder Apostrophe '
+* <code>print("Hi");</code> heißt also: gib den Text "Hi" aus. Wie du siehst, erscheinen die Anführungszeichen nicht in der Ausgabe, sie dienen ja nur dem Compiler als Hinweis, dass "Hi" ein Text ist.
+* Warum sind die Anführungszeichen nötig: Du willst ein komplettes Dartprogramm ausgeben, das kann dann so aussehen:
+<pre>void main() {
+ print("void main { print('Hallo'); }"); 
+}
+</pre>
+Wenn der Text nicht durch die Anführungszeichen geschützt wäre, würde der Compiler zweimal die Funktion main erkennen, was ein Fehler wäre.
+Jetzt wird auch klar, warum sowohl " als auch ' als Textbegrenzer (engl. "delimiter") verwendet werden dürfen: Kommt im Text " vor, verwenden wir ' als Textbegrenzer, kommt der Appostroph ' vor verwenden wir " als Textbegrenzer.
+
+= Ein Formelrechner =
+
+Bitte das vorige Programm ändern in (Markiere den Programmtext mit der Maus, drücke Strg-C (für "copy"), und füge es im Dartpad ein mit Strg-V):
+<pre>void main() {
+  print(3.5*7+4.2*9-3/(32.7-333.1));
+}
+</pre>
+* Immer brav den Button "Run" drücken, dann wird das Programm ausgeführt.
+* Anmerkung: Zahlen werden im Englischen mit Dezimalpunkt statt Dezimalkomma geschrieben, daher steht da 3.5 statt 3,5 usw
+* Das Programm beherrscht die Regel "Mal vor Plus" (auch als "Punkt vor Strich" bekannt) und kann Klammern, also 3/(32.7-33.1)
+* Ergebnis kannst du in einem Taschenrechner überprüfen.
+* Denk dran: die äußeren runden Klammer sind Teil der Syntax von print, dürfen also nicht weggelassen werden.
+
+== Aufgabe ==
+
+Berechne, wieviel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
+<pre>void main() {
+  print('Tag:');
+  print(24*60*60);
+  print('Jahr:');
+  print(24*60*60*365);
+}
+</pre>
+* Wir können also nicht nur eine print-Anweisung geben, sondern auch mehrere hintereinander.
+* Wir geben abwechselnd einen Text und dann eine Zahl aus
+* die print-Anweisung fügt automatisch einen Zeilenwechsel ein.
+
+= Anweisungsblock =
+
+== Syntax ==
+
+{ ''anweisung1'' ''anweisung2'' ... }
+
+* Ein Anweisungsblock ist also eine Folge von Anweisungen, umrahmt von geschweiften Klammern.
+* Die Anweisungen eines Anwendungsblocks werden in der Reihenfolge abgearbeitet, in der sie notiert sind.
+* '''Hinweis:''' die Funktion main hat einen Anweisungsblock
+
+'''Hinweis:''' Ein Anweisungsblock kann auch eine einzelne Anweisung (dann ohne Klammern) sein. 
+Viele Programmierer (und ich auch) befolgen die Konvention, immer die Klammervariante zu benutzen, auch wenn es nur eine Anweisung darin gibt.
+
+Grund: weniger Verwechslungsgefahr, leichte Änderbarkeit.
+
+Weiter gehts mit dem Kapitel [[Variable]]

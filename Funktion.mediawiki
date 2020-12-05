@@ -80,10 +80,34 @@ Kleiner Ausflug: Interpretation der berechneten Tabelle
 
 Im Gegensatz zur Minifunktion hat die allgemeine Funktion einen Anweisungsblock mit beliebig vielen Anweisungen.
 
+Für allgemeine Funktionen gibt es den zusätzlichen Ergebnistyp '''void''': das besagt, dass die Funktion kein Ergebnis hat.
+'''void''' ist ein besonderer Typ, der nur als Funktionsergebnis vorkommen kann.
+
 == Syntax ==
 ''ergebnistyp'' ''name'' ( ''parameter-liste'' ) ''anweisungs-block'''
 
 * Die Parameterliste ist entweder leer oder eine Aufzählung von Parametern, getrennt mit Komma: ''parameter-typ'' ''parameter-name''
+
+== Return-Anweisung ==
+
+Eine Funktion kann einen Wert zurückgeben. Welchen Wert, das wird mit der return-Anweisung definiert, indem nach dem Schlüsselwort eine Formel folgt. Gleichzeitig wird die Funktion dann an dieser Stelle verlassen. Steht dahinter noch weiterer Code, wird dieser nicht abgearbeitet. Der Compiler merkt das und gibt eine Warnung aus.
+
+Beispiel:
+<pre>int quadrat(int zahl) {
+  return zahl * zahl;
+}
+</pre>
+Ist der Funktionsergebnistyp <code>void</code>, steht keine Formel nach dem return. Eine solche Funktion braucht am Ende kein <code>return</code>, das wird automatisch ergänzt.
+
+<pre>
+Beispiel:
+<pre>void gewinn(int zahl){
+  if (zahl < 6){
+    return;
+  }
+  print("Du hast gewonnen");
+}
+</pre>
 
 = Beispiel 1: die main-Funktion =
 
@@ -96,3 +120,113 @@ Die main-Funktion haben wir ja schon kennengelernt: sie muss in jedem Dart-Progr
 * Der Ergebnistyp der main-Funktion ist '''void''': das besagt, dass die Funktion kein Ergebnis hat.
 * '''void''' ist ein besonderer Typ, der nur als Funktionsergebnis vorkommen kann.
 * Die Parameterliste ist leer.
+
+= Beispiel 2: Passwortgenerator =
+
+Wir generieren ein gut lesbares bzw. merkbares Passwort: Enthält zufällige Buchstaben, aber abwechselnd Vokale und Konsonanten, damit das Ergebnis lesbar wird. Am Ende steht noch eine 2-stellige Zahl. Es kommen Groß- und Kleinbuchstaben vor, der Einfachheit halber aber nur Vokale klein, Konsonanten groß.
+
+<pre>int _seed = 584028490;
+int zufall() {
+  _seed = _seed * 47121 + 392483921;
+  return _seed;
+}
+String vokal(){
+  var auswahl = zufall();
+  switch(auswahl % 6){
+  case 0: return 'a';
+  case 1: return 'e';
+  case 2: return 'i';
+  case 3: return 'o';
+  case 4: return 'u';
+  case 5: return 'y';
+  }
+  return '';
+}
+String konsonant(){
+  var auswahl = zufall();
+  switch(auswahl % 7){
+  case 0: return 'P';
+  case 1: return 'M';
+  case 2: return 'K';
+  case 3: return 'L';
+  case 4: return 'R';
+  case 5: return 'S';
+  case 6: return 'X';
+  }
+  return '';
+}
+String password(int length){
+  String rc = '';
+  length -= 2;
+  while(length > 0){
+    if (length % 2 == 0){
+      rc += vokal();
+    } else {
+      rc += konsonant();
+    }
+    length--;
+  }
+  return rc + (zufall() % 100).toString();
+}
+void main() {
+  print(password(8));
+}
+</pre>
+
+* Wir brauchen einen (Pseudo-)Zufallsgenerator: Dazu definieren wir die Variable <code>int _seed = 584028490;</code>
+* Diese Zahl wird in der Funktion <code>zufall()</code> geändert und das Ergebnis zurückgeliefert. Das ist dann eine nicht einfach vorhersehbare Zahl, was uns als "Zufall" vorkommt.
+* In der Funktion <code>vokal()</code> wird aus der Zufallszahl genau ein Vokal generiert, wobei 'y' auch als Vokal gilt, da "sprechend".
+* Besonderheit in <code>vokal()</code>: in der Fallunterscheidung braucht es kein "break", weil dafür ein <code>return</code> steht.
+* In der Funktion <code>konsonant()</code> entsteht so ein zufälliger Konsonant.
+* In der Funktion password() werden abwechselnd Vokale und Konsonanten mit den obigen Funktionen generiert und an das Passwort angehängt.
+* Hier wird ausgenutzt, dass mit '+' zwei Strings zusammengefügt werden können. <code>String rc = 'a'; rc += 'b';</code> sorgt dafür, dass rc den Wert 'ab' hat. <code>rc += 'b'</code> ist die Abkürzung für <code>rc = rc + 'b'</code>.
+* Am Ende von <code>password()</code> wird an das bisherige Passwort noch eine Zahl angehängt: Da an einen String nur ein String angehängt werden kann, müssen wir die Zahl <code>(zufall() % 100)</code) in eine String verwandeln. Das erledigt das angehängte <code>.toString()</code>.
+Hinweise:
+* Das hier verwendete Konzept einer globalen Variablen (_seed) ist schlechter Stil, solange wir aber noch keine Klassen vorgestellt haben, in diesem Beispiel notwendig.
+* Das Programm liefert immer das gleiche Passwort. Ändere <code>_seed</code> in der 1.ten Zeile und ein anderes wird generiert.
+
+= Optionale Parameter =
+
+Es kann sinnvoll sein, dass ein Parameter einen Standardwert hat und nur in Ausnahmefällen variiert wird. Dann kann man den Parameter optional machen, mit sinnvoller Vorbelegung.
+
+'''Funktionsdefinition''': Optionale Parameter stehen immer am Ende der Parameterliste und werden mit '[' und ']' geklammert.
+
+'''Funktionsaufruf:''': Optionale Parameter brauchen nicht angegeben werden, allerdings nur "von hinten her": Wird ein optionaler Parameter beim Aufruf angegeben, müssen alle vorher definierten optionalen Parameter auch angegeben werden.
+
+<pre>void drucke(String ort, String postleitzahl, [String land = 'D']){
+  print("$land-$postleitzahl $ort");
+}
+void main(){
+  drucke('Berlin', '10101');
+  drucke('München', '80133');
+  drucke('Wien', '1012', 'A');
+}
+</pre>
+* Der Parameter <code>land</code> ist optional, daher innerhalb der eckigen Klammern. Er ist mit dem String 'D' vorbelegt.
+* Für die Mehrzahl der Aufrufe gilt die Voreinstellung 'D', daher wird der Parameter nicht angegeben.
+
+= Benannte Parameter =
+
+Es kommt vor, dass eine Funktion viele Parameter hat, die beim Aufruf nicht unterscheidbar sind. Dann sind benannte Parameter eine große Hilfe. Das wird vor allem bei GUI-Klassen von Flutter äußerst hilfreich, da da auch mal 100 Parameter auftreten können.
+
+''Funktionsdefinition''': Benannte Parameter stehen am Ende der Parameterliste und werden mit '{' und '}' geklammert.
+
+'''Funktionsaufruf:''': Hier wird vor jedem benannten Parameter der Name des Parameters angegeben. Die Reihenfolge ist egal.
+
+<pre>void drucke(String ort, { String postleitzahl, String land = 'D'}){
+  print("$land-$postleitzahl $ort");
+}
+void main(){
+  drucke('Berlin', postleitzahl: '10101');
+  drucke('München', postleitzahl: '80133');
+  drucke('Wien', land: 'A', postleitzahl: '1012');
+}
+</pre>
+* Der erste Parameter <code>ort</code> ist ein normaler Parameter, muss also an erster Stelle angegeben werden.
+* Der Quellcode wird durch benannte Parameter wesentlich besser lesbar.
+* Benannte Parameter können beim Aufruf auch weggelassen werden, sind also automatisch optional.
+* Die Reihenfolge im Aufruf ist egal.
+
+== Mischen von optionalen und benannten Parametern ==
+
+Ein Mischen ist nicht möglich: Entweder optionale oder benannte Parameter in einer Funktion, nicht beides gleichzeitig.

@@ -51,7 +51,7 @@ Die folgenden Bit-Operationen sind nur für Spezialisten.
 * '&': bit-And, die Bits von Operand1 werden mit den Bits von Operand2 ver-AND-et: sind beide Bits 1, ist das Ergebnis 1, sonst 0 (0x1234 & 0xFF) ergibt 0x34
 * '^': bit-Xor, die Bits von Operand1 werden mit den Bits von Operand2 ver-XOR-t: sind beide Bits gleich, ist das Ergebnis 0, sonst 1 (0xffff ^ 0xff00) ergibt 0x00ff
 * '>>' Rechtsshift: Operand2 ist eine Ganzzahl. Operand1 wird um diese Anzahl nach rechts verschoben. (0x1400 >> 4) ergibt 0x140
-* '<<' Linksshift: Operand2 ist eine Ganzzahl. Operand1 wird um diese Anzahl nach links verschoben. (0x1400 << 4) ergibt 0x14000
+* <code><<</code> Linksshift: Operand2 ist eine Ganzzahl. Operand1 wird um diese Anzahl nach links verschoben. <code>(0x1400 << 4)</code> ergibt 0x14000
 
 == einstellige vorangestellte Operatoren ==
 

@@ -1,0 +1,113 @@
+= Einleitung =
+
+Die meisten Programme müssen Daten manipulieren, d.h. aus vorhandenen Daten neue generieren.
+Dies geschieht vor allem mit "Rechenoperationen". Dieses Kapitel befasst sich damit.
+
+Die Informatiker sprechen von einem '''Ausdruck''' (englisch: expression), was landläufig unter Formel verstanden wird, einer Verknüpfung von Operationen.
+
+Es gibt zweistellige Operationen, einstellige Operationen und eine 3-stelligen Operation.
+
+Die meisten Operationen sind für numerische Operanden definiert, fangen wir damit an.
+
+== Zahldarstellungen ==
+Dart kennt verschiedene Notationen für Zahlen:
+* Dezimalzahl: 123456
+* Hexadezimalzahl: 0x12ab oder 0xFF3 Syntax: 0x gefolgt von Hexadezimalziffern (0, 1 ... 9, 'a', 'b', ... 'f'), in Groß oder Kleinschreibung.
+* wissenschaftliche Schreibweise für Gleitpunktzahl: 1.3E+3 (ist 1.3 mal 10 hoch +3, also 1300)
+
+= numerische Ausdrücke =
+
+== Zweistellige Operationen ==
+
+* Eine zweistellig Operation hat die Form: operand operator operand
+* Der Operator ist ein "Rechenzeichen": + - / * usw.
+* Ein Operand ist eine Zahl, eine Variable, ein Funktionsaufruf oder eine evt. geklammerte Operation
+
+Beispiel: <code>3 + (5.3 / 9)*faktor - quadrat(44.3)</code>
+
+Operatoren ("Rechenzeichen") haben Rangfolgen ("Präzedenzen"): Liegen 2 kombinierte Operationen vor, wird zuerst die mit höherer Präzedenz ausgeführt. Dies ist auch als "Punkt vor Strich"-Regel bekannt.
+
+Ist eine Operation geklammert, wird zuerst der Inhalt der Klammer berechnet.
+
+Beispiel: 1 + 3*(4 + 3)
+* '*' hat höhere Präzedenz als '+'
+* also wird zuerst die Operation 3*(4 + 3) berechnet.
+* (4 + 3) ist geklammert, wird also zuerst berechnet. Ergibt 7.
+* danach wird 3*7 berechnet, ergibt 21.
+* jetzt bleibt noch 1 + 21, das Ergebnis steht damit fest
+
+== 2-stellige numerische Operatoren ==
+
+* '+': Addition
+* '-': Subtraktion
+* '/': Division mit Ergebnis '''double'''
+* '~/': Division mit Ergebnis '''int''': es wird abgerundet. 7 / 4 ergibt 1.75, 7 ~/ 4 ergibt 1
+* '%': modulo Operation, das ist der Divisionsrest. 7 % 3 ist der Divisionsrest von 7 / 3, also 1
+
+Die folgenden Bit-Operationen sind nur für Spezialisten.
+
+* Bit-Operation: Es wird die Operation für jedes Bit von Operand1 mit dem entsprechenden Bit von Operand2 durchgeführt, vom 1.ten bis zum 64.ten Bit (in 64-Bit-Umgebungen).
+* '|' bit-Or, die Bits von Operand1 werden mit den Bits von Operand2 verodert: sind beide Bits 0 ist das Ergebnis 0 sonst 1. (0x101 | 0x10) ergibt 0x111
+* '&': bit-And, die Bits von Operand1 werden mit den Bits von Operand2 ver-AND-et: sind beide Bits 1, ist das Ergebnis 1, sonst 0 (0x1234 & 0xFF) ergibt 0x34
+* '^': bit-Xor, die Bits von Operand1 werden mit den Bits von Operand2 ver-XOR-t: sind beide Bits gleich, ist das Ergebnis 0, sonst 1 (0xffff ^ 0xff00) ergibt 0x00ff
+* '>>' Rechtsshift: Operand2 ist eine Ganzzahl. Operand1 wird um diese Anzahl nach rechts verschoben. (0x1400 >> 4) ergibt 0x140
+* '<<' Linksshift: Operand2 ist eine Ganzzahl. Operand1 wird um diese Anzahl nach links verschoben. (0x1400 << 4) ergibt 0x14000
+
+== einstellige vorangestellte Operatoren ==
+
+* '-' Negation: aus -(3+1) wird -4
+* '+' ändert den Ausdruck nicht
+* '++': Inkrement. Wird unten erklärt.
+* '--': Dekrement. Wird unten erklärt.
+* '~': Einserkomplement: Bit-Operation (also nur für Spezialisten). Alle Bits werden invertiert (0 wird zu 1 und 1 zu 0) und es wird 1 dazuaddiert. ~0xff121 ergibt fff00ede
+
+=== Prefix-Inkrement und -Dekrement ===
+ 
+Dieser Operator kann nur bei einer Variable als Operand eigesetzt werden. Die Variable wird bei '++') um 1 erhöht bzw. bei '--' um eins erniedrigt (also verändert) und dieses Ergebnis geht in den Ausdruck ein.
+<pre>void main() {
+  var x = 4;
+  var y = ++x + 10;
+  print("x: $x y: $y");
+}
+</pre>
+* Berechnung von y: zuerst wird der Wert von x um eins erhöht, also x wird 5. Dann wird x + 10 berechnet. y wird also zu 15.
+* Dieses scheinbar komplizierte Konstrukt des Inkrements wurde erfunden, um Schleifen einfach zu gestalten.
+<pre>void main() {
+  var max = 10;
+  print("Count-Down:");
+  while(--max > 0){
+    print("$max...");
+  }
+}
+</pre>
+* Durch das Inkrement/Dekrement wird eine Fortschaltung eingespart.
+
+== Einstellige nachgestellte Operationen ==
+
+Es gibt 2 einstellige nachgestellte Operationen, '++' und '--'. Diese werden Postfix-Inkrement bzw. Postfix-Dekrement genannt.
+Wieder ist eine Variable für die Operatoren notwendig.
+Im Unterschied zu den Prefix-Operatoren wird findet die Veränderung der Variable erst nach der Berechnung des Ausdrucks statt.
+
+<pre>void main() {
+  var x = 4;
+  var y = x++ + 10;
+  print("x: $x y: $y");
+}
+</pre>
+* Bei der Berechnung von y wird der Wert von x (also 4) mit 10 addiert, ergibt 14. Danach wird das Postfix-Inkrement angewendet, x wird um 1 erhöht.
+
+== Dreistellige Operation: bedingter Wert ==
+
+Syntax: ''bedingung'' ? ''wahr-wert'' : ''falsch-wert''
+
+Es wird die Bedingung überprüft, ist sie wahr, ist das Ergebnis der Wahrwert, sonst der Falschwert.
+
+<pre>void main() {
+   for (var zahl=1; zahl <= 4; zahl++){
+     print(zahl % 2 == 1 ? 'ungerade: $zahl' : 'gerade: $zahl');
+  }
+}
+</pre>
+* Die Schleife erzeugt die Zahlen 1 bis 4.
+* Für jede Zahl wird mittels <code>zahl % 2 == 1</code> getestet, ob die Zahl ungerade ist. Ist das Ergebnis wahr, ist das Ergebnis des Ausdrucks der Wert zwischen '?' und ':', also 'ungerade: $zahl' gedruckt, sonst der Wert nach dem ':', also 'gerade: $zahl'.
+

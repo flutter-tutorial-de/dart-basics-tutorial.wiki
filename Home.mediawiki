@@ -1,0 +1,27 @@
+= Zielsetzung =
+
+Es soll das Erstellen von Programmen von Grund auf, aber mit hohem Anspruch vermittelt werden.
+
+Als Programmiersprache wird '''Dart''' benutzt, weil diese eine moderne, sehr gut lesbare, mit vielen wichtigen Möglichkeiten
+ausgestattete Programmiersprache ist.
+
+= Arbeitsmittel =
+
+Dieses Tutorial benutzt nur [[https://dartpad.pad]] als Programmierumgebung. Es braucht also nur einen Browser, keine installierten Programme. Besser geht plattformunabhängig nicht.
+
+= Empfohlene Vorgehensweise =
+
+* Die Kurse der Reihe nach abarbeiten: Wenn schon Kenntnisse vorhanden sind, reicht ein Überfliegen des Textes.
+* Viele Tipps und Tricks werden in die Kapitel dort eingefügt, wo sie zum ersten Mal benötigt werden bzw. sinnvoll sind.
+* Es werden keine Programmierkenntnisse vorausgesetzt, es sollten also alle relevanten Aspekte in den Kapiteln angesprochen/erklärt werden. Wenn nicht, bitte an flutter_tutor@hamatoma.de melden
+
+Wer Fragen hat, richtet diese an flutter_tutor@hamatoma.de
+
+= Kapitel =
+
+* [[Dart-Eine Programmiersprache]]
+* [[Variable]]
+* [[Schleife]]
+* [[Bedingte Anweisung (if und switch)]]
+* [[Funktion]]
+

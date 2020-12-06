@@ -41,7 +41,9 @@ Das geht mit einer sogenannten Zählschleife viel eleganter:
 }
 </pre>
 
-* Die Summe bekommt den Wert 0.
+'''Einschub:''' Hier kommt ein Vergleich von Werten vor: <code>count <= 10</code>. Das '<=' bedeutet kleiner oder gleich. Ausführlich behandelt in [[Formel]].
+
+* <code>var sum = 0</code>: Die Summe bekommt den Wert 0.
 * Abarbeitung der '''for''-Schleife:
 ** Es wird die Initialisierung einmalig ausgeführt: <code>var count=1;</code>
 ** Dann wird die Bedingung geprüft: count hat den Wert 1, die Bedingung <code>count <= 10</code> ist also erfüllt.
@@ -166,5 +168,7 @@ Beispiele finden sich in anderen Kapiteln, da mit unserem derzeitigen Wissenssta
 Wird im Programmablauf die Anweisung '''break''' gefunden, wird die Schleife sofort abgebrochen: keine Schleifenprüfung mehr. In der gezählten Schleife wird auch keine Fortschaltung getätigt.
 
 Unser derzeitiger Wissensstand reicht noch nicht für ein sinnvolles Beispiel, folgt später.
+
+<hr>
 
 Weiter geht es mit Kapitel [[Bedingte Anweisung (if und switch)]].

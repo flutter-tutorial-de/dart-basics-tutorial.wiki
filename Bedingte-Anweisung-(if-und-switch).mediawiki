@@ -139,4 +139,5 @@ Beispiel: 21 % 10 ist der Rest der Operation 21 dividiert durch 10, also 1, 15 %
 * Je nach Wert wird die String-Variable belegt.
 * Anschließend wird der String ausgegeben: <code>print(line);</code>
 
+<hr>
 Weiter geht es mit Kapitel [[Funktion]]

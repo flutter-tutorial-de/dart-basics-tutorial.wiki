@@ -173,6 +173,9 @@ void main() {
 }
 </pre>
 
+'''Einschub''': Hier wird zum ersten mal ein Gleichheitsvergleich angestellt: <code>length % 2 == 0</code>: 
+Es wird verglichen, ob die Werte <code>length % 2</code gleich 0 ist. Hier wird nicht '=' benutzt, da '=' schon für Zuweisungen vergeben ist. Näheres siehe [[Formel]].
+
 * Wir brauchen einen (Pseudo-)Zufallsgenerator: Dazu definieren wir die Variable <code>int _seed = 584028490;</code>
 * Diese Zahl wird in der Funktion <code>zufall()</code> geändert und das Ergebnis zurückgeliefert. Das ist dann eine nicht einfach vorhersehbare Zahl, was uns als "Zufall" vorkommt.
 * In der Funktion <code>vokal()</code> wird aus der Zufallszahl genau ein Vokal generiert, wobei 'y' auch als Vokal gilt, da "sprechend".
@@ -230,3 +233,6 @@ void main(){
 == Mischen von optionalen und benannten Parametern ==
 
 Ein Mischen ist nicht möglich: Entweder optionale oder benannte Parameter in einer Funktion, nicht beides gleichzeitig.
+
+<hr>
+Weiter geht es mit Kapitel [[Container]].

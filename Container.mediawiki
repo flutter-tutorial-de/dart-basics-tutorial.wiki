@@ -1,0 +1,72 @@
+= Einleitung =
+
+Im Folgenden werden zwei neue Typen vorgestellt, die das Programmieren in Dart einfacher machen: Listen und Maps.
+
+= Listen =
+
+Eine Liste ist ein Behälter, der Elemente von gleichem Datentyp enthalten kann. Die Elemente habe eine Reihenfolge, die sich durch das Einfügen ergibt. Mittels des Index (der Positionsnummer, beginnend mit 0) kann auf ein Listenelement zugegriffen werden.
+
+Beispiel 1: <code>final hours = [ 2, 4, 6, 8 ];</code>
+* Hier wird eine Liste namens hours definiert, die die Ganzzahlen 2, 4, 6 und 8 enthält.
+* <code>hours[0]</code> liefert 2, <code>hours[1]</code> liefert 4
+Beispiel 2:
+<pre>void main(){
+  final users = <int>[];
+  users.add('adam');
+  users.add('eve');
+  final userCount = users.length;
+  final element1 = users[0];
+  final element2 = users[1];
+  print('Anzahl: $userCount Elemente: $element1 $element2');
+}
+</pre>
+* Erst wird eine Liste namens users definiert, die leer ist (kein Element zwischen den eckigen Klammern). Der Datentyp wird als String festgelegt.
+* Dann werden 2 Elemente eingetragen. Das geschieht nicht durch Zuweisung, sondern durch die Methode add(). Eine Methode ist eine Art Funktion, die mittels '.' an den Variablennamen users angehängt wird und die Variable in diesem Fall ändert. Näheres in Kapitel [[Klasse]].
+* <code>users.length</code>: Mit dem Attribut length wird die Anzahl der Elemente in der Liste users abgefragt.
+* <code>users[0]</code>: Liefert das Element mit Positionsnummer 0, das erste Element.
+* <code>users[1]</code>: Liefert das Element mit Positionsnummer 1, das zweite Element.
+
+== for-Schleife ==
+
+Für Listen gibt es eine spezielle '''for'''-Anweisung:
+
+<pre>void main() {
+  for (var element in [2, 4, 6, 8]) {
+    print(element);
+  }
+}
+</pre>
+* <code>for (var element in [2, 4, 6, 8])</code> erzeugt eine Variable namens element, die im Schleifenblock nacheinander die Wert aus der Liste, also 2, 4, 6 und 8 annimmt.
+
+= Map =
+
+Auf eine Liste kann über den Index zugegriffen werden, wobei der Index eine positive Ganzzahl oder 0 ist.
+Die Map verallgemeinert dieses Prinzip auf beliebige Indizes von beliebigem Datentyp.
+
+Definition: Eine Map ist ein Container von Schlüssel-Wert-Paaren. Ist der Schlüssel eines Paares bekannt, kann mittels dieses Schlüssels auf den Wert zugegriffen werden.
+
+Der Datentyp aller Schlüssels einer Map sind gleich, der Datentyp aller Werte sind gleich, Schlüsseltyp und Wertetyp können verschieden sein.
+
+== Beispiel ==
+<pre>void main() {
+  final yearOfUser = <String, int>{'joe': 1998, 'bob': 2001};
+  yearOfUser['adam'] = 1970;
+  yearOfUser['eve'] = 2020;
+  if (! yearOfUser.containsKey('joe')){
+    print('missing joe');
+  }
+  for (var user in yearOfUser.keys()) {
+    final year = yearOfUser[user];
+    print("$user: $year");
+  }
+}
+</pre>
+* <code>final yearOfUser = <String, int>{};</code>: Wir vereinbaren eine Variable yearOfUser mit Schlüsseltyp '''String''' und Wertetyp '''int''' und initialisieren sie mit 2 Schlüssel-Wert-Paaren.
+* <code>yearOfUser['adam'] = 1970;</code> Wir fügen ein Paar mit Schlüssel 'adam' und Wert 1970 hinzu.
+* <code>if (! yearOfUser.containsKey('joe'))</code>: Hier wird abgefragt, ob der Schlüssel 'joe' in der Map vorkommt.
+* <code>for (var user in yearOfUser.keys())</code>: Die Methode keys() liefert eine Liste der Schlüssel der Map yearOfUser. Die Schleife durchläuft also alle Schlüssel der Map, d.h. die Variable user bekommt der Reihe nach alle Schlüssel zugewiesen.
+* <code>final year = yearOfUser[user];</code>: Es wird das Geburtsjahr des Benutzers aus der Map geholt.
+
+<hr>
+Weiter geht es mit Kapitel [[Klasse]].
+

@@ -184,3 +184,37 @@ Beispiel:
 </pre>
 * <code>print(anrede + ' ' + name);</code>: Hier werden die 3 Strings mittels '+' zusammengefügt und dann ausgegeben.
 * <code>print('Bewertung: ' + stern * bewertung);</code>: Da '*' höhere Präzedenz als '+' hat, wird zuerst die <code>stern * bewertung</code> berechnet, was '*****' ergibt. Diese Zwischenergebnis wird an 'Bewertung: ' angehängt und ausgegeben.
+
+= Zuweisungsoperatoren =
+
+Wie in allen C-ähnlichen Sprachen ist die Zuweisung an Variable eine zweistellige Operation. Das hat den Vorteil, dass mehrere Zuweisungen gleichzeitig erledigt werden können. Operand1 muss immer eine Variable sein.
+<pre>void main() {
+  String a, b;
+  a = b = 'Hi';
+  print("a: $a b: $b");
+}
+</pre>
+* Zuerst wird <code>b = 'Hi'</code> ausgeführt, die Variable b bekommt also den Wert 'Hi';
+* Das Ergebnis der Zuweisung ist der Wert der Variablen, also hier der Wert von b nämlich 'Hi'.
+* Dieser Wert wird der Variablen a zugewiesen.
+
+Es gibt noch weitere Zuweisungsoperatoren, die verkürzte Schreibweisen sind:
+
+* '+=': der rechte Operand wird auf zum linken Operanden addiert: <code>a += 5</code> ist die verkürzte Schreibweise für <code>a = a + 5</code>. Bei Stringvariablen wird Konkatenation (Aneinanderreihung) verwendet.
+* '-=': analog Subtraktion
+* '*=': analog Multiplikation. Bei Stringvariablen wird String-Multiplikation (Vervielfachung) verwendet.
+* '/=': analog Division
+* '~/=': analog ganzzahlige Division
+* '%=': analog Divisionsrest
+Für Spezialisten:
+* '&=': analog Bit-AND
+* '|=': analog Bit-OR
+* '<<=': analog Linksshift
+* '>>=': analog Rechtsshift
+
+Für '''bool'''-Variablen:
+* '&&=': analog AND-Verknüpfung
+* '||=': analog OR-Verknüpfung
+
+<hr>
+Weiter geht es mit Kapitel [[Container]].

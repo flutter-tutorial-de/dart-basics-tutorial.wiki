@@ -5,17 +5,11 @@ Dies geschieht vor allem mit "Rechenoperationen". Dieses Kapitel befasst sich da
 
 Die Informatiker sprechen von einem '''Ausdruck''' (englisch: expression), was landläufig unter Formel verstanden wird, einer Verknüpfung von Operationen.
 
-Es gibt zweistellige Operationen, einstellige Operationen und eine 3-stelligen Operation.
+Es gibt zweistellige Operationen, einstellige Operationen und in Dart eine 3-stelligen Operation.
 
-Die meisten Operationen sind für numerische Operanden definiert, fangen wir damit an.
+== Einstellige Operationen ==
 
-== Zahldarstellungen ==
-Dart kennt verschiedene Notationen für Zahlen:
-* Dezimalzahl: 123456
-* Hexadezimalzahl: 0x12ab oder 0xFF3 Syntax: 0x gefolgt von Hexadezimalziffern (0, 1 ... 9, 'a', 'b', ... 'f'), in Groß oder Kleinschreibung.
-* wissenschaftliche Schreibweise für Gleitpunktzahl: 1.3E+3 (ist 1.3 mal 10 hoch +3, also 1300)
-
-= numerische Ausdrücke =
+Bei einstelligen Operationen wird der Operator (das "Rechenzeichen"), entweder davor oder danach notiert. Der bekannteste vorangestellte einstellige Operator ist das Minusvorzeichen, was mathematisch gesehen den punktsymetrischen Spiegelpunkt auf dem Zahlenstrahl mit Symetriezentum 0 liefert.
 
 == Zweistellige Operationen ==
 
@@ -36,15 +30,28 @@ Beispiel: 1 + 3*(4 + 3)
 * danach wird 3*7 berechnet, ergibt 21.
 * jetzt bleibt noch 1 + 21, das Ergebnis steht damit fest
 
+== Zahldarstellungen ==
+Für unsere Beispiele brauchen wir noch Hexadezimalzahlen, daher folgende Klarstellung:
+
+Dart kennt verschiedene Notationen für Zahlen:
+* Dezimalzahl: 123456
+* Hexadezimalzahl: 0x12ab oder 0xFF3 Syntax: 0x gefolgt von Hexadezimalziffern (0, 1 ... 9, 'a', 'b', ... 'f'), in Groß oder Kleinschreibung.
+* wissenschaftliche Schreibweise für Gleitpunktzahl: 1.3E+3 (ist 1.3 mal 10 hoch +3, also 1300)
+'''Hinweis:''' Es existiert keine Schreibweise für Binärzahlen oder Oktalzahlen
+
+= numerische Ausdrücke =
+
+Die meisten Operationen sind für numerische Operanden definiert, fangen wir damit an.
+
 == 2-stellige numerische Operatoren ==
 
-* '+': Addition
-* '-': Subtraktion
-* '/': Division mit Ergebnis '''double'''
-* '~/': Division mit Ergebnis '''int''': es wird abgerundet. 7 / 4 ergibt 1.75, 7 ~/ 4 ergibt 1
-* '%': modulo Operation, das ist der Divisionsrest. 7 % 3 ist der Divisionsrest von 7 / 3, also 1
+* '+': Addition. Operanden haben den Typ '''int''' oder '''double'''.
+* '-': Subtraktion: Operanden haben den Typ '''int''' oder '''double'''.
+* '/': Division mit Ergebnis '''double'''. Operanden haben den Typ '''int''' oder '''double'''.
+* '~/': Division mit Ergebnis '''int''': es wird abgerundet. 7 / 4 ergibt 1.75, 7 ~/ 4 ergibt 1. Operanden haben den Typ '''int''.
+* '%': modulo Operation, das ist der Divisionsrest. 7 % 3 ist der Divisionsrest von 7 / 3, also 1.  Operanden haben den Typ '''int''.
 
-Die folgenden Bit-Operationen sind nur für Spezialisten.
+Die folgenden Bit-Operationen sind nur für Spezialisten. Bit-Operationen sind nur für Operanden vom Typ '''int'''.
 
 * Bit-Operation: Es wird die Operation für jedes Bit von Operand1 mit dem entsprechenden Bit von Operand2 durchgeführt, vom 1.ten bis zum 64.ten Bit (in 64-Bit-Umgebungen).
 * '|' bit-Or, die Bits von Operand1 werden mit den Bits von Operand2 verodert: sind beide Bits 0 ist das Ergebnis 0 sonst 1. (0x101 | 0x10) ergibt 0x111
@@ -55,15 +62,15 @@ Die folgenden Bit-Operationen sind nur für Spezialisten.
 
 == einstellige vorangestellte Operatoren ==
 
-* '-' Negation: aus -(3+1) wird -4
-* '+' ändert den Ausdruck nicht
+* '-' Negation: aus -(3+1) wird -4. Mathematisch: Spiegeln am Nullpunkt des Zahlenstrahls.
+* '+' ändert den Ausdruck nicht. +(3+1) ist 4.
 * '++': Inkrement. Wird unten erklärt.
 * '--': Dekrement. Wird unten erklärt.
 * '~': Einserkomplement: Bit-Operation (also nur für Spezialisten). Alle Bits werden invertiert (0 wird zu 1 und 1 zu 0) und es wird 1 dazuaddiert. ~0xff121 ergibt fff00ede
 
 === Prefix-Inkrement und -Dekrement ===
  
-Dieser Operator kann nur bei einer Variable als Operand eigesetzt werden. Die Variable wird bei '++') um 1 erhöht bzw. bei '--' um eins erniedrigt (also verändert) und dieses Ergebnis geht in den Ausdruck ein.
+Dieser Operator kann nur bei einer Variable als Operand eigesetzt werden. Die Variable wird bei '++' um 1 erhöht bzw. bei '--' um eins erniedrigt (also verändert) und dieses Ergebnis geht in den Ausdruck ein.
 <pre>void main() {
   var x = 4;
   var y = ++x + 10;
@@ -80,11 +87,11 @@ Dieser Operator kann nur bei einer Variable als Operand eigesetzt werden. Die Va
   }
 }
 </pre>
-* Durch das Inkrement/Dekrement wird eine Fortschaltung eingespart.
+* Durch das Inkrement/Dekrement wird eine eigene Fortschaltung eingespart, da das --max bereits im Vergleich vorkommt und den Wert ändert.
 
-== Einstellige nachgestellte Operationen ==
+== Einstellige nachgestellte Operatoren ==
 
-Es gibt 2 einstellige nachgestellte Operationen, '++' und '--'. Diese werden Postfix-Inkrement bzw. Postfix-Dekrement genannt.
+Es gibt 2 einstellige nachgestellte Operatoren, '++' und '--'. Diese werden Postfix-Inkrement bzw. Postfix-Dekrement genannt.
 Wieder ist eine Variable für die Operatoren notwendig.
 Im Unterschied zu den Prefix-Operatoren wird findet die Veränderung der Variable erst nach der Berechnung des Ausdrucks statt.
 
@@ -110,4 +117,6 @@ Es wird die Bedingung überprüft, ist sie wahr, ist das Ergebnis der Wahrwert, 
 </pre>
 * Die Schleife erzeugt die Zahlen 1 bis 4.
 * Für jede Zahl wird mittels <code>zahl % 2 == 1</code> getestet, ob die Zahl ungerade ist. Ist das Ergebnis wahr, ist das Ergebnis des Ausdrucks der Wert zwischen '?' und ':', also 'ungerade: $zahl' gedruckt, sonst der Wert nach dem ':', also 'gerade: $zahl'.
+
+= Boolsche Operatoren (Bedingungen) =
 

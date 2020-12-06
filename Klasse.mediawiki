@@ -15,7 +15,7 @@ Der Konstruktor liefert also ein Objekt der Klasse.
 
 Eine Klasse sollte ein Objekt in der realen Welt modellieren, beispielsweise eine Adresse. Die Eigenschaften der Adresse, die relevant sind, tauchen dann als Attribute der Klasse auf, Aktionen damit als Methoden.
 
-= Bespiel =
+= Beispiel =
 
 <pre>class Person {
   final String name;

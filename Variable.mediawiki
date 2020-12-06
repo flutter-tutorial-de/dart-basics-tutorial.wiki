@@ -49,7 +49,7 @@ Dart kennt unter anderem folgende Datentypen:
 * '''bool''': Wahrheitswerte
 
 <pre>void main() {
-  var number = 33+2;
+  var number = 4*3600+3*60+22;
   var pi = 3.1415926535;
   var text = 'number: $number pi: $pi';
   String text2;
@@ -58,10 +58,53 @@ Dart kennt unter anderem folgende Datentypen:
   print(text2);
 }
 </pre>
+* <code>number = 4*3600+3*60+22;</code> ist eine Zuweisung: die Variable number bekommt den Wert 4*3600+3*60+22, also 14602.
+* Warum steht da eine Formel und nicht gleich das Ergebnis 14602? Weil das z.B. eine Umrechnung von Stunden, Minuten und Sekunden in Sekunden ist, was mit der Formel nachvollzogen werden kann. Und der Programmierer muss seinen Kopf nicht mit Kopfrechnen "belasten".
 * Der Compiler erkennt den Typ oft selbstständig: die Formel 33+2 ist die Summe von 2 Ganzzahlen, was wieder eine Ganzzahl ist.
 * Wenn der Typ nicht erkannt werden kann, dann darf nicht "var" bei der Definition der Variablen verwendet werden, sondern der Datentyp: <code>String text2;</code>
-
+* <code>text2 = text + '!';</code>: text2 wird aus dem Wert von Variable text und einem dahintergesetzten Ausrufezeichen berechnet. Näheres in [[Formel]].
 '''Hinweis:''' Es ist also ein Unterschied, ob <code>var number = 3;</code> oder <code>var number = 3.0;</code> dasteht.
 Im ersten Fall wird eine Variable mit Datentyp "int", im zweiten Fall mit Datentyp double vereinbart.
 
+= Konstanten =
+
+Es gibt noch eine andere Art, einem Wert einen Namen zu geben, die Konstante. 
+Unterschied zur Variable: eine Konstante hat einen Wert, der sich nicht ändert und vom Compiler berechnet werden kann.
+
+Hinweis: die zweiter Bedingung "vom Compiler berechnet werden kann" wird später erklärt.
+
+== Syntax ==
+'''const''' ''name'' = ''wert'' ;
+
+* Klassisches Beispiel ist die mathematische Konstante pi.
+
+<pre>void main(){
+  const pi = 3.14159265;
+  print('pi: $pi');
+</pre>
+
+= Finale Variablen =
+
+Dart kennt eine oft vorkommenden Sonderfall von Variablen, nämlich unveränderliche. Ein Zwischenergebnis ist ein typisches Beispiel.
+Eine unveränderlichen Variable wird mit '''final''' statt '''var''' gekennzeichnet.
+
+Eine '''final'''-Variable muss immer initialisiert werden, <code>final String x;</code> führt zu einem Fehler.
+
+'''Hintergrund:''' Wenn der Compiler weiß, dass sich die Variable nicht ändern wird, kann er besser optimieren. Für Spezialisten: Der Wert kann in einem Register gehalten werden, ohne dass das Register am Ende zurückgeschrieben werden muss.
+
+Optimierte Programme sind schneller als nicht optimierte. Daher gewöhnen wir uns von Anfang an, wo immer möglich '''final''' zu verwenden.
+
+Also hier das obige Beispiel in verbesserter Form:
+<pre>void main() {
+  final number = 4*3600+3*60+22;
+  const pi = 3.1415926535;
+  final text = 'number: $number pi: $pi';
+  String text2;
+  print(text);
+  text2 = text + '!';
+  print(text2);
+}
+</pre>
+
+<hr>
 Weiter geht es mit Kapitel [[Schleife]].

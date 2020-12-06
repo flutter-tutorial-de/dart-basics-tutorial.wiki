@@ -39,11 +39,11 @@ Dart kennt verschiedene Notationen für Zahlen:
 * wissenschaftliche Schreibweise für Gleitpunktzahl: 1.3E+3 (ist 1.3 mal 10 hoch +3, also 1300)
 '''Hinweis:''' Es existiert keine Schreibweise für Binärzahlen oder Oktalzahlen
 
-= numerische Ausdrücke =
+= Numerische Ausdrücke =
 
 Die meisten Operationen sind für numerische Operanden definiert, fangen wir damit an.
 
-== 2-stellige numerische Operatoren ==
+== Zweistellige numerische Operatoren ==
 
 * '+': Addition. Operanden haben den Typ '''int''' oder '''double'''.
 * '-': Subtraktion: Operanden haben den Typ '''int''' oder '''double'''.
@@ -60,16 +60,16 @@ Die folgenden Bit-Operationen sind nur für Spezialisten. Bit-Operationen sind n
 * '>>' Rechtsshift: Operand2 ist eine Ganzzahl. Operand1 wird um diese Anzahl nach rechts verschoben. (0x1400 >> 4) ergibt 0x140
 * <code><<</code> Linksshift: Operand2 ist eine Ganzzahl. Operand1 wird um diese Anzahl nach links verschoben. <code>(0x1400 << 4)</code> ergibt 0x14000
 
-== einstellige vorangestellte Operatoren ==
+== Einstellige vorangestellte Operatoren ==
 
 * '-' Negation: aus -(3+1) wird -4. Mathematisch: Spiegeln am Nullpunkt des Zahlenstrahls.
 * '+' ändert den Ausdruck nicht. +(3+1) ist 4.
 * '++': Inkrement. Wird unten erklärt.
 * '--': Dekrement. Wird unten erklärt.
-* '~': Einserkomplement: Bit-Operation (also nur für Spezialisten). Alle Bits werden invertiert (0 wird zu 1 und 1 zu 0) und es wird 1 dazuaddiert. ~0xff121 ergibt fff00ede
+* '~': Einserkomplement: Bit-Operation (also nur für Spezialisten). Alle Bits werden invertiert (0 wird zu 1 und 1 zu 0). ~0xff121 ergibt 0xfff00ede
 
 === Prefix-Inkrement und -Dekrement ===
- 
+
 Dieser Operator kann nur bei einer Variable als Operand eigesetzt werden. Die Variable wird bei '++' um 1 erhöht bzw. bei '--' um eins erniedrigt (also verändert) und dieses Ergebnis geht in den Ausdruck ein.
 <pre>void main() {
   var x = 4;
@@ -120,3 +120,67 @@ Es wird die Bedingung überprüft, ist sie wahr, ist das Ergebnis der Wahrwert, 
 
 = Boolsche Operatoren (Bedingungen) =
 
+Die zweite wichtige Gruppe von Operationen haben Wahrheitswerte (Datentyp '''bool''') als Ergebnis. Sie kommen z.B. in Bedingungen vor.
+
+== Der Datentyp '''bool''' ==
+
+Für Anfänger ist dieser Datentyp ungewöhnlich, daher etwas Erklärung dazu:
+
+Die Bezeichnung bool kommt von dem britischen Mathematiker, Logiker und Philosophen [https://de.wikipedia.org/wiki/George_Boole Georg Bool].
+
+Der Datentyp 'bool' kann drei Werte annehmen:
+* null: das wird meistens als "undefiniert" interpretiert, das lassen wir vorläufig weg, Erklärung folgt später.
+* '''true'''
+* '''false'''
+
+Mit diesen Werten können sogenannte logische Operationen vorgenommen werden:
+
+In der Logik gibt es unter anderem folgende Operationen (ich verwende hier die englischen Namen):
+* <code>A '''AND''' B</code>: Umgangsprachlich "sowohl als auch": A '''AND''' B ergibt '''true''', wenn A und B gleichzeitig '''true''' sind, sonst '''false'''.
+* <code>A '''OR''' B</code>: Umgangsprachlich "oder": A '''OR''' B ergibt '''false''', wenn A und B gleichzeitig '''false''' sind, sonst '''true'''.
+* NOT A: Das wird logischen Invertierung genannt. Wenn A '''true''' ist, ist das Ergebnis '''false''', ist A '''false''', ist das Ergebnis '''true'''.
+
+Beispiel:
+
+* Ich habe Zahl x und ein Interval von 0 bis 10.
+* Die Zahl liegt im Intervall, wenn x >= 0 AND x <= 10.
+* Ich prüfe die erste Bedingung: x >= 0 und dann die 2.te Bedingung x <= 10. Nur wenn beide Bedingungen wahr sind, liegt die Zahl im Intervall.
+
+== Vergleichsoperatoren ==
+
+* '==': Prüfung auf Gleichheit. Sind Operand1 und Operand2 gleich, ist das Ergebnis '''true''', sonst '''false'''. Die Operanden können jeden Datentyp haben, auch verschiedene: Wird eine Zahl mit einem String verglichen, ist das Ergebnis immer '''false'''. 
+* '!=': Prüfung auf Ungleichheit. Sind Operand1 und Operand2 gleich, ist das Ergebnis '''false''', sonst '''true'''. Die Operanden können jeden Datentyp haben, auch verschiedene: Wird eine Zahl mit einem String verglichen, ist das Ergebnis immer '''true'''.
+* '>': Größer als. Liefert '''true''', wenn Operand1 echt größer als Operand2 ist. Die Operanden müssen numerisch sein.
+* <code>'<'</code>: Kleiner als. Liefert '''true''', wenn Operand1 echt kleiner als Operand2 ist. Die Operanden müssen numerisch sein.
+* '>=': Größer oder gleich. Liefert '''true''', wenn Operand1 größer als Operand2 oder wenn beide gleich sind. Die Operanden müssen numerisch sein.
+* '<=': Kleiner oder gleich. Liefert '''true''', wenn Operand1 kleiner als Operand2 ist oder wenn beide gleich sind. Die Operanden müssen numerisch sein.
+
+== Einstelliger logischer Operator ==
+
+Es gibt einen einstelligen logischen Operator, er wird vor den Operanden gestellt:
+
+* '!': logische Negation: Ist der Operand '''true''', wird das Ergebnis '''false''', sonst '''true'''.
+
+== Zweistellige logische Operatoren ==
+
+* '&&': logisches AND: Sind beide Operanden '''true''', ist das Ergebnis '''true''', sonst '''false'''.
+* '||': logisches ODER: Sind beide Operanden '''false''', ist das Ergebnis '''false''', sonst '''true'''.
+
+= String-Operatoren =
+
+Der Datentyp '''String''' kennt zwei zweistellige Operatoren:
+
+* '+': Konkatenation: das Ergebnis ist die Zusammensetzung von Operand1 und Operand2
+* '*': Operand1 hat den Typ String, Operand2 den Typ '''int'''. Das Ergebnis ist das mehrfache Aneinanderreihen von Operand1, genau so oft wie Operand2 angibt.
+Beispiel:
+<pre>void main() {
+  final anrede = 'Herr';
+  final name = 'Huber';
+  print(anrede + ' ' + name);
+  final bewertung = 5;
+  final stern = '*';
+  print('Bewertung: ' + stern * bewertung); 
+}
+</pre>
+* <code>print(anrede + ' ' + name);</code>: Hier werden die 3 Strings mittels '+' zusammengefügt und dann ausgegeben.
+* <code>print('Bewertung: ' + stern * bewertung);</code>: Da '*' höhere Präzedenz als '+' hat, wird zuerst die <code>stern * bewertung</code> berechnet, was '*****' ergibt. Diese Zwischenergebnis wird an 'Bewertung: ' angehängt und ausgegeben.

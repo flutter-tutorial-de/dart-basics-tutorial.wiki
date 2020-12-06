@@ -38,19 +38,25 @@ Minifunktionen enthalten im Funktionsrumpf nur genau eine Formel.
 
 * Die Parameterliste ist entweder leer oder eine Aufzählung von Parametern: ''parameter-typ'' ''parameter-name''
 
+== Namenskonvention ==
+
+* Der Name einer Funktion beginnt mit einem Kleinbuchstaben.
+* Wenn möglich, verwende ein Verb als name: berechne() statt formel(). Zusammen mit der Namenskonvention für Variable (nämlich Substantiv) ergibt das weniger Überschneidungen.
+* Setzt sich der Name aus mehreren Teilen zusammen, ist die "Kamelschreibweise" (camel case) üblich: Die Anfangsbuchstaben von Wörtern werden groß geschrieben: holeKonfiguration(), getService()
+
 == Aufgabe ==
 
 Gib eine Liste aus, in der Durchmesser, Oberfläche und Volumen einer Kugel für 0.1, 1, 10, 100 und 1000 mm gegenübergestellt werden.
 
 == Musterlösung ==
 <pre>void main() {
-  var pi = 3.14159265;
+  const pi = 3.14159265;
   double oberflaeche(double radius) => radius*radius*4*pi;
   double volumen(double radius) => radius*radius*radius*4/3*pi;
   print("Durchmesser: Fläche: Volumen:");
   for (var durchmesser=0.1; durchmesser<=1000; durchmesser*=10){
-     var flaeche = oberflaeche(durchmesser/2);
-     var vol = volumen(durchmesser/2);
+     final flaeche = oberflaeche(durchmesser/2);
+     final vol = volumen(durchmesser/2);
      print("$durchmesser $flaeche $vol");
   }
 }
@@ -131,7 +137,7 @@ int zufall() {
   return _seed;
 }
 String vokal(){
-  var auswahl = zufall();
+  final auswahl = zufall();
   switch(auswahl % 6){
   case 0: return 'a';
   case 1: return 'e';
@@ -143,7 +149,7 @@ String vokal(){
   return '';
 }
 String konsonant(){
-  var auswahl = zufall();
+  final auswahl = zufall();
   switch(auswahl % 7){
   case 0: return 'P';
   case 1: return 'M';

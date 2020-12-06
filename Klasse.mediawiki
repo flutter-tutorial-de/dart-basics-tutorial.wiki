@@ -1,0 +1,37 @@
+= Einleitung =
+
+Eine wichtige Entwicklungstrategie in der Programmierung ist die '''Objektorientierung''', auch objektorientierte Programmierung (englisch: object oriented programming). Oft abgekürzt mit '''OO'''.
+
+Dart unterstützt Objektorientierung mit Klassen.
+
+Eine Klasse ist benutzerdefinierter Datentyp. Sie enthält:
+* Klassenvariablen, auch Eigenschaften oder Attribute genannt: das sind klassenspezifische Variablen
+* Methoden: das sind klassenspezifische Funktionen, die Klassenvariablen auswerten oder verändern.
+
+Eine Klasse ist ein Datentyp, d.h. wir können Variablen mit diesem Typ definieren. Aber wie bekommt die Variable einen Wert?
+Das geschieht durch eine spezielle Methode der Klasse, genannt Konstruktor. 
+Dieser Vorgang wird '''Instanziierung''' der Klasse genannt. Das Ergebnis wird ein '''Objekt der Klasse''' genannt.
+Der Konstruktor liefert also ein Objekt der Klasse.
+
+Eine Klasse sollte ein Objekt in der realen Welt modellieren, beispielsweise eine Adresse. Die Eigenschaften der Adresse, die relevant sind, tauchen dann als Attribute der Klasse auf, Aktionen damit als Methoden.
+
+= Bespiel =
+
+<pre>class Person {
+  final String name;
+  final int geburtsjahr;
+  Adresse(this.name, this.geburtsjahr);
+  void drucke() => print('$name: $geburtsjahr');
+  void alter(int heuer) => heuer - geburtsjahr;
+}
+void main(){
+  final person = Person('Huber', 1989);
+  person.drucke();
+  final alter = person.alter(2020);
+  print("Alter: $alter");
+}
+</pre>
+
+
+
+

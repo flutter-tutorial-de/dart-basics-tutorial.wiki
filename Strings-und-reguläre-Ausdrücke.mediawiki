@@ -33,23 +33,47 @@ final csvData = """1;'Adam Aster'
 """;
 </pre>
 
-== Interpolation ==
+= Interpolation =
 
 Interpolation von Stringkonstanten bedeutet, dass diese auf Platzhalter untersucht werden, die dann durch die Werte der Platzhalter ersetzt werden.
 * Platzhalter beginnen mit dem Dollarzeichen '$'.
 * Folgt dem $ ein Name, wird das als Variablennamen interpretiert. <code>const name 'adam'; final anrede = 'Herr $name';</code>
 * Folgt dem $ ein mit geweiften Klammer eingeschlossener Text, wird dieser Text als Programmcode interpretiert:
-** final set = <int>{1, 2, 3}; print('Länge: ${set.length} Wert: ${3.77+4*99}');<code>
+<pre>final set = <int>{1, 2, 3}; print('Länge: ${set.length} Wert: ${3.77+4*99}');
+</pre>
 * Interpolation findet bei alle Stringkonstanten (also mit allen 4 Delimitern) statt, die nicht als "raw" markiert sind.
 
-== Stringmanipulationen ==
+= Stringmanipulationen =
+
 Strings sind unveränderliche Objekte: sie können nicht verändert werden. Stringmanipulation bedeutet also nur, Eigenschaften eines Strings abzufragen oder  aus einem oder mehreren Strings einen neuen String zu erzeugen.
 
 <pre>void main(){
-  const table = '''1,adam,2020
-2,berta,1998
-3,charly,2010''';
-  print('Zeichenzahl: ${table.length} Tabelle:\n$table');
-  print(table.contains('berta') ? 'berta gefunden' : 'berta nicht gefunden');
-  
-</pre>
+  const leader = 'adam';
+  const member = 'berta';
+  print('length(): ${leader.length}');
+  print('contains(a): ${leader.contains("a")}');
+  print('substring(0,2): ${leader.substring(0, 2)}');
+  print('compareTo: ${leader.compareTo(member)}');
+  print('endsWith(m): ${leader.endsWith("m")}');
+  print('startsWith(ad): ${leader.startsWith("ad")}');
+  print('indexOf(m): ${leader.indexOf("m")}');
+  print('lastIndexOf(a): ${leader.indexOf("a")}');
+  print('padLeft(): ${leader.padLeft(10, '.')}');
+  print('padRight(): ${leader.padRight(10, '.')}');
+  print('replaceAll: ${leader.replaceAll('a', 'A')}');
+  print('replaceFirst: ${leader.replaceFirst('a', 'A')}');
+  const names = 'bob,jonny';
+  final list = names.split(',');
+  print('toLowerCase(): ${leader.toLowerCase()}');
+  print('toUpperCase(): ${leader.toUpperCase()}');
+}</pre>
+* <code>leader.length</code> liefert die Länge des Strings.
+* <code>leader.contains("a")</code> testet, ob der Teilstring 'a' in leader vorkommt, liefert also '''true'''.
+* <code>leader.compareAt(member)</code> vergleicht den Inhalt von leader mit dem Text Inhalt von member. Ist leader alfabetisch "kleiner" als member, wird ein negativer Wert, z.B. -1, geliefert. Sind die Strings gleich, ergibt compareAt() 0, sonst einen positiven Wert, z.B. 1.
+* <code>leader.endsWith("m")</code> testet, ob "m" am Ende des Strings steht.
+* <code>leader.startWith("m")</code> testet, ob "m" am Anfang des Strings steht.
+* <code>leader.padLeft(10, '.')</code> verlängert leader auf die Länge 10, mit führenden Füllzeichen '.'.
+* <code>leader.padRight(10, '.')</code> verlängert leader auf die Länge 10, mit nachfolgenden Füllzeichen '.'.
+* <code>replaceAll('a', 'A')</code> ersetzt alle 'a' in leader durch 'A', genauer einer Kopie von leader, denn leader wird nicht verändert.
+* <code>replaceFirst('a', 'A')</code> ersetzt das erste Auftreten von 'a' in leader durch 'A'.
+* <code>names.split(',')</code> zerteilt den String in Teilstrings, wobei ',' als Trennzeichen benutzt wird. Es entsteht also eine Liste mit 2 Elementen, <code>[ 'bob', 'jonny']</code>.

@@ -5,5 +5,5 @@
 * [[Funktion]]
 * [[Formel]]
 * [[Container]]
-* [[Strings und reguläre Ausdrücke]]
+* [[String und regulärer Ausdruck]]
 * [[Klasse]]

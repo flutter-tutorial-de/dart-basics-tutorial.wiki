@@ -106,6 +106,7 @@ Hier wird mit einer speziellen Notation die Suche beschrieben.
 ** \w ein Wortzeichen, das sind die Buchstaben 'a'..'z' und 'A'..'Z', die Dezimalziffern '0'..'9' und der Unterstrich
 ** \w+: eine nichtleere Folge von Wortzeichen
 ** Die runden Klammern gruppieren den gefundenen Teilstring. Die Gruppen können dann später abgefragt werden. Gruppe1 ist also eine Dezimalzahl (evt. mit mehreren Ziffern), Gruppe2 ist ein Wort
+* <code>for (var line in heap.split('\n'))</code> Der mehrzeilige Text wird mit split('\n') in eine Liste von Einzelzeilen zerlegt, die dann dank der '''for'''-Schleife Zeile für Zeile abgearbeitet wird.
 * <code>final match = regExp.firstMatch(line);</code> erledigt die Suche: Das Ergebnis ist entweder null (dann passt line nicht zum Suchtext) oder ein Objekt, das das Suchergebnis repräsentiert.
 * <code>match.group(1)</code> liefert die erste Gruppe (also den Text, der in der Suchsprache mit den ersten Klammern markiert ist.
 

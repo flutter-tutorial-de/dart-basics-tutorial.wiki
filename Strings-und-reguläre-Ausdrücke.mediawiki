@@ -77,3 +77,38 @@ Strings sind unveränderliche Objekte: sie können nicht verändert werden. Stri
 * <code>replaceAll('a', 'A')</code> ersetzt alle 'a' in leader durch 'A', genauer einer Kopie von leader, denn leader wird nicht verändert.
 * <code>replaceFirst('a', 'A')</code> ersetzt das erste Auftreten von 'a' in leader durch 'A'.
 * <code>names.split(',')</code> zerteilt den String in Teilstrings, wobei ',' als Trennzeichen benutzt wird. Es entsteht also eine Liste mit 2 Elementen, <code>[ 'bob', 'jonny']</code>.
+
+= Reguläre Ausdrücke =
+Ein mächtiges Mittel für die Suche in Strings sind reguläre Ausdrücke (englisch: regular expressions).
+Hier wird mit einer speziellen Notation die Suche beschrieben.
+
+== Beispiel ==
+
+<pre>void main(){
+  String heap = '''Id,Name
+1,adam
+2,bob
+3,bunny
+''';
+  final regExp = RegExp(r'(\d+),(\w+)');
+  for (var line in heap.split('\n')){
+    final match = regExp.firstMatch(line);
+    if (match != null){
+      print('Id: ${match.group(1)} Name: ${match.group(2)}');
+    }
+  } 
+}</pre>
+* Zuerst wird ein mehrzeiliger Text definiert mit dem Namen heap.
+* <code>final regExp = RegExp(r'(\d+),(\w+)');</code> definiert den regulären Ausdruck. Da der Gegenstrich '\' Teil der Suchsprache ist, wird ein "roher" String mit Präfix 'r' verwendet.
+* <code>\d+</code> Bedeutung der der Suchsprache:
+** \d eine Dezimalziffer
+** \d+ eine nichtleere Folge von Dezimalziffern
+** \w ein Wortzeichen, das sind die Buchstaben 'a'..'z' und 'A'..'Z', die Dezimalziffern '0'..'9' und der Unterstrich
+** \w+: eine nichtleere Folge von Wortzeichen
+** Die runden Klammern gruppieren den gefundenen Teilstring. Die Gruppen können dann später abgefragt werden. Gruppe1 ist also eine Dezimalzahl (evt. mit mehreren Ziffern), Gruppe2 ist ein Wort
+* <code>final match = regExp.firstMatch(line);</code> erledigt die Suche: Das Ergebnis ist entweder null (dann passt line nicht zum Suchtext) oder ein Objekt, das das Suchergebnis repräsentiert.
+* <code>match.group(1)</code> liefert die erste Gruppe (also den Text, der in der Suchsprache mit den ersten Klammern markiert ist.
+
+<hr>
+Weiter geht es mit Kapitel [[Klasse]].
+

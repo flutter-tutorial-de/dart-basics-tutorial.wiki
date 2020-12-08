@@ -1,10 +1,10 @@
 = Einleitung =
 
-Im Folgenden werden zwei neue Typen vorgestellt, die das Programmieren in Dart einfacher machen: Listen und Maps.
+Im Folgenden werden drei neue Typen vorgestellt, die das Programmieren in Dart einfacher machen: Listen, Maps und Mengen.
 
-= Listen =
+= Liste (List) =
 
-Eine Liste ist ein Behälter, der Elemente von gleichem Datentyp enthalten kann. Die Elemente habe eine Reihenfolge, die sich durch das Einfügen ergibt. Mittels des Index (der Positionsnummer, beginnend mit 0) kann auf ein Listenelement zugegriffen werden.
+Eine Liste (Datentyp List) ist ein Behälter, der Elemente von gleichem Datentyp enthalten kann. Die Elemente habe eine Reihenfolge, die sich durch das Einfügen ergibt. Mittels des Index (der Positionsnummer, beginnend mit 0) kann auf ein Listenelement zugegriffen werden.
 
 Beispiel 1: <code>final hours = [ 2, 4, 6, 8 ];</code>
 * Hier wird eine Liste namens hours definiert, die die Ganzzahlen 2, 4, 6 und 8 enthält.
@@ -18,13 +18,15 @@ Beispiel 2:
   final element1 = users[0];
   final element2 = users[1];
   print('Anzahl: $userCount Elemente: $element1 $element2');
+  print('Benutzer ' + (users.isEmpty() ? 'nicht ' : '') + 'vorhanden');
 }
 </pre>
 * Erst wird eine Liste namens users definiert, die leer ist (kein Element zwischen den eckigen Klammern). Der Datentyp wird als String festgelegt.
 * Dann werden 2 Elemente eingetragen. Das geschieht nicht durch Zuweisung, sondern durch die Methode add(). Eine Methode ist eine Art Funktion, die mittels '.' an den Variablennamen users angehängt wird und die Variable in diesem Fall ändert. Näheres in Kapitel [[Klasse]].
-* <code>users.length</code>: Mit dem Attribut length wird die Anzahl der Elemente in der Liste users abgefragt.
-* <code>users[0]</code>: Liefert das Element mit Positionsnummer 0, das erste Element.
-* <code>users[1]</code>: Liefert das Element mit Positionsnummer 1, das zweite Element.
+* <code>users.length</code> Mit dem Attribut length wird die Anzahl der Elemente in der Liste users abgefragt.
+* <code>users[0]</code> Liefert das Element mit Positionsnummer 0, das erste Element.
+* <code>users[1]</code> Liefert das Element mit Positionsnummer 1, das zweite Element.
+* <code>users.isEmpty() ? 'nicht ' : ''</code> Prüfung, ob Liste leer ist.
 
 == for-Schleife ==
 
@@ -61,11 +63,51 @@ Der Datentyp aller Schlüssels einer Map sind gleich, der Datentyp aller Werte s
   }
 }
 </pre>
-* <code>final yearOfUser = <String, int>{};</code>: Wir vereinbaren eine Variable yearOfUser mit Schlüsseltyp '''String''' und Wertetyp '''int''' und initialisieren sie mit 2 Schlüssel-Wert-Paaren.
+* <code>final yearOfUser = <String, int>{};</code> Wir vereinbaren eine Variable yearOfUser mit Schlüsseltyp '''String''' und Wertetyp '''int''' und initialisieren sie mit 2 Schlüssel-Wert-Paaren.
 * <code>yearOfUser['adam'] = 1970;</code> Wir fügen ein Paar mit Schlüssel 'adam' und Wert 1970 hinzu.
-* <code>if (! yearOfUser.containsKey('joe'))</code>: Hier wird abgefragt, ob der Schlüssel 'joe' in der Map vorkommt.
-* <code>for (var user in yearOfUser.keys())</code>: Die Methode keys() liefert eine Liste der Schlüssel der Map yearOfUser. Die Schleife durchläuft also alle Schlüssel der Map, d.h. die Variable user bekommt der Reihe nach alle Schlüssel zugewiesen.
-* <code>final year = yearOfUser[user];</code>: Es wird das Geburtsjahr des Benutzers aus der Map geholt.
+* <code>if (! yearOfUser.containsKey('joe'))</code> Hier wird abgefragt, ob der Schlüssel 'joe' in der Map vorkommt.
+* <code>for (var user in yearOfUser.keys())</code> Die Methode keys() liefert eine Liste der Schlüssel der Map yearOfUser. Die Schleife durchläuft also alle Schlüssel der Map, d.h. die Variable user bekommt der Reihe nach alle Schlüssel zugewiesen.
+* <code>final year = yearOfUser[user];</code> Es wird das Geburtsjahr des Benutzers aus der Map geholt.
+
+= Menge (Set) =
+
+Eine Menge (Datentyp '''Set''') ist eine spezielle Form der Map, bei der kein Wert existiert, sondern nur ein Schlüssel.
+Im Unterschied zur Liste kann jeder Schlüssel nur einmal in der Menge existieren. Der Datentyp ist für alle Schlüssel gleich.
+
+= Beispiel =
+void show(String prefix, Set set) {
+  var rc = '(';
+  for (var item in set) {
+    rc += ' $item';
+  }
+  print('$prefix: $rc)');
+}
+void main(){
+  final set1 = <int>{};
+  set1.add(1);
+  set1.add(1000);
+  show('set1', set1);
+  if (! set1.contains(1)){
+    print('1 gefunden');
+  }
+  set1.addAll({ 2, 4});
+  show('jetzt mit 2,4', set1);
+  final set2 = set1.union({2, 3, 5});
+  show('Vereinigung mit (2, 3, 5):', set2);
+  final set3 = set1.intersection({1, 3, 1000});
+  show('Schnitt mit (1, 3, 1000)', set3);
+  final set4 = set1.difference({2, 3, 1000});
+  show('Differenz zu (2, 3, 1000):', set4); 
+}
+</pre>
+* Die Funktion show() zeigt einen Vorspann und dann die Elemente einer Liste. Dazu werden alle Elemente mittels einer '''for'''-Schleife durchlaufen.
+* <code>final set1 = <int>{};</code> Es wird eine leere Menge vereinbart (nichts zwischen den geschweiften Klammern), mit Datentyp '''int'''.
+* <code>set1.add(1);</code> Es wird ein einzelnes Element zur Menge hinzugefügt.
+* <code>if (! set1.contains(1))</code> Hier wird abgefragt, ob die Zahl 1 schon in der Menge enthalten ist.
+* <code>set1.addAll({ 2, 4});</code> Hier wird die Menge <code>{ 2, 4}</code> zur Menge set1 hinzugefügt.
+* <code>final set2 = set1.union({2, 3, 5});</code> union() bildet die Vereinigungsmenge von set1 und der angegebenen Menge <code>{2, 3, 5}</code>: Die Vereinigung von 2 Mengen sind alle Elemente der einen und die der zweiten, wobei es (wie immer bei Mengen) keine Dupletten gibt.
+* <code>final set3 = set1.intersection({1, 3, 1000});</code> intersection() bildet die Schnittmenge, das ist die Menge der Elemente, die in beiden Mengen vorkommen.
+* <code>final set3 = set1.difference({2, 3, 1000});</code> difference() zieht von set1 die Menge <code>{2, 3, 1000}</code> ab, d.h. die Ergebnismenge ist set1 ohne die Elemente <code>{2, 3, 1000}</code>.
 
 <hr>
 Weiter geht es mit Kapitel [[Klasse]].

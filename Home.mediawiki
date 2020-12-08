@@ -26,4 +26,5 @@ Wer Fragen hat, richtet diese an flutter_tutor@hamatoma.de
 * [[Funktion]]
 * [[Formel]]
 * [[Container]]
+* [[String und regulärer Ausdruck]]
 * [[Klasse]]

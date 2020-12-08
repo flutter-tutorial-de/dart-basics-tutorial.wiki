@@ -112,5 +112,5 @@ void main(){
 * <code>final set3 = set1.difference({2, 3, 1000});</code> difference() zieht von set1 die Menge <code>{2, 3, 1000}</code> ab, d.h. die Ergebnismenge ist set1 ohne die Elemente <code>{2, 3, 1000}</code>.
 
 <hr>
-Weiter geht es mit Kapitel [[Strings und reguläre Ausdrücke]].
+Weiter geht es mit Kapitel* [[String und regulärer Ausdruck]].
 

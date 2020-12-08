@@ -27,6 +27,8 @@ Beispiel 2:
 * <code>users[0]</code> Liefert das Element mit Positionsnummer 0, das erste Element.
 * <code>users[1]</code> Liefert das Element mit Positionsnummer 1, das zweite Element.
 * <code>users.isEmpty() ? 'nicht ' : ''</code> Prüfung, ob Liste leer ist.
+Dem ganz aufmerksamen Leser wird auffallen, dass die Liste mit <code>final users</code> als unveränderlich markiert ist, 
+aber dann problemlos geändert werden kann: die Variable ist ja ein Container, und der Container (als Behälter) wird nicht geändert, sondern nur der Inhalt.
 
 == for-Schleife ==
 
@@ -110,5 +112,5 @@ void main(){
 * <code>final set3 = set1.difference({2, 3, 1000});</code> difference() zieht von set1 die Menge <code>{2, 3, 1000}</code> ab, d.h. die Ergebnismenge ist set1 ohne die Elemente <code>{2, 3, 1000}</code>.
 
 <hr>
-Weiter geht es mit Kapitel [[Klasse]].
+Weiter geht es mit Kapitel [[Strings und reguläre Ausdrücke]].
 

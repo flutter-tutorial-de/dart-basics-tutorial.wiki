@@ -9,7 +9,7 @@ eingehalten, gibt er einen Fehler aus.
 
 == Formatfreiheit ==
 
-'''Dart''' ist eine formatfreie Sprache, d.h. die Sprachelemente können beliebig auf verschiedene Zeilen verteilt werden bzw. mit Leerzeichen ergänzt werden. Im Gegensatz dazu sind die Einrückungen in Python Teil der Syntax.
+'''Dart''' ist eine formatfreie Sprache, d.h. die Sprachelemente können beliebig auf verschiedene Zeilen verteilt werden bzw. mit Leerzeichen ergänzt werden. Im Gegensatz dazu sind die Einrückungen bei der Progranniersprache Python Teil der Syntax.
 
 Auf der anderen Seite gibt es ein Werkzeug, das ein Dart-Programm auf eine "normierte" Form bringen, das sogenannte "Formatieren".
 Ich rate '''dringenst''' dazu, dieses Werkzeug zu benutzen und nicht Zeit mit eigenem Formatieren zu verschwenden.

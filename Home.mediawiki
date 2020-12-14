@@ -13,7 +13,7 @@ Dieses Tutorial benutzt nur [[https://dartpad.pad]] als Programmierumgebung. Es 
 
 * Die Kurse der Reihe nach abarbeiten: Wenn schon Kenntnisse vorhanden sind, reicht ein Überfliegen des Textes.
 * Viele Tipps und Tricks werden in die Kapitel dort eingefügt, wo sie zum ersten Mal benötigt werden bzw. sinnvoll sind.
-* Es werden keine '''Programmierkenntnisse''' vorausgesetzt, es sollten also alle relevanten Aspekte in den Kapiteln angesprochen/erklärt werden. Wenn nicht, bitte an flutter_tutor@hamatoma.de melden
+* Es werden keine Programmierkenntnisse vorausgesetzt, es sollten also alle relevanten Aspekte in den Kapiteln angesprochen/erklärt werden. Wenn nicht, bitte an flutter_tutor@hamatoma.de melden
 
 Wer Fragen hat, richtet diese an flutter_tutor@hamatoma.de
 

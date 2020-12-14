@@ -11,8 +11,8 @@ eingehalten, gibt er einen Fehler aus.
 
 '''Dart''' ist eine formatfreie Sprache, d.h. die Sprachelemente können beliebig auf verschiedene Zeilen verteilt werden bzw. mit Leerzeichen ergänzt werden. Im Gegensatz dazu sind die Einrückungen bei der Programmiersprache Python Teil der Syntax.
 
-Auf der anderen Seite gibt es ein Werkzeug, das ein Dart-Programm auf eine "normierte" Form bringen, das sogenannte "Formatieren".
-Ich rate '''dringenst''' dazu, dieses Werkzeug zu benutzen und nicht Zeit mit eigenem Formatieren zu verschwenden.
+Auf der anderen Seite gibt es ein Werkzeug, das ein Dart-Programm in eine "normierte" Form bringt, das sogenannte "Formatieren".
+Ich rate '''dringenst''' dazu, dieses Werkzeug zu benutzen und nicht Zeit mit eigenem Formatieren zu verschwenden!
 
 = Das erste Programm =
 Für das erste Programm verwenden wir einen Browser mit der Adresse [https://dartpad.dev]. Öffne diese Adresse in einem 2.ten Fenster des Browsers, damit du diese Anleitung und das Dartpad gleichzeitig auf dem Bildschirm siehst.
@@ -92,4 +92,4 @@ Viele Programmierer (und ich auch) befolgen die Konvention, immer die Klammervar
 
 Grund: weniger Verwechslungsgefahr, leichte Änderbarkeit.
 
-Weiter gehts mit dem Kapitel [[Variable]]
+Weiter geht's mit dem Kapitel [[Variable]]

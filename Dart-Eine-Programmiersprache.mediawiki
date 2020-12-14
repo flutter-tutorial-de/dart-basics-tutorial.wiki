@@ -39,7 +39,7 @@ Erklärung:
 * Eine Funktion hat einen Namen, hier "main" und einen "Rumpf", der mit '{' anfängt und mit '}' aufhört.
 * Der genaue Aufbau einer Funktion wird später erklärt.
 * Im Rumpf gibt es "Anweisungen", englisch "statements".
-* Unser Rumpf hat die Anweisung <code>print("Hi");</code>, die dafür sorgt, das das, was zwischen den Klammern '(' und ')' steht, ausgegeben wird.
+* Unser Rumpf hat die Anweisung <code>print("Hi");</code>, die dafür sorgt, dass das, was zwischen den Klammern '(' und ')' steht, ausgegeben wird.
 * Der Compiler muss Programmcode von Texten unterscheiden können: Texte werden in Anführungszeichen gesetzt, entweder Gänsefüßchen " oder Apostrophe '
 * <code>print("Hi");</code> heißt also: gib den Text "Hi" aus. Wie du siehst, erscheinen die Anführungszeichen nicht in der Ausgabe, sie dienen ja nur dem Compiler als Hinweis, dass "Hi" ein Text ist.
 * Warum sind die Anführungszeichen nötig: Du willst ein komplettes Dartprogramm ausgeben, das kann dann so aussehen:

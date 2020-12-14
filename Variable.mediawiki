@@ -21,7 +21,7 @@ In der vorigen Aufgabe [[Dart-Eine-Programmiersprache#ein-formelrechner]] ist ei
 
 = Variablentyp =
 
-Wir können den Wert einer Variable ändern:
+Wir können den Wert einer Variable ändern, z. B. wenn ein Schaltjahr vorliegt:
 <pre>void main() {
   var day = 24*60*60;
   var year = day * 365;

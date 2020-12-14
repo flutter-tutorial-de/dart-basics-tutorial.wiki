@@ -15,7 +15,7 @@ Auf der anderen Seite gibt es ein Werkzeug, das ein Dart-Programm in eine "normi
 Ich rate '''dringenst''' dazu, dieses Werkzeug zu benutzen und nicht Zeit mit eigenem Formatieren zu verschwenden!
 
 = Das erste Programm =
-Für das erste Programm verwenden wir einen Browser mit der Adresse [https://dartpad.dev]. Öffne diese Adresse in einem zweiten Fenster des Browsers, damit du diese Anleitung und das Dartpad gleichzeitig auf dem Bildschirm siehst.
+Für das erste Programm verwenden wir einen Browser mit der Adresse [https://dartpad.dev]. Öffne diese Adresse in einem zweiten Fenster des Browsers, damit du diese Anleitung und das Dartpad gleichzeitig auf dem Bildschirm sehen kannst.
 
 * klick rechts oben auf "Samples", dann den Eintrag "Hello World"
 

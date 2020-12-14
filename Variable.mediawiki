@@ -16,7 +16,7 @@ In der vorigen Aufgabe [[Dart-Eine-Programmiersprache#ein-formelrechner]] ist ei
 = Namenskonvention =
 
 * Der Name einer Variablen beginnt mit einem Kleinbuchstaben.
-* Verwende wenn möglich ein Substantiv, zum Beispiel eine Eigenschaft als Name: farbe = 'rot'; 
+* Verwende wenn möglich ein Substantiv, beispielsweise eine Eigenschaft als Name: farbe = 'rot'; 
 * Setzt sich der Name aus mehreren Teilen zusammen, ist die "Kamelschreibweise" (camel case) üblich: Die Anfangsbuchstaben von Wörtern werden groß geschrieben. Beispiel: hintergrundFarbe
 
 = Variablentyp =

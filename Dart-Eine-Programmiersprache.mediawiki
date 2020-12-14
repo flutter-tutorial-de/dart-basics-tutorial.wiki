@@ -17,9 +17,9 @@ Ich rate '''dringenst''' dazu, dieses Werkzeug zu benutzen und nicht Zeit mit ei
 = Das erste Programm =
 Für das erste Programm verwenden wir einen Browser mit der Adresse [https://dartpad.dev]. Öffne diese Adresse in einem zweiten Fenster des Browsers, damit du diese Anleitung und das Dartpad gleichzeitig auf dem Bildschirm sehen kannst.
 
-* klick rechts oben auf "Samples", dann den Eintrag "Hello World"
+* Klicke rechts oben auf "Samples", dann auf den Eintrag "Hello World"
 
-Es erscheint dann links das Programm:
+Es erscheint links das Programm:
 <pre>void main() {
   for (var i = 0; i < 4; i++) {
     print('hello $i');
@@ -42,7 +42,7 @@ Erklärung:
 * Unser Rumpf hat die Anweisung <code>print("Hi");</code>, die dafür sorgt, dass das, was zwischen den Klammern '(' und ')' steht, ausgegeben wird.
 * Der Compiler muss Programmcode von Texten unterscheiden können: Texte werden in Anführungszeichen gesetzt, entweder Gänsefüßchen " oder Apostrophe '
 * <code>print("Hi");</code> heißt also: gib den Text "Hi" aus. Wie du siehst, erscheinen die Anführungszeichen nicht in der Ausgabe, sie dienen ja nur dem Compiler als Hinweis, dass "Hi" ein Text ist.
-* Warum sind die Anführungszeichen nötig: Du willst ein komplettes Dartprogramm ausgeben, das kann dann so aussehen:
+* Warum sind die Anführungszeichen nötig? Beispiel: Du willst ein komplettes Dartprogramm ausgeben, das folgendermaßen aussieht:
 <pre>void main() {
  print("void main { print('Hallo'); }"); 
 }

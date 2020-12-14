@@ -52,20 +52,20 @@ Jetzt wird auch klar, warum sowohl " als auch ' als Textbegrenzer (engl. "delimi
 
 = Ein Formelrechner =
 
-Bitte das vorige Programm ändern in (Markiere den Programmtext mit der Maus, drücke Strg-C (für "copy"), und füge es im Dartpad ein mit Strg-V):
+Bitte das vorige Programm ändern in (markiere den Programmtext mit der Maus, kopiere ihn mit Strg-C und füge ihn im Dartpad ein mit Strg-V):
 <pre>void main() {
-  print(3.5*7+4.2*9-3/(32.7-333.1));
+  print(3.5*7+4.2*9-3/(32.7-33.1));
 }
 </pre>
 * Immer brav den Button "Run" drücken, dann wird das Programm ausgeführt.
-* Anmerkung: Zahlen werden im Englischen mit Dezimalpunkt statt Dezimalkomma geschrieben, daher steht da 3.5 statt 3,5 usw
-* Das Programm beherrscht die Regel "Mal vor Plus" (auch als "Punkt vor Strich" bekannt) und kann Klammern, also 3/(32.7-33.1)
-* Ergebnis kannst du in einem Taschenrechner überprüfen.
-* Denk dran: die äußeren runden Klammer sind Teil der Syntax von print, dürfen also nicht weggelassen werden.
+* Anmerkung: Zahlen werden im Englischen mit Dezimalpunkt statt Dezimalkomma geschrieben, daher steht da 3.5 statt 3,5 usw.
+* Das Programm beherrscht die Regel "Mal vor Plus" (auch als "Punkt vor Strich" bekannt) und berücksichtigt Klammern, also 3/(32.7-33.1)
+* Das Ergebnis kannst du mit einem Taschenrechner überprüfen.
+* Denk dran: die äußeren runden Klammer sind Teil der Syntax der Anweisung "print", dürfen also nicht weggelassen werden.
 
 == Aufgabe ==
 
-Berechne, wieviel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
+Berechne, wie viel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
 <pre>void main() {
   print('Tag:');
   print(24*60*60);
@@ -74,8 +74,8 @@ Berechne, wieviel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
 }
 </pre>
 * Wir können also nicht nur eine print-Anweisung geben, sondern auch mehrere hintereinander.
-* Wir geben abwechselnd einen Text und dann eine Zahl aus
-* die print-Anweisung fügt automatisch einen Zeilenwechsel ein.
+* Wir geben abwechselnd einen Text und dann eine Zahl aus.
+* Die print-Anweisung fügt automatisch einen Zeilenwechsel ein.
 
 = Anweisungsblock =
 
@@ -90,6 +90,6 @@ Berechne, wieviel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
 '''Hinweis:''' Ein Anweisungsblock kann auch eine einzelne Anweisung (dann ohne Klammern) sein. 
 Viele Programmierer (und ich auch) befolgen die Konvention, immer die Klammervariante zu benutzen, auch wenn es nur eine Anweisung darin gibt.
 
-Grund: weniger Verwechslungsgefahr, leichte Änderbarkeit.
+Der Grund dafür ist die geringere Verwechslungsgefahr und die leichte Änderbarkeit.
 
 Weiter geht's mit dem Kapitel [[Variable]]

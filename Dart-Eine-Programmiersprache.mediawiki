@@ -61,7 +61,7 @@ Bitte ändere das vorige Programm in (markiere den Programmtext mit der Maus, ko
 * Anmerkung: Zahlen werden im Englischen mit Dezimalpunkt statt Dezimalkomma geschrieben, daher steht im Programmtext statt "3,5" die Zahl als "3.5" usw.
 * Das Programm beherrscht die Regel "Punkt vor Strich" und berücksichtigt Klammern, also 3/(32.7-33.1)
 * Das Ergebnis kannst du mit einem Taschenrechner überprüfen.
-* Denk dran: die äußeren runden Klammer sind Teil der Syntax der Anweisung "print", dürfen also nicht weggelassen werden.
+* Denk dran: die äußeren runden Klammer sind Teil der Syntax der Anweisung print, dürfen also nicht weggelassen werden.
 
 == Aufgabe ==
 
@@ -85,7 +85,7 @@ Berechne, wie viel Sekunden ein Tag und ein normales Jahr (kein Schaltjahr) hat.
 
 * Ein Anweisungsblock ist also eine Folge von Anweisungen, umrahmt von geschweiften Klammern.
 * Die Anweisungen eines Anwendungsblocks werden in der Reihenfolge abgearbeitet, in der sie notiert sind.
-* '''Hinweis:''' die Funktion "main" enthält einen Anweisungsblock
+* '''Hinweis:''' die Funktion main enthält einen Anweisungsblock.
 
 '''Hinweis:''' Ein Anweisungsblock kann auch eine einzelne Anweisung (dann ohne Klammern) sein. 
 Viele Programmierer (und ich auch) befolgen die Konvention, immer die Klammervariante zu benutzen, auch wenn es nur eine Anweisung darin gibt.

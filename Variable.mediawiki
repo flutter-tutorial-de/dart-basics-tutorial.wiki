@@ -1,6 +1,6 @@
 = Motivation für Variable =
 
-In der vorigen Aufgabe [[Dart-Eine-Programmiersprache#ein-formelrechner]] haben wir eine Wiederholung drin: 24*60*60 kommt 2 mal vor. Das machen wir jetzt anders: Wir merken uns das Zwischenergebnis von 24*60*60 und verwenden es zur Berechnung der Jahressekunden:
+In der vorigen Aufgabe [[Dart-Eine-Programmiersprache#ein-formelrechner]] ist eine Wiederholung enthalten: 24*60*60 kommt doppelt vor. Das wollen wir nun ändern: Wir merken uns das Zwischenergebnis von 24*60*60 und verwenden es zur Berechnung der Jahressekunden:
 <pre>void main() {
   var day = 24*60*60;
   var year = day * 365;
@@ -9,15 +9,15 @@ In der vorigen Aufgabe [[Dart-Eine-Programmiersprache#ein-formelrechner]] haben 
 </pre>
 * Wir definieren eine '''"Variable"''', das ist nichts anderes als ein Platzhalter für einen Wert. Das geschieht mit dem Wort '''var''' und einem Namen, hier "day".
 * der Variablen namens "day" weisen wir einen Wert zu, hier das Ergebnis der Formel 24*60*60: <code>var day = 24*60*60;</code>
-* Jetzt können wir statt der Formel die Variable verwenden, das machen wir bei der Zuweisung an die 2.te Variable: <code>var year = day*365;</code>
+* Jetzt können wir statt der Formel die Variable verwenden und benutzen die für die Berechnung der zweiten Variable: <code>var year = day*365;</code>
 * Wir können also die Variable day einfach in einer Formel verwenden. Der Compiler schaut nach, welchen Wert die Variable day hat und setzt diesen Wert in die Formel <code>day * 365</code> ein.
-* Wir dürfen Variablen auch in einem Text verwenden und zwar mit einem vorausgehenden Dollar '$'. Daher funktioniert die Anweisung <code>print('Tag: $day Jahr: $year');</code>
+* Wir dürfen Variablen auch in einem Text verwenden und zwar mit einem vorausgehenden Dollarzeichen '$'. Daher funktioniert die Anweisung <code>print('Tag: $day Jahr: $year');</code>
 
 = Namenskonvention =
 
 * Der Name einer Variablen beginnt mit einem Kleinbuchstaben.
-* Wenn möglich, verwende ein Substantiv, zum Beispiel eine Eigenschaft als Name: farbe = 'rot'; 
-* Setzt sich der Name aus mehreren Teilen zusammen, ist die "Kamelschreibweise" (camel case) üblich: Die Anfangsbuchstaben von Wörtern werden groß geschrieben: hintergrundFarbe
+* Verwende wenn möglich ein Substantiv, zum Beispiel eine Eigenschaft als Name: farbe = 'rot'; 
+* Setzt sich der Name aus mehreren Teilen zusammen, ist die "Kamelschreibweise" (camel case) üblich: Die Anfangsbuchstaben von Wörtern werden groß geschrieben. Beispiel: hintergrundFarbe
 
 = Variablentyp =
 
@@ -31,9 +31,9 @@ Wir können den Wert einer Variable ändern:
 }
 </pre>
 * Wir addieren zu year einfach noch einen Tag und weisen das Ergebnis der Variablen year zu.
-* Da die Variable year ja schon existiert, darf kein "var" mehr davor stehen, das ist nur bei der ersten Verwendung, der Definition, notwendig.
+* Da die Variable year ja schon existiert, darf nicht mehr der Ausdruck "var" davor stehen. Das ist nur bei der jeweils ersten Verwendung einer Variablen, der sogenannten Definition, notwendig.
 
-Da wir jetzt den Wert ändern können, probieren wir mal aus:
+Da wir nun den Wert einer Variablen ändern können, probieren wir folgendes aus:
 <pre>void main() {
   var day = 24*60*60;
   day = 'Tag';
@@ -45,8 +45,7 @@ Dartpad unterstreicht jetzt <code>'Tag'</code>, was einen Fehler anzeigt: Rechts
 * Der Wert des Typs 'String' darf nicht einer Variablen mit Typ 'int' zugewiesen werden - Zeile 7
 
 Wir haben der Variablen day zuerst eine Zahl zugewiesen, nämlich das Ergebnis der Formel 24*60*60.
-Dart ist eine "typisierte" Sprache, d.h. eine Variable darf ihren Datentyp nicht ändern. Das ist höchst sinnvoll, da damit viele
-Fehler schon vom Compiler erkannt werden können und nicht erst zur Laufzeit des Programms gemerkt werden.
+Dart ist eine "typisierte" Sprache, d.h. eine Variable darf ihren Datentyp nicht ändern. Das ist höchst sinnvoll, da damit viele Fehler schon vom Compiler und nicht erst zur Laufzeit des Programms erkannt werden.
 
 Dart kennt unter anderem folgende Datentypen:
 * '''int''': Ganzzahlen, auch negativ

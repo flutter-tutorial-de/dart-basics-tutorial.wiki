@@ -31,7 +31,7 @@ Wir können den Wert einer Variable ändern, z. B. wenn ein Schaltjahr vorliegt:
 }
 </pre>
 * Wir addieren zu year einfach noch einen Tag und weisen das Ergebnis der Variablen year zu.
-* Da die Variable year ja schon existiert, darf nicht mehr der Ausdruck "var" davor stehen. Das ist nur bei der jeweils ersten Verwendung einer Variablen, der sogenannten Definition, notwendig.
+* Da die Variable year bereits existiert, darf nicht mehr der Ausdruck "var" davor stehen. Das ist nur bei der jeweils ersten Verwendung einer Variablen, der sogenannten Definition, notwendig.
 
 Da wir nun den Wert einer Variablen ändern können, probieren wir folgendes aus:
 <pre>void main() {

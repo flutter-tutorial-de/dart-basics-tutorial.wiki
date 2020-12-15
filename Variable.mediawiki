@@ -31,7 +31,7 @@ Wir können den Wert einer Variable ändern, z. B. wenn ein Schaltjahr vorliegt:
 }
 </pre>
 * Wir addieren zu year einfach noch einen Tag und weisen das Ergebnis der Variablen year zu.
-* Da die Variable year bereits existiert, darf nicht mehr der Ausdruck "var" davor stehen. Das ist nur bei der jeweils ersten Verwendung einer Variablen, der sogenannten Definition, notwendig.
+* Da die Variable year bereits existiert, darf nicht mehr der Ausdruck "var" davor stehen. Dies ist nur bei der jeweils ersten Verwendung einer Variablen, der sogenannten Definition, notwendig.
 
 Da wir nun den Wert einer Variablen ändern können, probieren wir folgendes aus:
 <pre>void main() {
@@ -45,7 +45,7 @@ Dartpad unterstreicht jetzt <code>'Tag'</code>, was einen Fehler anzeigt: Rechts
 * Der Wert des Typs 'String' darf nicht einer Variablen mit Typ 'int' zugewiesen werden - Zeile 7
 
 Wir haben der Variablen day zuerst eine Zahl zugewiesen, nämlich das Ergebnis der Formel 24*60*60.
-Dart ist eine "typisierte" Sprache, d.h. eine Variable darf ihren Datentyp nicht ändern. Das ist höchst sinnvoll, da damit viele Fehler schon vom Compiler und nicht erst zur Laufzeit des Programms erkannt werden.
+Dart ist eine "typisierte" Sprache, d.h. eine Variable darf ihren Datentyp nicht ändern. Das ist höchst sinnvoll, da damit viele Fehler schon vom Compiler und nicht erst beim Ausführen des Programms erkannt werden.
 
 Dart kennt unter anderem folgende Datentypen:
 * '''int''': Ganzzahlen, auch negativ
@@ -64,19 +64,19 @@ Dart kennt unter anderem folgende Datentypen:
 }
 </pre>
 * <code>number = 4*3600+3*60+22;</code> ist eine Zuweisung: die Variable number bekommt den Wert 4*3600+3*60+22, also 14602.
-* Warum steht da eine Formel und nicht gleich das Ergebnis 14602? Weil das z.B. eine Umrechnung von Stunden, Minuten und Sekunden in Sekunden ist, was mit der Formel nachvollzogen werden kann. Und der Programmierer muss seinen Kopf nicht mit Kopfrechnen "belasten".
+* Warum steht da eine Formel und nicht gleich das Ergebnis 14602? Weil das beispielsweise eine Umrechnung von Stunden, Minuten und Sekunden in Sekunden ist, was mit der Formel nachvollzogen werden kann. Und der Programmierer muss seinen Kopf nicht mit Kopfrechnen "belasten".
 * Der Compiler erkennt den Typ oft selbstständig: die Formel 33+2 ist die Summe von 2 Ganzzahlen, was wieder eine Ganzzahl ist.
 * Wenn der Typ nicht erkannt werden kann, dann darf nicht "var" bei der Definition der Variablen verwendet werden, sondern der Datentyp: <code>String text2;</code>
 * <code>text2 = text + '!';</code>: text2 wird aus dem Wert von Variable text und einem dahintergesetzten Ausrufezeichen berechnet. Näheres in [[Formel]].
 '''Hinweis:''' Es ist also ein Unterschied, ob <code>var number = 3;</code> oder <code>var number = 3.0;</code> dasteht.
-Im ersten Fall wird eine Variable mit Datentyp "int", im zweiten Fall mit Datentyp double vereinbart.
+Im ersten Fall wird eine Variable mit Datentyp "int", im zweiten Fall mit Datentyp "double" vereinbart.
 
 = Konstanten =
 
 Es gibt noch eine andere Art, einem Wert einen Namen zu geben, die Konstante. 
-Unterschied zur Variable: eine Konstante hat einen Wert, der sich nicht ändert und vom Compiler berechnet werden kann.
+Der Unterschied zur Variable besteht darin, dass eine Konstante hat einen festen Wert hat und vom Compiler berechnet werden kann.
 
-Hinweis: die zweiter Bedingung "vom Compiler berechnet werden kann" wird später erklärt.
+Hinweis: Es gibt noch eine zweite Bedingung für "kann vom Compiler berechnet werden", die später erklärt wird.
 
 == Syntax ==
 '''const''' ''name'' = ''wert'' ;

@@ -67,7 +67,7 @@ Jetzt wird auch klar, warum sowohl " als auch ' als Textbegrenzer (engl. "delimi
 
 Ein Programm besteht im Allgemeinen aus mehreren Funktionen. Es stellt sich die Frage, mit welcher Funktion anfangen werden soll.
 
-Für Dart gilt: Dart beginnt die Ausführung des Programms mit der Funktion <code>main()</code>.
+Für uns gilt: Dart beginnt die Ausführung des Programms mit der Funktion <code>main()</code>.
 
 = Ein Formelrechner =
 

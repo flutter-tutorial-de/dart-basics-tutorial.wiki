@@ -76,7 +76,7 @@ Im ersten Fall wird eine Variable mit Datentyp "int", im zweiten Fall mit Datent
 Es gibt noch eine andere Art, einem Wert einen Namen zu geben, die Konstante. 
 Im Unterschied zu einer Variablen hat eine Konstante einen festen Wert und kann vom Compiler berechnet werden.
 
-Hinweis: Es gibt noch eine zweite Bedingung für "...vom Compiler berechnet werden kann", die jedoch später erklärt wird.
+Hinweis: Es gibt noch eine zweite Bedingung für "...vom Compiler berechnet werden kann", diese wird jedoch später erklärt.
 
 == Syntax ==
 '''const''' ''name'' = ''wert'' ;

@@ -93,9 +93,10 @@ Hinweis: Es gibt noch eine zweite Bedingung für "...vom Compiler berechnet werd
 Dart kennt einen häufig vorkommenden Sonderfall von Variablen, nämlich unveränderliche. Ein Zwischenergebnis ist ein typisches Beispiel.
 Eine unveränderlichen Variable wird mit '''final''' statt '''var''' gekennzeichnet.
 
-Eine '''final'''-Variable muss immer initialisiert werden,etwa mit <code>final String = 12;;</code>. Dagegen führt <code>final String x;</code> zu einem Fehler.
+Eine '''final'''-Variable muss immer initialisiert werden,etwa mit <code>final String = 12;</code>. Dagegen führt <code>final String x;</code> zu einem Fehler.
 
 '''Hintergrund:''' Wenn der Compiler weiß, dass sich die Variable nicht ändern wird, kann er besser optimieren. 
+
 Für Spezialisten: Der Wert kann in einem Register gehalten werden, ohne dass das Register am Ende zurückgeschrieben werden muss.
 
 Da optimierte Programme schneller sind als nicht optimierte, gewöhnen wir uns von Anfang an, wo immer möglich '''final''' zu verwenden.

@@ -74,7 +74,7 @@ Im ersten Fall wird eine Variable mit Datentyp "int", im zweiten Fall mit Datent
 = Konstanten =
 
 Es gibt noch eine andere Art, einem Wert einen Namen zu geben, die Konstante. 
-Der Unterschied zur Variable besteht darin, dass eine Konstante hat einen festen Wert hat und vom Compiler berechnet werden kann.
+Im Unterschied zu einer Variablen hat eine Konstante einen festen Wert und kann vom Compiler berechnet werden.
 
 Hinweis: Es gibt noch eine zweite Bedingung für "...vom Compiler berechnet werden kann", die jedoch später erklärt wird.
 

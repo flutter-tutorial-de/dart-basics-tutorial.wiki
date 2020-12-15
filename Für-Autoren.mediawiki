@@ -1,0 +1,22 @@
+= Problem =
+Wenn ein Autor umformuliert oder Neues einfügt, sollte das nochmal Korrektur gelesen werden. Für den Korrektor sollten diese Stellen
+aber schnell auffindbar sein.
+
+# Vorgenensweise des Autors
+
+* Geänderte Passagen werden mit <code>!!! === ANFANG ===</code> und <code>!!! === ENDE ===</code> markiert.
+* Zusätzlich wird in nächste oberhalbliegende Überschrift ein '!!!' eingetragen
+* Ein Verweis auf die geänderte Seite wird unten in Kapitel [Für Autoren#Baustellen]] eingetragen
+
+# Vorgehensweise des Korrektors
+* Seite [[Für Autoren]] aufrufen
+* Nachschauen, ob was im Kapitel "Baustellen" steht.
+* Wenn ja, diese Seite bearbeiten:
+**  Nach !!! suchen (Strg-F)
+** Bereich zwischen den Markierungen <code>!!! === ANFANG ===</code> und <code>!!! === ENDE ===</code> durchlesen, evt. korrigieren.
+** Markierungen entfernen
+** In Überschrift <code>!!!</code> entfernen
+* Wenn die ganze Seite bearbeitet ist, Seitenlink aus  [[Für Autoren#Baustellen]] entfernen.
+
+= Baustellen =
+* [[Dart Eine Programmiersprache]]

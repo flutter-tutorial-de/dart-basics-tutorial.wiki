@@ -6,7 +6,7 @@ aber schnell auffindbar sein.
 
 * Geänderte Passagen werden mit <code>!!! === ANFANG ===</code> und <code>!!! === ENDE ===</code> markiert.
 * Zusätzlich wird in nächste oberhalbliegende Überschrift ein '!!!' eingetragen
-* Ein Verweis auf die geänderte Seite wird unten in Kapitel [Für Autoren#Baustellen]] eingetragen
+* Ein Verweis auf die geänderte Seite wird unten in Kapitel [Für Autoren#baustellen]] eingetragen
 
 # Vorgehensweise des Korrektors
 * Seite [[Für Autoren]] aufrufen
@@ -16,7 +16,7 @@ aber schnell auffindbar sein.
 ** Bereich zwischen den Markierungen <code>!!! === ANFANG ===</code> und <code>!!! === ENDE ===</code> durchlesen, evt. korrigieren.
 ** Markierungen entfernen
 ** In Überschrift <code>!!!</code> entfernen
-* Wenn die ganze Seite bearbeitet ist, Seitenlink aus  [[Für Autoren#Baustellen]] entfernen.
+* Wenn die ganze Seite bearbeitet ist, Seitenlink aus  [[Für Autoren#baustellen]] entfernen.
 
 = Baustellen =
 * [[Dart Eine Programmiersprache]]

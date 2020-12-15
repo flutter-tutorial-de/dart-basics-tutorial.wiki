@@ -2,11 +2,11 @@
 Wenn ein Autor umformuliert oder Neues einfügt, sollte das nochmal Korrektur gelesen werden. Für den Korrektor sollten diese Stellen
 aber schnell auffindbar sein.
 
-# Vorgenensweise des Autors
+# Vorgehensweise des Autors
 
 * Geänderte Passagen werden mit <code>!!! === ANFANG ===</code> und <code>!!! === ENDE ===</code> markiert.
-* Zusätzlich wird in nächste oberhalbliegende Überschrift ein '!!!' eingetragen
-* Ein Verweis auf die geänderte Seite wird unten in Kapitel [Für Autoren#baustellen]] eingetragen
+* Zusätzlich wird in der nächste oberhalbliegendenden Überschrift ein '!!!' eingetragen
+* Ein Verweis auf die geänderte Seite wird unten in Kapitel [[Für Autoren#baustellen]] eingetragen
 
 # Vorgehensweise des Korrektors
 * Seite [[Für Autoren]] aufrufen

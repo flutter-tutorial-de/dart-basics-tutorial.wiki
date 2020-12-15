@@ -2,7 +2,7 @@
 Wenn ein Autor umformuliert oder Neues einfügt, sollte das nochmal Korrektur gelesen werden. Für den Lektor sollten diese Stellen
 aber schnell auffindbar sein.
 
-# Vorgehensweise des Autors
+= Vorgehensweise des Autors =
 
 * Geänderte Passagen werden mit <code>!!! === ANFANG ===</code> und <code>!!! === ENDE ===</code> markiert.
 * Zusätzlich wird in der nächste oberhalbliegendenden Überschrift ein '!!!' eingetragen

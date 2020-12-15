@@ -75,7 +75,7 @@ Bitte ändere das vorige Programm in (markiere den Programmtext mit der Maus, ko
 * Anmerkung: Zahlen werden im Englischen mit Dezimalpunkt statt Dezimalkomma geschrieben, daher steht im Programmtext statt "3,5" die Zahl als "3.5" usw.
 * Das Programm beherrscht die Regel "Punkt vor Strich" und berücksichtigt Klammern, also 3/(32.7-33.1)
 * Das Ergebnis kannst du mit einem Taschenrechner überprüfen.
-* Denk dran: die äußeren runden Klammer sind Teil der Syntax der Anweisung print, dürfen also nicht weggelassen werden.
+* Denk dran: die äußeren runden Klammern sind Teil der Syntax der Anweisung print, dürfen also nicht weggelassen werden.
 
 == Aufgabe ==
 

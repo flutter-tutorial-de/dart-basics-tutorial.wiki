@@ -20,3 +20,4 @@ aber schnell auffindbar sein.
 
 = Baustellen =
 * [[Dart Eine Programmiersprache]]
+* neu fertiggestellt: [[Klasse]]

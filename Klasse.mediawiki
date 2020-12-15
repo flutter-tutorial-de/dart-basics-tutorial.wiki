@@ -1,3 +1,4 @@
+= In Bearbeitung, Lektorat noch nicht sinnvoll =
 = Einleitung =
 
 Eine wichtige Entwicklungstrategie in der Programmierung ist die '''Objektorientierung''', auch objektorientierte Programmierung (englisch: object oriented programming). Oft abgekürzt mit '''OO'''.
@@ -15,22 +16,80 @@ Der Konstruktor liefert also ein Objekt der Klasse.
 
 Eine Klasse sollte ein Objekt in der realen Welt modellieren, beispielsweise eine Adresse. Die Eigenschaften der Adresse, die relevant sind, tauchen dann als Attribute der Klasse auf, Aktionen damit als Methoden.
 
+= Syntax =
+'''class''' ''referenzen'' { ''variablen'' ''methoden'' }
+
+''referenz'': '''extends''' ''basisklasse'' | '''implements''' ''interface'' | '''with''' ''mixin''
+
+== Namenskonvention ==
+Klassenname:
+* Klassennamen werden in "Kamelschreibweise", beginnend mit einem Großbuchstaben. 
+* Werden mehrere Wörter zusammengesetzt, wird der erste Buchstabe des Wortes groß geschrieben.
+* Die Klasse modelliert eine "Entität" (Oberbegriff von Ding und Idee) der realen Welt, also sollte der Name ein Substantiv sein.
+* Bei mehreren Wörtern sollte das "wichtigste" am Ende stehen: GameController TextContainer SearchEngine
+
+Beispiele: GameController TextContainer SearchEngine
+
+Methode: Es gilt die Konvention für eine Funktion: Kamelschreibweise mit beginnendem Kleinbuchstaben...
+
+Klassenvariable: Es gilt die Konvention für eine Variable: Kamelschreibweise mit beginnendem Kleinbuchstaben...
+
+== Konstruktor ==
+
+Die Methode, die den Namen der Klasse trägt, wird '''Konstruktor''' genannt. '''Hinweis''': Ein Konstruktorname hält sich also nicht an die Namenskonvention für Methoden. 
+
+Ein Konstruktor wird aufgerufen, wenn ein Objekt der Klasse erzeugt werden soll. Das Ergebnis des Konstruktors ist ein Objekt der Klasse,
+oft auch als "Instanz der Klasse" genannt.
+
+Aufrufe im Beispiel: <code>final person = Person('Huber', 1989);</code> und <code>person2 = Person('Meier', 2001);</code>
+
 = Beispiel =
 
 <pre>class Person {
   final String name;
   final int geburtsjahr;
-  Adresse(this.name, this.geburtsjahr);
+  Person(this.name, this.geburtsjahr);
   void drucke() => print('$name: $geburtsjahr');
-  void alter(int heuer) => heuer - geburtsjahr;
+  int alter(int heuer) => heuer - geburtsjahr;
 }
 void main(){
-  final person = Person('Huber', 1989);
-  person.drucke();
-  final alter = person.alter(2020);
+  final person1 = Person('Huber', 1989);
+  final person2 = Person('Meier', 2001);
+  person1.drucke();
+  final alter = person2.alter(2020);
   print("Alter: $alter");
 }
 </pre>
+* Definition der Klasse "Person"
+* Es gibt Klassenvariablen: <code>name</code> und <code>geburtsjahr</code>
+* Drei Methoden werden definiert: <code>Person()</code>, <code>drucke()</code> und <code>alter()</code>
+* Der Konstruktor <code>Person()</code> benutzt hier eine Sonderform von Parametern, weiter unten erklärt. 
+* Die zwei anderen Methoden verwenden die verkürzte Version einer Funktion, beginnend mit <code>=></code> (siehe [[Funktion#minifunktionen]])
+* <code>final person1 = Person('Huber', 1989);</code> belegt die Variable <code>person1</code> mit einem Objekt der Klasser <code>Person</code>
+** <code>person1 hat also das Attribut <code>name</code> mit dem Wert "Huber" und das Attribut <code>geburtsjahr</code> 1989.
+* <code>final person2 = Person('Meier', 2001);</code> merkt sich die Person mit den Attributen Name "Meier" und Geburtsjahr 2001.
+* <code>person1.drucke();</code> führt die Methode <code>drucke</code> für die Variable <code>person1</code> aus.
+** Jetzt wird (hoffentlich) klar, was mit "eine Methode ist eine klassenspezifische Funktion" gemeint ist.
+** Die Methode kann nur von einer Variablen vom Typ Person aufgerufen werden. Sie verarbeitet die Attribute, die in der aufrufenden Variable (hier <person1>) gespeichert sind.
+* <code>final alter = person2.alter(2020);</code> Hier wird das Alter von <code>person2</code> berechnet: Es wird die Methode <code>alter</code> mit dem Parameter namens <code>heuer</code> aufgerufen.
+** <code>int alter(int heuer) => heuer - geburtsjahr;</code> <code>heuer</code> hat den Wert 2020, <geburtsjahr> von <code>person2</code> ist 2001, also liefert <code>alter()</code> als Ergebnis 2020-2001 -> 19 zurück.
+
+== Die Selbstreferenz '''this''' ==
+
+== Besondere Parameter beim Konstruktor ==
+Ein "klassischer" Konstruktor für die Klasse Person sieht so aus:
+<pre>Person(String name, int geburtsjahr) {
+  this.name = name;
+  this.geburtsjahr = geburtsjahr;
+}
+Dart erlaubt eine verkürzte Schreibweise (nur beim Konstruktor): Statt einen "normalen" Parameter zu definieren, schreibt man die Klassenvariable mit vorausgehendem <code>this.</code>.
+Beim Aufruf des Konstruktor wird dann der Parameterwert beim Aufruf in die entsprechende Klassenvariable gespeichert.
+<pre>...
+Person(this.name, this.geburtsjahr);
+...
+final person1 = Person('Huber', 1998);
+</pre>
+* 
 
 
 

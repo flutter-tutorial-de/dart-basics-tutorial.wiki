@@ -1,4 +1,3 @@
-= In Bearbeitung, Lektorat noch nicht sinnvoll =
 = Einleitung =
 
 Eine wichtige Entwicklungstrategie in der Programmierung ist die '''Objektorientierung''', auch objektorientierte Programmierung (englisch: object oriented programming). Oft abgekürzt mit '''OO'''.

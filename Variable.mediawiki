@@ -76,12 +76,12 @@ Im ersten Fall wird eine Variable mit Datentyp "int", im zweiten Fall mit Datent
 Es gibt noch eine andere Art, einem Wert einen Namen zu geben, die Konstante. 
 Der Unterschied zur Variable besteht darin, dass eine Konstante hat einen festen Wert hat und vom Compiler berechnet werden kann.
 
-Hinweis: Es gibt noch eine zweite Bedingung für "kann vom Compiler berechnet werden", die später erklärt wird.
+Hinweis: Es gibt noch eine zweite Bedingung für "...vom Compiler berechnet werden kann", die jedoch später erklärt wird.
 
 == Syntax ==
 '''const''' ''name'' = ''wert'' ;
 
-* Klassisches Beispiel ist die mathematische Konstante pi.
+* Klassisches Beispiel ist für eine Konstante ist die mathematische Kreiszahl Pi.
 
 <pre>void main(){
   const pi = 3.14159265;
@@ -90,7 +90,7 @@ Hinweis: Es gibt noch eine zweite Bedingung für "kann vom Compiler berechnet we
 
 = Finale Variablen =
 
-Dart kennt eine oft vorkommenden Sonderfall von Variablen, nämlich unveränderliche. Ein Zwischenergebnis ist ein typisches Beispiel.
+Dart kennt einen häufig vorkommenden Sonderfall von Variablen, nämlich unveränderliche. Ein Zwischenergebnis ist ein typisches Beispiel.
 Eine unveränderlichen Variable wird mit '''final''' statt '''var''' gekennzeichnet.
 
 Eine '''final'''-Variable muss immer initialisiert werden, <code>final String x;</code> führt zu einem Fehler.

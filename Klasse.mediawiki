@@ -74,17 +74,17 @@ void main(){
 * <code>final alter = person2.alter(2020);</code> Hier wird das Alter von <code>person2</code> berechnet: Es wird die Methode <code>alter()</code> mit dem Parameter namens <code>heuer</code> aufgerufen.
 ** <code>int alter(int heuer) => heuer - geburtsjahr;</code> <code>heuer</code> besitzt den Wert 2020, <code>geburtsjahr</code> von <code>person2</code> ist 2001, also liefert <code>alter()</code> als Ergebnis 2020-2001 = 19 zurück.
 
-== Die Selbstreferenz '''this''' ==
+= Die Selbstreferenz '''this''' =
 Das Schlüsselwort '''this''' bezeichnet die Selbstreferenz der Klasse. Sie existiert nur innerhalb einer Klasse.
 
 <code>this.name</code> ist die Klassenvariable <code>name</code>. Diese Selbstreferenz sollte nur benutzt werden, wenn eine normale Variable gleichen Namens existiert und eine Unterscheidung nur mittels Selbstreferenz möglich ist:
 
-Beispiel:
+== Beispiel ==
 <pre>void aendereNamen(String name) => this.name = name;
 </pre>
 * Der Parameter <code>name</code> wird der Klassenvariablen <code>this.name</code> zugewiesen. '''this''' bietet die notwendige Unterscheidung zwischen den beiden Variablen mit gleichem Namen.
 
-== Besondere Parameter beim Konstruktor ==
+= Besondere Parameter beim Konstruktor =
 Ein "klassischer" Konstruktor für die Klasse Person sieht so aus:
 <pre>Person(String name, int geburtsjahr) {
   this.name = name;
@@ -99,7 +99,7 @@ Person(this.name, this.geburtsjahr);
 * Der Konstruktor besitzt zwei Parameter, wobei der erste der Klassenvariable <code>this.name</code> zugewiesen wird, der zweite der Klassenvariable <code>this.geburtsjahr</code>.
 Auch mit der verkürzten Schreibweise können [[Funktion#optionale-parameter|optionale]] oder [[Funktion#benannte-parameter|benannte]] Parameter benutzt werden.
 
-=== Beispiel ===
+== Beispiel ==
 <pre>class Text {
   final String text;
   final String vordergrundFarbe;
@@ -131,5 +131,22 @@ void main(){
 * Es werden drei Objekte der Klasse <code>Text</code> erzeugt und ein Objekt der Klasse <code>Quader</code>.
 * Als "Aktionen" werden die Kenndaten der Objekte ausgegeben.
 
+= Die Klasse als Datentyp =
+Mit den obigen Beispielen sollte klarwerden, dass eine Klasse ein komplexer Datentyp ist.
 
+Auch die "eingebauten" komplexen Datentypen von Dart wie '''String''', '''List''', '''Map''' und '''Set''' sind normale Klassen.
+
+Und jetzt die Überraschung: auch die einfachen Datentypen '''int''', '''bool''', '''float''' sind Klassen, sie haben nämlich Methoden:
+
+<pre>void main(){
+  print('Sekunden im Jahr: ' + (24*3600*364).toString());
+  print('Die Welt steht Kopf: ' + (2 < 1).toString());
+}
+</pre>
+* Gemäß der Regeln aus [Formel] wird zuerst der Inhalt der Klammer <code>(24*3600*364)</code> berechnet, ergibt die Ganzzahl 31449600, auf diese Zahl wird die Methode <code>toString()</code> angewendet, die die Zahl in einen String umwandelt.
+* Ohne diese Umwandlung würde der String 'Sekunden im Jahr: ' zu der Zahl 31449600 addiert, was der Compiler als Fehler erkennt.
+* <code>print('Die Welt steht Kopf: ' + (2 < 1).toString());</code> Zuerst wird die Bedingung <code>2 < 1</code> ausgewertet, was einen Boolschen Wert <code>false</code> ergibt: 2 ist nicht kleiner als 1. Dieser Wert wird mit der Methode <code>toString()</code> in einen String umgewandelt, damit er mittels <code>+<code> an den String <code>'Die Welt steht Kopf: '</code> angehängt werden darf.
+
+
+ 
 

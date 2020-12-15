@@ -1,0 +1,51 @@
+= Baustelle, noch nicht für's Lektorat bestimmt =
+= Motivation =
+Ein Grundsatz der Programmierung lautet: Erfinde das Rad nicht nochmal.
+
+Im Idealfall wird Programmcode für die Lösung eines Problems nur einmal auf der Welt geschrieben und gepflegt,
+und jeder kann dann diese Lösung benutzen statt selber eine Lösung zu erfinden.
+
+Zu diesem Zweck gibt es in Dart Pakete (englisch "packages"). 
+
+Ein Paket ist eine Menge von Funktionen und/oder Klassen, die bestimmten Konventionen genügen, die hier nicht weiter erörtert werden.
+
+= Einbindung eines Paketes in den Quellcode =
+== Syntax ==
+
+'''import''' ''paketname_als_string'' ;
+
+== Beispiel ==
+<pre>import 'dart:math';
+void main(){
+  print('sin(0.3): ${sin(0.3)}');
+}
+</pre>
+* Einbinden des Paketes 'dart:math', das bei Dart automatisch mitgeliefert wird (deswegen "dart:").
+* Im Paket sind auch die trigonometrischen Funktionen wie <code>sin()</code> definiert. Daher ist der Aufruf <code>sin(0.3)</code> zulässig.
+* Ist die Anweisung <code>import 'dart:math'</code> nicht vorhanden, kommt die Fehlermeldung: "The function 'sin' isn't defined - line 3".
+
+Warum ist das Paket nicht bei jedem Programm von Dart dabei?
+
+Dadurch würde das fertig kompilierte Programm größer. Und zum Beispiel ein Programm zum Zählen von Wörtern braucht keine mathematischen Funktionen.
+
+Es gibt eine Reihe von Paketen, die bei Dart immer vorhanden sind. Die wichtigsten:
+* dart:async Asynchrone Programmierung
+* dart:collection Weitere Container, z.B. doppelt verlinkte Listen
+* dart:convert Datenconvertierung, z.B. Bytes nach UTF-8
+* dart:core Das einzige Paket, das immer vorhanden ist, auch ohne Import: Enthält z.B. die Klasse '''String'''
+* dart:math Mathematische Funktionen, z.B. sin()
+* dart:io Dateien, Verzeichnisse, Sockets...
+* dart:isolate Parallelausführung ("Threads")
+* dart:html Funktionen für die HTML-Bearbeitung, z.B. DOM-Elementypen
+
+Wem die obigen Begriffe nichts sagen, der braucht sie auch nicht.
+
+Zu diesen von Dart vorgegebenen Paketen kommen noch Pakete von anderen Quellen, z.B. [https://pub.dev]]: 
+Hier sind Tausende Pakete von verschiedenen Autoren gespeichert, die für sehr viele Aufgaben fertige Lösungen anbieten.
+Die Anwendung dieser Pakete ist nicht Teil dieses Tutorials.
+
+= Beispiel: Verwalten einer Konfigurationsdatei =
+
+= Beispiel: Durchsuchen eines Dateibaums =
+
+

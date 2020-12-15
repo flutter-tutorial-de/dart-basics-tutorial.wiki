@@ -66,12 +66,9 @@ Jetzt wird auch klar, warum sowohl " als auch ' als Textbegrenzer (engl. "delimi
 == !!! Einschub: die Funktion main() ==
 !!! === ANFANG ===
 
-Ein Programm besteht im Allgemeinen aus mehreren Funktionen. Es stellt sich die Frage: Mit welcher Funktion anfangen?
+Ein Programm besteht im Allgemeinen aus mehreren Funktionen. Es stellt sich die Frage, mit welcher Funktion anfangen werden soll.
 
-Das wurde festgelegt: Dart beginnt die Ausführung des Programms mit der Funktion <code>main()</code>.
-
-!!! === ENDE ===
-
+Für Dart gilt: Dart beginnt die Ausführung des Programms mit der Funktion <code>main()</code>.
 
 = Ein Formelrechner =
 

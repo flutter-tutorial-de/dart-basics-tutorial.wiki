@@ -63,8 +63,7 @@ Erklärung:
 Wenn der Text nicht durch die Anführungszeichen geschützt wäre, würde der Compiler zweimal die Funktion main erkennen, was ein Fehler wäre.
 Jetzt wird auch klar, warum sowohl " als auch ' als Textbegrenzer (engl. "delimiter") verwendet werden dürfen: Kommt im Text " vor, verwenden wir ' als Textbegrenzer, kommt der Apostroph ' vor verwenden wir " als Textbegrenzer.
 
-== !!! Einschub: die Funktion main() ==
-!!! === ANFANG ===
+== Einschub: die Funktion main() ==
 
 Ein Programm besteht im Allgemeinen aus mehreren Funktionen. Es stellt sich die Frage, mit welcher Funktion anfangen werden soll.
 

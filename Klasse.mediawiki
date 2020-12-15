@@ -72,7 +72,7 @@ void main(){
 ** Jetzt wird (hoffentlich) klar, was mit "eine Methode ist eine klassenspezifische Funktion" gemeint ist.
 ** Die Methode kann nur von einer Variablen vom Typ Person aufgerufen werden. Sie verarbeitet die Attribute, die in der aufrufenden Variable (hier <code>person1</code>) gespeichert sind.
 * <code>final alter = person2.alter(2020);</code> Hier wird das Alter von <code>person2</code> berechnet: Es wird die Methode <code>alter()</code> mit dem Parameter namens <code>heuer</code> aufgerufen.
-** <code>int alter(int heuer) => heuer - geburtsjahr;</code> <code>heuer</code> besitzt den Wert 2020, <geburtsjahr> von <code>person2</code> ist 2001, also liefert <code>alter()</code> als Ergebnis 2020-2001 = 19 zurück.
+** <code>int alter(int heuer) => heuer - geburtsjahr;</code> <code>heuer</code> besitzt den Wert 2020, <code>geburtsjahr</code> von <code>person2</code> ist 2001, also liefert <code>alter()</code> als Ergebnis 2020-2001 = 19 zurück.
 
 == Die Selbstreferenz '''this''' ==
 Das Schlüsselwort '''this''' bezeichnet die Selbstreferenz der Klasse. Sie existiert nur innerhalb einer Klasse.
@@ -82,7 +82,7 @@ Das Schlüsselwort '''this''' bezeichnet die Selbstreferenz der Klasse. Sie exis
 Beispiel:
 <pre>void aendereNamen(String name) => this.name = name;
 </pre>
-* Der Parameter <code>name</code> wird der Klassenvariablen <code>this.name</code> zugewiesen. '''this''' bietet die notwendige Unterscheidung der zwei Variablen mit gleichem Namen.
+* Der Parameter <code>name</code> wird der Klassenvariablen <code>this.name</code> zugewiesen. '''this''' bietet die notwendige Unterscheidung zwischen den beiden Variablen mit gleichem Namen.
 
 == Besondere Parameter beim Konstruktor ==
 Ein "klassischer" Konstruktor für die Klasse Person sieht so aus:
@@ -96,32 +96,40 @@ Die folgende Schreibweise erledigt das gleiche wie oben, mit viel weniger Schrei
 <pre>...
 Person(this.name, this.geburtsjahr);
 </pre>
+* Der Konstruktor besitzt zwei Parameter, wobei der erste der Klassenvariable <code>this.name</code> zugewiesen wird, der zweite der Klassenvariable <code>this.geburtsjahr</code>.
+Auch mit der verkürzten Schreibweise können [[Funktion#optionale-parameter|optionale]] oder [[Funktion#benannte-parameter|benannte]] Parameter benutzt werden.
 
-Auch mit der verkürzten Schreibweise können [[Funktion#optionale-parameter|optionale]] oder [[Funktion#optionale-parameter|benannte]] Parameter benutzt werden.
-
-Beispiele:
+=== Beispiel ===
 <pre>class Text {
   final String text;
   final String vordergrundFarbe;
   final String hintergrundFarbe;
-  Text(String text, [this.vordergrundFarbe = "schwarz", this.hintergrundFarbe = "weiß"]);
+  Text(this.text, [this.vordergrundFarbe = "schwarz", this.hintergrundFarbe = "weiß"]);
+  void drucke(String vorspann) => print('$vorspann: Text: $text Vordergrund: $vordergrundFarbe Hintergrund: $hintergrundFarbe');
 }
 class Quader {
   final double laenge;
   final double breite;
   final double hoehe;
-  Quader({this.laenge, this.breite, this.hoehe;});
+  Quader({this.laenge, this.breite, this.hoehe});
+  void male() => print('Höhe: $hoehe Breite: $breite Länge: $laenge');
 }
 void main(){
   Text text = Text("Hallo");
   Text warnung = Text("+++ Huch!", "blau");
   Text fehler = Text("!!! Fehler!", "rot", "gelb");
   Quader quader1 = Quader(breite: 10, hoehe: 3, laenge: 2);
+  text.drucke("Anrede:");
+  warnung.drucke("Warnung:");
+  fehler.drucke("Fehler:");
+  quader1.male();
 }
 </pre>
 * Die Klasse Text wird mit drei unveränderlichen Klassenvariablen definiert.
 * Der Konstruktor von Text definiert die zwei Farben als optionale Parameter.
 * Der Konstruktor von Quader definiert drei benannte Parameter.
+* Es werden drei Objekte der Klasse <code>Text</code> erzeugt und ein Objekt der Klasse <code>Quader</code>.
+* Als "Aktionen" werden die Kenndaten der Objekte ausgegeben.
 
 
 

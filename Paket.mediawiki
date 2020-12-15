@@ -26,7 +26,8 @@ void main(){
 
 Warum ist das Paket nicht bei jedem Programm von Dart dabei?
 
-Dadurch würde das fertig kompilierte Programm größer. Und zum Beispiel ein Programm zum Zählen von Wörtern braucht keine mathematischen Funktionen.
+Dadurch würde der Compiler langsamer: Er müsste alle Initialisierung für alle Pakete immer durchführen, auch wenn das Paket nicht gebraucht wird, und die Liste der Namen wäre viel größer, was die Suche langsamer macht usw.
+Ein Programm zum Zählen von Wörtern braucht z.B. keine mathematischen Funktionen.
 
 Es gibt eine Reihe von Paketen, die bei Dart immer vorhanden sind. Die wichtigsten:
 * dart:async Asynchrone Programmierung

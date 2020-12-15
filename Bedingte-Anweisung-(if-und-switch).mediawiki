@@ -9,7 +9,7 @@ Programm im Tutorial markieren und kopieren (Strg-C), im DartPad einfügen (Strg
 Programme brauchen die Möglichkeit, etwas nur dann auszuführen, wenn eine Bedingung erfüllt ist:
 
 == Aufgabe ==
-Gib die Zahlen 1-12 rechtsbündig aus.
+Gib die Zahlen 1 bis 12 rechtsbündig aus.
 
 Erster Versuch:
 <pre>void main() {

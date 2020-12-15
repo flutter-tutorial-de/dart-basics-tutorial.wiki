@@ -1,5 +1,5 @@
 = Problem =
-Wenn ein Autor umformuliert oder Neues einfügt, sollte das nochmal Korrektur gelesen werden. Für den Korrektor sollten diese Stellen
+Wenn ein Autor umformuliert oder Neues einfügt, sollte das nochmal Korrektur gelesen werden. Für den Lektor sollten diese Stellen
 aber schnell auffindbar sein.
 
 # Vorgehensweise des Autors
@@ -8,7 +8,7 @@ aber schnell auffindbar sein.
 * Zusätzlich wird in der nächste oberhalbliegendenden Überschrift ein '!!!' eingetragen
 * Ein Verweis auf die geänderte Seite wird unten in Kapitel [[Für Autoren#baustellen]] eingetragen
 
-# Vorgehensweise des Korrektors
+= Vorgehensweise des Lektors =
 * Seite [[Für Autoren]] aufrufen
 * Nachschauen, ob was im Kapitel "Baustellen" steht.
 * Wenn ja, diese Seite bearbeiten:

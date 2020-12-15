@@ -1,4 +1,5 @@
 = Programmiersprache =
+abc
 
 Eine Programmiersprache ist eine formale (im Gegensatz zu natürlicher) Sprache, die ein Problem beschreibt, das ein Rechner lösen soll.
 Diese Problembeschreibung ("Programmcode" oder "Programm") wird von einem '''"Compiler"''' gelesen und in eine dem Rechner verständliche Form ("Binärcode") umgesetzt.
@@ -13,6 +14,19 @@ eingehalten, gibt er einen Fehler aus.
 
 Auf der anderen Seite gibt es ein Werkzeug, das ein Dart-Programm in eine "normierte" Form bringt, das sogenannte "Formatieren".
 Ich rate '''dringenst''' dazu, dieses Werkzeug zu benutzen und nicht Zeit mit eigenem Formatieren zu verschwenden!
+
+= !!!Empfohlene Vorgehensweise =
+!!! === ANFANG ===
+Für das Tutorial gibt es ein Problem, das mit dem "Henne-Ei"-Problem verwandt ist:</u> 
+* Der Leser weiß zu wenig, um lauffähige Programme zu erstellen. 
+* Lauffähige Programme helfen dabei, Programmieren zu verstehen.
+
+Daher meine Empfehlung: Dieses Tutorial zweimal durcharbeiten: Beim ersten Mal muss nicht alles verstanden werden. 
+Konzentriere dich auf das, was erklärt wird. Und habe Spaß dabei, schnell das Ergebnis deiner Versuche zu sehen.
+
+Beim zweiten Durchlauf sollte genug Wissen angesammelt sein um alles zu verstehen.
+
+!!! === ENDE ===
 
 = Das erste Programm =
 Für das erste Programm verwenden wir einen Browser mit der Adresse [https://dartpad.dev]. Öffne diese Adresse in einem zweiten Fenster des Browsers, damit du diese Anleitung und das Dartpad gleichzeitig auf dem Bildschirm sehen kannst.

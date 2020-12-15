@@ -16,13 +16,12 @@ Ich rate '''dringenst''' dazu, dieses Werkzeug zu benutzen und nicht Zeit mit ei
 
 = Empfohlene Vorgehensweise =
 
-
 Für das Tutorial gibt es ein Problem, das mit dem "Henne-Ei"-Problem verwandt ist:</u> 
-* Der Leser weiß zu wenig, um lauffähige Programme zu erstellen. 
+* Der Leser weiß zu wenig, um ein lauffähiges Programm zu erstellen. 
 * Lauffähige Programme helfen dabei, Programmieren zu verstehen.
 
-Daher meine Empfehlung: Dieses Tutorial zweimal durcharbeiten: Beim ersten Mal muss nicht alles verstanden werden. 
-Konzentriere dich auf das, was erklärt wird. Und habe Spaß dabei, schnell das Ergebnis deiner Versuche zu sehen.
+Daher meine Empfehlung: Dieses Tutorial zweimal durcharbeiten! Beim ersten Mal muss nicht alles verstanden werden. 
+Konzentriere dich auf das, was erklärt wird. Und habe Spaß dabei, schnell die Fortschritte und das Ergebnis deiner Versuche zu sehen!
 
 Beim zweiten Durchlauf sollte genug Wissen angesammelt sein um alles zu verstehen.
 

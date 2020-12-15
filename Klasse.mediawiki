@@ -252,3 +252,5 @@ Abendessen: 50.34
 * Wenn ja, wird mit <code>total += double.parse(wort);</code> das Wort in eine Gleitpunktzahl konvertiert, und dieser Wert zu der Varialen <code>total</code> addiert.
 * <code>Summator('''...''').summe().toString()</code> Hier wird eine Klasse Summator instantiiert (der Konstruktor aufgerufen), aber keiner Variablen zugewiesen. Dennoch liefert der Konstruktor ein Objekt ab, das halt keinen Namen hat. Folgerichtig kann damit die Methode <code>summe()</code> aufgerufen werden, die eine Gleitpunktzahl abliefert. Dieser Wert wird dann mittels <code>toString()</code> in einen String gewandelt.
 
+<hr>
+Weiter geht es mit Kapitel [[Paket]].

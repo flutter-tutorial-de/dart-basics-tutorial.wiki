@@ -6,7 +6,7 @@ Eine wichtige Entwicklungstrategie in der Programmierung ist die '''Objektorient
 Dart unterstützt Objektorientierung mit Klassen.
 
 Eine Klasse ist benutzerdefinierter Datentyp. Sie enthält:
-* Klassenvariablen, auch Eigenschaften oder Attribute genannt: das sind klassenspezifische Variablen
+* Klassenvariablen, auch Eigenschaften oder Attribute genannt: das sind klassenspezifische Variablen (wird unten erklärt).
 * Methoden: das sind klassenspezifische Funktionen, die Klassenvariablen auswerten oder verändern.
 
 Eine Klasse ist ein Datentyp, d.h. wir können Variablen mit diesem Typ definieren. Aber wie bekommt die Variable einen Wert?
@@ -23,7 +23,7 @@ Eine Klasse sollte ein Objekt in der realen Welt modellieren, beispielsweise ein
 
 == Namenskonvention ==
 Klassenname:
-* Klassennamen werden in "Kamelschreibweise", beginnend mit einem Großbuchstaben. 
+* Klassennamen werden in "Kamelschreibweise", beginnend mit einem Großbuchstaben notiert. 
 * Werden mehrere Wörter zusammengesetzt, wird der erste Buchstabe des Wortes groß geschrieben.
 * Die Klasse modelliert eine "Entität" (Oberbegriff von Ding und Idee) der realen Welt, also sollte der Name ein Substantiv sein.
 * Bei mehreren Wörtern sollte das "wichtigste" am Ende stehen: GameController TextContainer SearchEngine
@@ -90,11 +90,11 @@ Ein "klassischer" Konstruktor für die Klasse Person sieht so aus:
   this.name = name;
   this.geburtsjahr = geburtsjahr;
 }
+</pre>
 Dart erlaubt eine verkürzte Schreibweise (nur beim Konstruktor): Statt einen "normalen" Parameter zu definieren, schreibt man die Klassenvariable mit Selbstreferenz hin.
 
 Die folgende Schreibweise erledigt das gleiche wie oben, mit viel weniger Schreibaufwand:
-<pre>...
-Person(this.name, this.geburtsjahr);
+<pre>Person(this.name, this.geburtsjahr);
 </pre>
 * Der Konstruktor besitzt zwei Parameter, wobei der erste der Klassenvariable <code>this.name</code> zugewiesen wird, der zweite der Klassenvariable <code>this.geburtsjahr</code>.
 Auch mit der verkürzten Schreibweise können [[Funktion#optionale-parameter|optionale]] oder [[Funktion#benannte-parameter|benannte]] Parameter benutzt werden.
@@ -125,7 +125,7 @@ void main(){
   quader1.male();
 }
 </pre>
-* Die Klasse Text wird mit drei unveränderlichen Klassenvariablen definiert.
+* Die Klasse Text wird mit drei unveränderlichen Klassenvariablen definiert. Finale (also unveränderliche) Klassenvariable '''müssen''' im Konstruktor mit der verkürzten Schreibweise definiert werden.
 * Der Konstruktor von Text definiert die zwei Farben als optionale Parameter.
 * Der Konstruktor von Quader definiert drei benannte Parameter.
 * Es werden drei Objekte der Klasse <code>Text</code> erzeugt und ein Objekt der Klasse <code>Quader</code>.
@@ -143,10 +143,113 @@ Und jetzt die Überraschung: auch die einfachen Datentypen '''int''', '''bool'''
   print('Die Welt steht Kopf: ' + (2 < 1).toString());
 }
 </pre>
-* Gemäß der Regeln aus [Formel] wird zuerst der Inhalt der Klammer <code>(24*3600*364)</code> berechnet, ergibt die Ganzzahl 31449600, auf diese Zahl wird die Methode <code>toString()</code> angewendet, die die Zahl in einen String umwandelt.
+* Gemäß der Regeln aus [[Formel]] wird zuerst der Inhalt der Klammer <code>(24*3600*364)</code> berechnet, ergibt die Ganzzahl 31449600, auf diese Zahl wird die Methode <code>toString()</code> angewendet, die die Zahl in einen String umwandelt.
 * Ohne diese Umwandlung würde der String 'Sekunden im Jahr: ' zu der Zahl 31449600 addiert, was der Compiler als Fehler erkennt.
 * <code>print('Die Welt steht Kopf: ' + (2 < 1).toString());</code> Zuerst wird die Bedingung <code>2 < 1</code> ausgewertet, was einen Boolschen Wert <code>false</code> ergibt: 2 ist nicht kleiner als 1. Dieser Wert wird mit der Methode <code>toString()</code> in einen String umgewandelt, damit er mittels <code>+<code> an den String <code>'Die Welt steht Kopf: '</code> angehängt werden darf.
 
 
- 
+= Ableitung einer Klasse =
+In der Realität gibt es Hierarchien von Begriffen (Stichwort "Oberbegriff"):
+Eine Birnbaum ist ein Baum ist eine Pflanze ist ein Lebewesen ist Materie.
+Das bedeutet, dass ein Birnbaum alle Eigenschaften eines Baums hat, ein Baum alle Eigenschaften einer Pflanze usw.
+
+In ähnlicher Weise können Klassen hirarchisch angeordnet werden:
+Oberklasse Materie hat als Unterklasse Lebewesen hat als Unterklasse Baum hat als Unterklasse Birnbaum.
+
+Für Ableitung gilt die Regel: eine Unterklasse ist immer die Spezialisierung einer Oberklasse.
+
+== Beispiel ==
+<pre>class Position {
+  final int x;
+  final int y;
+  Position({this.x, this.y});
+  alsString() => 'Position: x: $x y: $y';
+}
+class Kreis extends Position {
+  final int radius;
+  Kreis({this.radius, int x, int y}): super(x: x, y: y);
+  alsString() => 'Radius: $radius ' + super.alsString();
+}
+class Rechteck extends Position {
+  final int laenge;
+  final int breite;
+  Rechteck({this.laenge, this.breite, int x, int y}): super(x: x, y: y);
+  alsString() => 'Länge: $laenge Breite: $breite ' + super.alsString();
+}
+class Quadrat extends Rechteck {
+  Quadrat({int breite, int x, int y}): super(breite: breite, laenge: breite, x: x, y: y);
+}
+void main(){
+  Kreis kreis = Kreis(radius: 10, x: 4, y: 5);
+  Rechteck rechteck = Rechteck(laenge: 10, breite: 5, x: 0, y: 0);
+  Quadrat quadrat = Quadrat(breite: 7, x: 3, y: 9);
+  print(kreis.alsString());
+  print(rechteck.alsString());
+  print(quadrat.alsString());
+}
+</pre>
+* Die Basisklasse ist <code>Position</code>.
+* Davon abgeleitet wird die Klasse <code>Kreis</code>, denn ein Kreis hat alle Eigenschaften einer Position.
+* Eine andere Ableitung von <code>Kreis</code> ist die Klasse <code>Rechteck</code>.
+* Von der Klasse <code>Rechteck</code> ist die Klasse <code>Quadrat</code> abgeleitet, denn ein Quadrat ist ein spezielles Rechteck mit gleicher Breite wie Länge.
+* Hat die Basisklasse einen Konstruktor, muss dieser in der abgeleiteten Klasse aufgerufen werden, mit dem Schlüsselwort '''super''':
+** <code>Kreis({this.radius, int x, int y}): super(x, y);</code> Der erste Parameter ist eine Klassenvariable, siehe [[Klasse#besondere-parameter|besonderer Parameter]].
+** Die anderen zwei Parameter werden dem Konstruktor übergeben, und damit werden die Klassenvariablen der Oberklasse <code>Position</code> belegt.
+* <code>Rechteck({this.laenge, this.breite, int x, int y}): super(x: x, y: y);</code>
+** Die ersten zwei Parameter belegen die Klassenvariablen von Rechteck.
+** Die letzten zwei Parameter werden an den Konstruktor der Oberklasse <code>Position</code> übergeben.
+* <code>alsString() => 'Länge: $laenge Breite: $breite ' + super.alsString();</code> Hier wird die Methode <code>alsString()</code> der Oberklasse aufgerufen, erkennbar am '''super'''.
+* <code>print(quadrat.alsString());</code> Besonderheit: In der Klasse <code>Quadrat</code> ist keine Methode <code>alsString()</code> definiert, trotzdem wird diese aufgerufen: Diese wird von der Oberklasse <code>Rechteck</code> '''vererbt'''.
+
+== Vorteile von Klassen ==
+* Durch die Vererbung reduziert sich der Codeumfang: Ohne Ableitung müssten in Rechteck die Attribute x und y zusätzlich definiert werden, in <code>Quadrat</code> wäre die Definition von <code>alsString()</code> notwendig usw.
+* Die Komplexität sinkt: Jede Klasse konzentriert sich auf ihre Attribute, die ja gegenüber der Nichtvererbung weniger sind.
+Diese Vorteile sind bei diesem Beispiel vielleicht nicht so ausgeprägt. Bei Klassen im Bereich von Oberflächenprogrammierung sind Dutzende von Attributen und Methoden üblich, und das bei Anzahl von Hierarchieebenen von 5 und mehr.
+
+= Statische Klassenvariable =
+
+Es kommt vor, dass eine Klassenvariable für alle Objekte einer Klasse gleich sein soll. Eine solche Klassenvariable wird mit dem Schlüsselwort '''static''' gekennzeichnet. Ein Beispiel folgt im folgenden Kapitel.
+
+= Statische Methode =
+
+Statische Methoden werden ebenfalls mit dem Schlüsselwort '''static''' gekennzeichnet: Sie haben keinen Zugriff auf nichtstatische Klassenvariablen. Sie werden nur deshalb in der Klasse definiert, weil sie sachlich zu der Klasse gehören.
+
+Beispielsweise gibt es in der Klasse '''double''' die statische Methode <code>parse(String text)</code>: Sie liefert als Ergebnis den double-Wert des Textes ab, dient also zum Konvertieren von Text zu '''double'''.
+
+= Beispiel für statische Elemente einer Klasse =
+<pre>class Summator {
+  static final regExpInt = RegExp(r'^\d+\.\d+?$');
+  String text;
+  Summator(this.text);
+  static bool istZahl(String text) => regExpInt.firstMatch(text) != null;
+  double summe(){
+    double total = 0;
+    for (var wort in text.replaceAll('\n', ' ').split(' ')){
+      if (istZahl(wort)){
+        total += double.parse(wort);
+      }
+    }
+    return total;
+  }
+}
+void main(){
+  print('Spesen 1.7.2020: ' + Summator('''Benzin: 12.30
+Frühstück: 8.33
+Abendessen: 35.12
+''').summe().toString());
+  print('Spesen 1.7.2020: ' + Summator('''Benzin: 44.30
+Frühstück: 10.12
+Abendessen: 50.34
+''').summe().toString());
+}
+</pre>
+* <code>static final regExpInt = RegExp(r'^\d+\.\d+$');</code> Hier wird ein regulärer Ausdruck definiert, der untersucht, ob der Text eine Gleitpunktzahl ist:
+** <code>\d+</code> ist eine nichtleere Folge von Dezimalziffern. siehe auch [[String und regulärer Ausdruck]].
+** <code>\d+\.\d+</code>: ist eine Ziffernfolge, gefolgt von einem Punkt, gefolgt von einer nichtleeren Ziffernfolge.
+** Dieser Suchausdruck ist unabhängig von der Klasse, daher als statische Klassenvariable definiert.
+* <code>bool istZahl(String text) => regExpInt.firstMatch(text) != null;</code> Es wird geprüft, ob der Parameter text eine Zahl ist. Da diese Methode auf keine nichtstatische Klassenvariable zugreift, kann sie als statisch definiert werden.
+* <code>for (var wort in text.replaceAll('\n', ' ').split(' ')){</code> der Wert der Klassenvariablen text wird auf Zeilenwechsel untersucht und diese in ein Leerzeichen konvertiert. Dieser String wird dann in "Wörter" aufgespalten, das sind die Textteile zwischen Leerzeichen stehen (<code>split(' ')</code>). Das Ergebnis ist eine Liste von Wörtern. Diese Liste wird mit der '''for'''-Schleife abgearbeitet, jedes Wort landet in der Variablen <code>wort</code>.
+* <code>if (istZahl(wort)){</code> Es wird geprüft, ob die Variable <code>wort</code> eine Zahl ist.
+* Wenn ja, wird mit <code>total += double.parse(wort);</code> das Wort in eine Gleitpunktzahl konvertiert, und dieser Wert zu der Varialen <code>total</code> addiert.
+* <code>Summator('''...''').summe().toString()</code> Hier wird eine Klasse Summator instantiiert (der Konstruktor aufgerufen), aber keiner Variablen zugewiesen. Dennoch liefert der Konstruktor ein Objekt ab, das halt keinen Namen hat. Folgerichtig kann damit die Methode <code>summe()</code> aufgerufen werden, die eine Gleitpunktzahl abliefert. Dieser Wert wird dann mittels <code>toString()</code> in einen String gewandelt.
 

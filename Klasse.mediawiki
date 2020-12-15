@@ -17,7 +17,7 @@ Der Konstruktor liefert also ein Objekt der Klasse.
 Eine Klasse sollte ein Objekt in der realen Welt modellieren, beispielsweise eine Adresse. Die Eigenschaften der Adresse, die relevant sind, tauchen dann als Attribute der Klasse auf, Aktionen damit als Methoden.
 
 = Syntax =
-'''class''' ''referenzen'' { ''variablen'' ''methoden'' }
+'''class''' ''name'' ''referenzen'' { ''variablen'' ''methoden'' }
 
 ''referenz'': '''extends''' ''basisklasse'' | '''implements''' ''interface'' | '''with''' ''mixin''
 
@@ -64,14 +64,14 @@ void main(){
 * Es gibt Klassenvariablen: <code>name</code> und <code>geburtsjahr</code>
 * Drei Methoden werden definiert: <code>Person()</code>, <code>drucke()</code> und <code>alter()</code>
 * Der Konstruktor <code>Person()</code> benutzt hier eine Sonderform von Parametern, weiter unten erklärt. 
-* Die zwei anderen Methoden verwenden die verkürzte Version einer Funktion, beginnend mit <code>=></code> (siehe [[Funktion#minifunktionen]])
+* Die zwei anderen Methoden verwenden die verkürzte Version einer Funktion, beginnend mit <code>=></code> (siehe [[Funktion#minifunktionen| Minifunktionen]])
 * <code>final person1 = Person('Huber', 1989);</code> belegt die Variable <code>person1</code> mit einem Objekt der Klasser <code>Person</code>
-** <code>person1 hat also das Attribut <code>name</code> mit dem Wert "Huber" und das Attribut <code>geburtsjahr</code> 1989.
+** <code>person1</code> besitzt das Attribut <code>name</code> mit dem Wert "Huber" und das Attribut <code>geburtsjahr</code> mit Wert 1989.
 * <code>final person2 = Person('Meier', 2001);</code> merkt sich die Person mit den Attributen Name "Meier" und Geburtsjahr 2001.
 * <code>person1.drucke();</code> führt die Methode <code>drucke</code> für die Variable <code>person1</code> aus.
 ** Jetzt wird (hoffentlich) klar, was mit "eine Methode ist eine klassenspezifische Funktion" gemeint ist.
-** Die Methode kann nur von einer Variablen vom Typ Person aufgerufen werden. Sie verarbeitet die Attribute, die in der aufrufenden Variable (hier <person1>) gespeichert sind.
-* <code>final alter = person2.alter(2020);</code> Hier wird das Alter von <code>person2</code> berechnet: Es wird die Methode <code>alter</code> mit dem Parameter namens <code>heuer</code> aufgerufen.
+** Die Methode kann nur von einer Variablen vom Typ Person aufgerufen werden. Sie verarbeitet die Attribute, die in der aufrufenden Variable (hier <code>person1</code>) gespeichert sind.
+* <code>final alter = person2.alter(2020);</code> Hier wird das Alter von <code>person2</code> berechnet: Es wird die Methode <code>alter()</code> mit dem Parameter namens <code>heuer</code> aufgerufen.
 ** <code>int alter(int heuer) => heuer - geburtsjahr;</code> <code>heuer</code> hat den Wert 2020, <geburtsjahr> von <code>person2</code> ist 2001, also liefert <code>alter()</code> als Ergebnis 2020-2001 -> 19 zurück.
 
 == Die Selbstreferenz '''this''' ==

@@ -41,7 +41,7 @@ Es gibt eine Reihe von Paketen, die bei Dart immer vorhanden sind. Die wichtigst
 
 Wem die obigen Begriffe nichts sagen, der braucht sie auch nicht.
 
-Zu diesen von Dart vorgegebenen Paketen kommen noch Pakete von anderen Quellen, z.B. [https://pub.dev]]: 
+Zu diesen von Dart vorgegebenen Paketen kommen noch Pakete von anderen Quellen, z.B. [https://pub.dev]: 
 Hier sind Tausende Pakete von verschiedenen Autoren gespeichert, die für sehr viele Aufgaben fertige Lösungen anbieten.
 Die Anwendung dieser Pakete ist nicht Teil dieses Tutorials.
 

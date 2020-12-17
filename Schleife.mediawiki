@@ -55,7 +55,7 @@ Das geht mit einer sogenannten Zählschleife viel eleganter:
 ** Jetzt ist die Bedingung nicht mehr erfüllt, die Schleife wird abgebrochen.
 ** Es wird die Anweisung nach dem Schleifenkörper ausgeführt.
 
-Wir schauen uns das nochmal genauer an:
+Wir schauen uns das noch einmal genauer an:
 
 <pre>void main() {
   var sum = 0;
@@ -94,7 +94,7 @@ Und hier nochmal mit geänderter Bedingung, damit die ersten 100 ganzen positive
 
 == Aufgabe ==
 
-Bestimme, wieviel der ersten positiven Zahlen summiert werden müssen, damit die Summe kleiner 100 ist.
+Bestimme, wie viel der ersten positiven Zahlen summiert werden müssen, damit die Summe kleiner 100 ist.
 
 == Musterlösung ==
 <pre>void main() {
@@ -117,8 +117,8 @@ Bestimme, wieviel der ersten positiven Zahlen summiert werden müssen, damit die
 
 == Aufgaben ==
 
-* Wie oft muss man einen Wert beginnend mit 1 verdoppeln, bis der Wert 1000 übersteigt.
-* Wieviel Jahre braucht man mit einem Zinssatz von 3%, bis das Kapital sich verdoppelt, wenn der Zins jährlich dem Kapital zugeschlagen wird
+* Wie oft muss man einen Wert - beginnend mit 1 - verdoppeln, bis der Wert 1000 übersteigt.
+* Wie viel Jahre braucht man mit einem Zinssatz von 3%, bis das Kapital sich verdoppelt, wenn der Zins jährlich dem Kapital zugeschlagen wird
 Tipp: Zinsformel: kapital = (1 + zinssatz/100.0) * kapital
 
 = Die nicht abweisende Schleife (do-while-Schleife) =

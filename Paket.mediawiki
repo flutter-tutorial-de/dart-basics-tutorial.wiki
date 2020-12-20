@@ -45,8 +45,11 @@ Zu diesen von Dart vorgegebenen Paketen kommen noch Pakete von anderen Quellen, 
 Hier sind Tausende Pakete von verschiedenen Autoren gespeichert, die für sehr viele Aufgaben fertige Lösungen anbieten.
 Die Anwendung dieser Pakete ist nicht Teil dieses Tutorials.
 
-= Beispiel: Verwalten einer Konfigurationsdatei =
+= Beispiel: Datumswerkzeug =
 
-= Beispiel: Durchsuchen eines Dateibaums =
+= Beispiel: Zeichenkonvertierungen =
+
+= Beispiel Verschlüsselung =
+
 
 

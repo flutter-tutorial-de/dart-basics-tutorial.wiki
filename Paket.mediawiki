@@ -45,7 +45,46 @@ Zu diesen von Dart vorgegebenen Paketen kommen noch Pakete von anderen Quellen, 
 Hier sind Tausende Pakete von verschiedenen Autoren gespeichert, die für sehr viele Aufgaben fertige Lösungen anbieten.
 Die Anwendung dieser Pakete ist nicht Teil dieses Tutorials.
 
-= Beispiel: Datumswerkzeug =
+= Beispiel: Arbeiten mit Datum und Zeit =
+<pre>// import 'package:intl/intl.dart';
+void main() {
+  final dDay = DateTime(1944, 6, 6);
+  final now = DateTime.now();
+  print('Heute ist $now, der D-Day war am $dDay.');
+  var moonLanding = DateTime.parse("1969-07-20 20:18:04Z");
+  final diffDays = now.difference(moonLanding).inDays;
+  final dayOfWeek = ',Mo,Di,Mi,Do,Fr,Sa,So'.split(',')[moonLanding.weekday];
+  print('Die Mondlandung war vor $diffDays Tagen, ein $dayOfWeek.');
+  final sevenDaysLater = now.add(Duration(days: 60));
+  print('In einer Woche ist es $sevenDaysLater');
+  final linuxTime = now.millisecondsSinceEpoch ~/ 1000;
+  print(*Sekunden seit 1.1.1970: $linuxTime');
+/*
+  final formatter = DateFormat('yyyy.MM.dd HH:mm:ss');
+  final formatted = formatter.format(now);
+  print('Heute im Iso-Format: $formatted');
+*/
+}
+</pre>
+* Erste Zeile siehe unten.
+* <code>DateTime(1944, 6, 6)</code> liefert ein Objekt der Klasse <code>DateTime</code> mit den Parametern Jahr, Monat und Tag. Optional sind Stunde, Minute, Sekunde und Milli- und Mikrosekunden.
+* <code>DateTime.now();</code> Es wird die statische Methode <code>now()</code> aufgerufen, die ein Instanz von <code>DateTyime</code> abliefert mit dem aktuellen Zeitpunkt.
+* <code>'Heute ist $now'</code> Die Wandlung vom <code>DateTime</code> benutzt das amerikanische Format.
+* <code>DateTime.parse("1969-07-20 20:18:04Z")</code> So wandelt man einen String in ein <code>DateTime</code>-Objekt, mittels statischer Methode.
+* <code>now.difference(moonLanding)</code> liefert ein Objekt vom Type <code>Duration</code>, <code>.inDays</code> liefert das Attribut mit der Anzahl der Tage.
+* Das Attribut <code>weekday</code> liefert den Wochentag eines Datums als Zahl zwischen 1 und 7, 1 für Montag ...
+* <code>',Mo,Di,Mi,Do,Fr,Sa,So'.split(',')</code> spaltet den String in eine Liste mit 8 Elementen (erstes Element ist der Leerstring)
+** aus dieser Liste wird dann der String mit der Wochentagsnummer herausgepickt, der Name des Wochentags.
+* Die Methode <code>add()</code> erwartet als Parameter ein Objekt des Typs <code>Duration</code> und liefert die Addition dieser Dauer zu dem Zeitpunkt des aufrufenden <code>DateTime</code>-Objekts.
+* <code>millisecondsSinceEpoch()</code> liefert die Anzahl der Millisekunden seit dem "Beginn der Epoche", das ist der 1.1.1970, des aufrufendenden Objektes.
+** Der Operator <code>~/</code> ist die Ganzzahldivision, es wird also die Anzahl der Sekunden nach Epochenbeginn berechnet, das wird als "Linux-Zeit" bezeichnet.
+== Formatierung ==
+Die erste und die letzen Zeilen sind auskommentiert, weil diese im dartpad.dev nicht ausführbar sind. In anderen Ausführungsumgebungen
+kann dieser Quellcode aber ausgeführt werden, wenn der Kommentar entfernt wird.
+* <code>import "..."</code> sorgt für die Verfügbarkeit der Klasse <code>DateFormat</code>.
+* <code></code> Der Konstruktor wird mit Platzhaltern angewiesen, wie das Format aussehen soll. 
+* Die Klasse leistet aber noch viel mehr: Es gibt Konstruktoren, die eine Lokalisierung des Datumsformats beherrschen, das Ergebnis der Formatierung passt dann zum eingestellten Ort (Länderkennung): DateFormat.yMd() liefert das Jahr, Monat und Tag in ortsspezifischer Reihenfolge.
+** [https://pub.dev/documentation/intl/latest/intl/DateFormat-class.html Dokumentation]
 
 = Beispiel: Zeichenkonvertierungen =
 

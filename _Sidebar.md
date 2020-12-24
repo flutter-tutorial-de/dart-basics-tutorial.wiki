@@ -8,6 +8,7 @@
 * [[String und regulärer Ausdruck]]
 * [[Klasse]]
 * [[null]]
+* [[enum]]
 * [[Ausnahme oder Exception]]
 ---
 * [[Für Autoren]]

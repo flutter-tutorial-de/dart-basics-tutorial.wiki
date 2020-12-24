@@ -7,7 +7,7 @@
 * [[Container]]
 * [[String und regulärer Ausdruck]]
 * [[Klasse]]
+* [[null]]
 * [[Ausnahme oder Exception]]
-* [[Paket]]
 ---
 * [[Für Autoren]]

@@ -1,0 +1,87 @@
+= Motivation =
+Ein wichtiger Teil der Programmierung dient der Fehlerbehandlung.
+
+Eine elegante Methode für den Umgang von Fehlern ist die '''Ausnahme''' (englisch '''Exception''').
+
+Eine Ausnahme erlaubt es, die Fehlerstelle zu verlassen <code>throw Exception()</code> und an einer meist zentralen anderen Stelle die eigentliche Fehlerbehandlung durchzuführen. Diese "andere Stelle" kann in einer anderen Funktion liegen.
+
+Der Vorteil: Die Fehlersituation muss nur an der Fehlerstelle und der Fehlerbehandlungsstelle berücksichtigt werden, kein sonstiges zusätzliches Abfragen des Fehlers im Sinne von: Ist vorher ein Fehler passiert? Wenn ja, ist nichts zu tun, sonst ...
+
+= Voraussetzung =
+Eine Ausnahme ist eine ganz normale Klasse. Sie wird erst durch Verwendung von '''throw''' und/oder '''try''' zur Ausnahme.
+
+Es gibt schon vordefinierte Ausnahmen, die sofort verwendet werden können:
+* <code>Exception</code>
+* <code>FormatException</code>
+* <code>IOException</code>
+* <code>IntegerDivisionByZeroException</code>
+und viele mehr.
+
+= Syntax =
+* Eine Ausnahme auslösen:
+'''throw''' ''constructor'''
+* Eine Ausnahme auffangen:
+'''try''' { ''ueberwachter-block'' } '''on'' ''ausnahme'' '''catch''' ( ''variable'' ) { ''fehlerbehandlung'' } '''finally''' { ''immer-block'' }
+
+= Beispiel  =
+<pre>int fakultaet(String zahl) {
+  var number = int.tryParse(zahl);
+  if (number == null) {
+    throw FormatException('keine Zahl: $zahl');
+  }
+  if (number <= 0) {
+    throw FormatException('Zahl ist nicht positiv.');
+  }
+  var rc = number;
+  while (--number > 1) {
+    rc *= number;
+  }
+  return rc;
+}
+void main() {
+  final argument = "zehn";
+  try {
+    final rc = fakultaet(argument);
+    print('Fakultät von $argument ist $rc');
+  } on FormatException catch (exc) {
+    print('+++ $exc');
+  } finally {
+    print("Ende");
+  }
+}
+</pre>
+* Zuerst erfolgt die Definition der Funktion <code>fakultaet()</code>.
+* <code>tryParse()</code> ist eine statische Methode der Klasse int, die einen String in eine Ganzzahl wandelt. Ist das nicht möglich, liefert die Methode '''null''' zurück.
+* Ist also das Ergebnis von <code>tryParse()</code> '''null''', ist es keine Zahl, ein Weiterarbeiten ist nicht möglich: Wir werfen die Ausnahme <code>FormatException()</code> mit dem Argument der Fehlermeldung.
+* Es folgt ein weiterer Test, ob die Zahl positiv ist. Wenn nicht, wird die Ausnahme mit passender Fehlermeldung geworfen.
+* Danach findet die normale Berechnung der Fakultät statt.
+** Für Nichtmathematiker: Die Fakultät einer positiven Ganzzahl x ist das Produkt aller positiven Ganzzahlen von 1 bis x
+** fakultaet(x) = x * (x-1) * (x-2) ... * 2 * 1
+* Es folgt die Funktion <code>main()</code>
+* Nach '''try''' folgt ein überwachter Block, d.h. wenn eine Ausnahme in diesem Block auftritt, wird sie in den Anweisungen nach dem Block behandelt.
+* Da in diesem Block die Funktion <code>fakultaet()</code> aufgerufen wird, findet die Fehlerbehandlung hier statt:
+* <code>on FormatException catch (exc)</code> leitet die Fehlerbehandlung für die Ausnahme <code>FormatException</code> ein: 
+** Die Variable <code>exc</code> bekommt als Wert das Objekt der Klasse FormatException.
+** Die Fehlerbehandlung besteht nur darin, den Fehler mittels <code>print()</code> auszugeben: Die Klasse <code>FormatException</code> besitzt eine Methode <code>toString()</code>, die die Fehlermeldung liefert. Diese wird als Wert von <code>$exc</code> im String <code>'+++ $exc'</code> eingesetzt.
+* <code> print('Fakultät von $argument ist $rc');</code> Diese Zeile wird nur ausgeführt, wenn vorher keine Ausnahme aufgetreten ist. In diesem Fall ist das Ergebnis <code>rc</code> definiert und kann ausgegeben werden.
+* Es folgt noch ein '''finally'''-Block: Dieser Block wird immer durchlaufen, sowohl wenn eine Ausnahme auftritt, als auch wenn keine Ausnahme auftritt. Das wird beispielsweise benutzt, um belegte Resourcen wieder freizugeben.
+
+Wie würde die Programmierung ohne Ausnahmen aussehen? Wir müssten einen speziellen Rückgabewert von fakultaet() definieren, der im Fehlerfall benutzt wird. Nach dem Aufruf von fakultaet müssten wir auf diesen speziellen Wert testen, um einen Fehler festzustellen. Mit einem Satz: Die Programmierung würde komplexer und schwerer lesbar.
+
+= Hinweise =
+* Der '''finally'''-Block ist optional, kann entfallen.
+* Es können verschiedene Ausnahmen ein einer Anweisung behandelt werden:
+<pre>try {
+    ...
+} on FormatException catch (exc) {
+  print('+++ $exc');
+} on IntegerDivisionByZero catch (exc) {
+  print('+++ $exc);
+}
+</pre>
+* Wird die Fehlermeldung nicht benötigt, kann der Teil mit der Variablen entfallen:
+<pre>try {
+    ...
+} on FormatException {
+  print('+++ Es ist ein Fehler aufgetreten');
+}</pre>

@@ -14,10 +14,6 @@ String setName(String nachname, [String vorname]){ ... }
 * Ein Aufruf von <code>setName()</code> bekommt <code>nachname</code> immer einen Wert, da der Parameter nicht optional oder benannt ist.
 * Der <code>vorname</code> ist optional. Wird er beim Aufruf nicht besetzt, ist der Wert automatisch '''null'''.
 
-<hr>
-Weiter geht es mit Kapitel [[enum]].
-
-
 = Operatoren mit '''null''' =
 * Der Operator <code>??</code> ist äußerst praktisch, da er eine Kurzschreibweise ist:
 <pre>full = (vorname ?? 'Hans') + ' ' + (name ?? 'Mustermann');
@@ -34,4 +30,8 @@ if (name == null) {
   name = 'Mustermann';
 }
 </pre>
+
+<hr>
+Weiter geht es mit Kapitel [[enum]].
+
 

@@ -14,6 +14,12 @@ eingehalten, gibt er einen Fehler aus.
 Auf der anderen Seite gibt es ein Werkzeug, das ein Dart-Programm in eine "normierte" Form bringt, das sogenannte "Formatieren".
 Ich rate '''dringenst''' dazu, dieses Werkzeug zu benutzen und nicht Zeit mit eigenem Formatieren zu verschwenden!
 
+== Der Zeichensatz bei Namen ==
+* Werden in Dart Namen definiert, so sind nur folgende Zeichen zugelassen: 
+<code>abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_</code>
+* Es dürfen also bei Namen keine Umlaute, keine Buchstaben mit Akzent oder Leerzeichen, Bindestriche verwendet werden.
+* Namen dürfen nicht mit einer Ziffer beginnen.
+
 = Empfohlene Vorgehensweise =
 
 Für das Tutorial gibt es ein Problem, das mit dem "Henne-Ei"-Problem verwandt ist:</u> 

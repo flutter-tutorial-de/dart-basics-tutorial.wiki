@@ -28,4 +28,6 @@ Wer Fragen hat, richtet diese an flutter_tutor@hamatoma.de
 * [[Container]]
 * [[String und regulärer Ausdruck]]
 * [[Klasse]]
-* [[Paket]]
+* [[null]]
+* [[enum]]
+* [[Ausnahme oder Exception]]

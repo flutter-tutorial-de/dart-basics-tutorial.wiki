@@ -1,0 +1,56 @@
+= Motivation =
+
+In manchen Programmiersituationen braucht man einen Datentyp, der nur bestimmte Werte annehmen kann, die vom Programmierer festgelegt werden.
+Dafür werden in Dart '''Enum'''s benutzt.
+
+= Syntax =
+'''enum''' ''name'' { ''name1'', ''name2'', ... }
+
+= Beispieldefinitionen =
+<pre>enum Titel {
+  diplIng, doktor, professor, eminenz
+}
+enum BeschaeftigungsTyp {
+  angestellter, teamleiter, abteilungsleiter, chef
+}
+</pre>
+
+= Beispiel =
+'''Hinweis''':
+Jeder '''enum'''-Datentyp hat automatisch das Attribut <code>values</code>, das alle definierten Namen enthält.
+
+<pre>enum Titel { diplIng, doctor, professor}
+class Person{
+  String name;
+  Titel titel;
+  Person(this.name, this.titel);
+  String titelString() {
+    switch(titel){
+      case Titel.doctor: return 'Dr. ';
+      case Titel.professor: return 'Prof. ';
+      default: return '';
+    }
+  }
+  String anrede() => 'Hallo Frau/Herr ${titelString()}$name';
+}
+void main() {
+  var message = 'Es gibt folgende Titel:';
+  for (var name in Titel.values){
+    message += ' ' + name.toString().split('.')[1];
+  }
+  print(message);
+  Person person1 = Person('Huber', Titel.diplIng);
+  Person person2 = Person('Mayr', Titel.professor);
+  print(person1.anrede());
+  print(person2.anrede());
+}
+</pre>
+* <code>enum Titel { diplIng, doctor, professor}</code> definiert die Aufzählung.
+* Mit <code>switch(titel)</code> findet eine Fallunterscheidung über die Werte von <code>Titel</code> statt.
+* <code>case Titel.doctor:</code> referenziert den entsprechenden Wert aus <code>Titel</code>.
+* Mit <code>for (var name in Titel.values)</code> werden alle Werte von Titel durchlaufen.
+* <code>name.toString().split('.')[1]</code>
+** Der Name aus dem '''enum''' wird mittels <code>toString()</code> in einen String gewandelt, der lautet z.B. 'Titel.professor'.
+** Dieser String wird in eine Liste zerteilt, mit '.' als Trenner. Aus <code>Titel.professor</code> wird <code>['Titel', 'professor']</code>.
+** Von dem Feld wird der <code>[1]</code der 2.te Eintrag genommen (der Index wird ab 0 gezählt).
+* <code>Person person1 = Person('Huber', Titel.diplIng);</code> Hier wird der 2.te Parameter mit einem Wert aus <code>Titel</code> belegt.

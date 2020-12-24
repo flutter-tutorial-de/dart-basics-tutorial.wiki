@@ -1,0 +1,33 @@
+= Motivation =
+In der Programmierung tritt öfter der Fall auf, dass wir einen speziellen Wert für einen Datentyp brauchen, wir nennen diesen '''undefiniert'''. Dieser Wert muss sich von allen anderen Werten des Datentyps unterscheiden.
+
+In Dart gibt es diese Möglichkeit, der Wert wird mit dem Schlüsselwort '''null''' bezeichnet.
+
+Wird eine Variable vereinbart und dieser kein expliziter Wert zugeteilt, so bekommt die Variable den Wert '''null'''. Dies gilt auch für optionale und benannte Parameter in Funktionen und Methoden.
+
+<pre>int number;
+String name;
+Person person;
+String setName(String nachname, [String vorname]){ ... }
+</pre>
+* Die Ganzzahl <code>number</code>, der String <code>name</code> und die Variable <code>person</code> der Klasse <code>Person</code> haben automatisch den Wert '''null'''.
+* Ein Aufruf von <code>setName()</code> bekommt <code>nachname</code> immer einen Wert, da der Parameter nicht optional oder benannt ist.
+* Der <code>vorname</code> ist optional. Wird er beim Aufruf nicht besetzt, ist der Wert automatisch '''null'''.
+
+= Operatoren mit '''null''' =
+* Der Operator <code>??</code> ist äußerst praktisch, da er eine Kurzschreibweise ist:
+<pre>full = (vorname ?? 'Hans') + ' ' + (name ?? 'Mustermann');
+// Ausgeschrieben
+full = (vorname == null ? 'Hans' : vorname) + ' ' + (name == null ? '' : 'Mustermann'); 
+</pre>
+* Der Operator <code>??</code> prüft, ob der Wert davor '''null''' ist. Wenn nein, wird dieser Wert geliefert. Ist er aber '''null''' wird der Wert nach dem Operator geliefert.
+* Der Kombinationsoperator <code>??=</code> funktioniert analog:
+<pre>name ??= 'Mustermann';
+// Das ist das gleiche wie:
+name = name == null ? name : 'Mustermann';
+// Oder noch anderst formuliert:
+if (name == null) {
+  name = 'Mustermann';
+}
+</pre>
+

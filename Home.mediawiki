@@ -15,10 +15,6 @@ Dieses Tutorial benutzt nur [[https://dartpad.pad]] als Programmierumgebung. Es 
 * Viele Tipps und Tricks werden in die Kapitel dort eingefügt, wo sie zum ersten Mal benötigt werden bzw. sinnvoll sind.
 * Es werden keine Programmierkenntnisse vorausgesetzt, es sollten also alle relevanten Aspekte in den Kapiteln angesprochen/erklärt werden. Wenn nicht, bitte an flutter_tutor@hamatoma.de melden
 
-= Weitere Tutorials =
-[https://github.com/flutter-tutorial-de/dart-programming/wiki Dart-Programmierung]: Kommandozeilenprogramme mit Dart entwickeln
-
-
 Wer Fragen hat, richtet diese an flutter_tutor@hamatoma.de
 
 = Kapitelübersicht =
@@ -35,3 +31,8 @@ Wer Fragen hat, richtet diese an flutter_tutor@hamatoma.de
 * [[null]]
 * [[enum]]
 * [[Ausnahme oder Exception]]
+
+= Weitere Tutorials =
+
+* [https://github.com/flutter-tutorial-de/dart-programming/wiki Dart-Programmierung]: Kommandozeilenprogramme mit Dart entwickeln
+

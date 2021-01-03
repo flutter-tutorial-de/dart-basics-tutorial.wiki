@@ -33,7 +33,7 @@ Die Ausgabe
 12
 </pre>
 ist linksbündig, nicht rechtsbündig.
-Wir müssen also ein Leerzeichen einfügen, wenn die Zahl < 10 ist, wenn nicht dann ohne Leerzeichen.
+Wir müssen also ein Leerzeichen einfügen, wenn die Zahl kleiner ist als 10, ist die Zahl gleich oder größer 10, kann sie ohne Leerzeichen ausgegeben werden.
 
 == Syntax == 
 

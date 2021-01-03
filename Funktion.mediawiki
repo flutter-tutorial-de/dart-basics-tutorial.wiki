@@ -72,8 +72,8 @@ Gib eine Liste aus, in der Durchmesser, Oberfläche und Volumen einer Kugel für
 * Berechnen der Zwischenergebnisse <code>flaeche</code> und <code>vol</code>: Die Variablen dürfen nicht die gleichen Namen wie die Funktionen haben, ansonsten käme es zu einer Fehlermeldung. Denn jeder Name darf nur einmal vergeben werden (für Fortgeschrittene: den "Namensraum" vergessen wir hier mal, das kommt später).
 
 Kleiner Ausflug: Interpretation der berechneten Tabelle
-* Frage: warum sind kleine Tiere relativ viel robuster als große Tiere: Wird eine Ameise vom Hochhaus geworfen, passiert ihr gar nichts. Einem Hund aber schon. (Bitte nur als Gedankenexperiment!)
-* Die Tabelle liefert die Lösung, wenn man folgendes berücksichtigt (es geht um Größenordnungen, nicht um genaue Zahlen):
+* Frage: Warum sind kleine Tiere relativ viel robuster als große Tiere? Wird eine Ameise vom Hochhaus geworfen, passiert ihr gar nichts, einem Hund dagegen schon (bitte nur als Gedankenexperiment!).
+* Die nachfolgenden Überlegungen liefern die Lösung, wenn man folgendes zugrunde legt (es geht hierbei lediglich um Größenordnungen, nicht um genaue Zahlen):
 ** Der Sturzschaden ist linear abhängig vom Gewicht: Doppeltes Gewicht, doppelte Zerstörungskraft an den Knochen
 ** Das Gewicht ist linear abhängig vom Volumen: ist das Volumen doppelt so groß, verdoppelt sich das Gewicht
 ** Die Robustheit ist linear abhängig vom Querschnitt der "Bauteile": verdoppelt sich die Fläche, verdoppelt sich die Robustheit.

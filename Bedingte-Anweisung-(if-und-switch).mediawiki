@@ -33,7 +33,7 @@ Die Ausgabe
 12
 </pre>
 ist linksbündig, nicht rechtsbündig.
-Wir müssen also ein Leerzeichen einfügen, wenn die Zahl kleiner ist als 10, ist die Zahl gleich oder größer 10, kann sie ohne Leerzeichen ausgegeben werden.
+Wir müssen also ein Leerzeichen einfügen, wenn die Zahl kleiner ist als 10. Ist die Zahl gleich oder größer 10, kann sie ohne Leerzeichen ausgegeben werden.
 
 == Syntax == 
 
@@ -128,10 +128,11 @@ Ausgabe einer Schlangenlinie, genauer gesagt die Ausgabe von Strings, die eine S
 
 '''Einschub: ''': die Rechenoperation '%' repräsentiert den Divisionsrest:
 
-Beispiel: 21 % 10 ist der Rest der Operation 21 dividiert durch 10, also 1. Entsprechend 15 % 3 ist der Divisionsrest von 15 dividiert durch 3, also 0.
+Beispiel: Bei "21 % 10" ist der Rest der Operation 21 dividiert durch 10, also 1. Entsprechend bei "15 % 3" ist der Divisionsrest von 15 dividiert durch 3, also 0.
+
 
 * Eine gezählte Schleife erzeugt die Zahlen 1 bis 30.
-* Im Schleifenblock:
+  Im Schleifenblock:
 * Im Selektor <code>switch(counter % 10)</code> wird der Divisionsrest zu 10 berechnet, beispielsweise 23 % 10 ist 3 usw.
 * Der Selektor kann also die Werte 0 bis 9 annehmen.
 * Je nach Wert wird die String-Variable belegt.

@@ -25,7 +25,6 @@ Physikalische Grundlagen:
 
 Aufgabe: Wie viel Energie braucht ein Auto von München nach Venedig?
 
-
 Vorgehensweise:
 
 * Erstellung einer Funktion, die die Energie der Rollreibung in Abhängigkeit von der Entfernung berechnet.
@@ -41,13 +40,13 @@ Minifunktionen enthalten im Funktionsrumpf nur genau eine Formel.
 == Syntax ==
 ''ergebnistyp'' ''name'' ( ''parameter-liste'' ) => ''ergebnis-formel'' ;
 
-* Die Parameterliste ist entweder leer oder eine Aufzählung von Parametern: ''parameter-typ'' ''parameter-name''
+* Die Parameterliste ist entweder leer oder eine Aufzählung von Parametern in Form von: ''parameter-typ'' ''parameter-name''
 
 == Namenskonvention ==
 
 * Der Name einer Funktion beginnt mit einem Kleinbuchstaben.
-* Wenn möglich, verwende ein Verb als name: berechne() statt formel(). Zusammen mit der Namenskonvention für Variable (nämlich Substantiv) ergibt das weniger Überschneidungen.
-* Setzt sich der Name aus mehreren Teilen zusammen, ist die "Kamelschreibweise" (camel case) üblich: Die Anfangsbuchstaben von Wörtern werden groß geschrieben: holeKonfiguration(), getService()
+* Wenn möglich, verwende ein Verb als name: verwnde "berechne()" statt "formel()". Zusammen mit der Namenskonvention für Variable (da werden Substantive verwndet) verhindert dies Überschneidungen.
+* Setzt sich der Name aus mehreren Teilen zusammen, ist, wie eingangs erwähnt, die "Kamelschreibweise" (camel case) üblich: Die Anfangsbuchstaben von Wörtern werden groß geschrieben: holeKonfiguration(), getService()
 
 == Aufgabe ==
 

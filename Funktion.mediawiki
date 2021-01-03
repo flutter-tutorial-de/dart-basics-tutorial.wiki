@@ -196,8 +196,8 @@ Es wird verglichen, ob die Werte <code>length % 2</code gleich 0 ist. Hier wird 
 * Hier wird ausgenutzt, dass mit '+' zwei Strings zusammengefügt werden können. <code>String rc = 'a'; rc += 'b';</code> sorgt dafür, dass rc den Wert 'ab' hat. <code>rc += 'b'</code> ist die Abkürzung für <code>rc = rc + 'b'</code>.
 * Am Ende von <code>password()</code> wird an das bisherige Passwort noch eine Zahl angehängt: Da an einen String nur ein String angehängt werden kann, müssen wir die Zahl <code>(zufall() % 100)</code> in eine String verwandeln. Das erledigt das angehängte <code>.toString()</code>.
 Hinweise:
-* Das hier verwendete Konzept einer globalen Variablen (_seed) ist schlechter Programmierstil. Solange wir jedoch noch keine "Klassen" eingeführt haben, gibt es keine andere Möglichkeit.
-* Das Programm liefert immer das gleiche Passwort. Ändere <code>_seed</code> in der ersten Zeile, dann wird ein anderes generiert.
+* Das hier verwendete Konzept einer globalen Variablen (_seed) ist schlechter Programmierstil. Solange wir jedoch noch keine "Klassen" eingeführt haben, haben wir keine andere Möglichkeit.
+* Das Programm liefert immer das gleiche Passwort. Ändere den Wert für <code>_seed</code> in der ersten Zeile, dann wird ein anderes generiert.
 
 = Optionale Parameter =
 

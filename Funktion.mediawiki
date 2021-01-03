@@ -65,10 +65,10 @@ Gib eine Liste aus, in der Durchmesser, Oberfläche und Volumen einer Kugel für
   }
 }
 </pre>
-* Zuerst erfolgt die Definition von zwei Minifunktionen, jeweils mit Ergebnistyp double (Gleitpunktzahl) und einem Parameter "radius" mit Typ double.
+* Zuerst die Definition von zwei Minifunktionen, jeweils mit Ergebnistyp double (Gleitpunktzahl) und einem Parameter "radius" mit Typ double.
 * Ausgabe der Überschrift der Tabelle: <code>print("Durchmesser: Fläche: Volumen:");</code>
-* Erzeugen der gewünschten Durchmesser mit einer gezählten Schleife. Besonderheit: die Fortschaltung ist hier eine Multiplikation mit 10: <code>durchmesser *= 10</code>. Das ist die Kurzschreibweise für <code>durchmesser = durchmesser * 1000</code>
-* Berechnen der Zwischenergebnisse <code>flaeche</code> und <code>vol</code>: Die Variablen dürfen nicht die gleichen Namen wie die Funktionen haben, wenn doch kommt es zu einer Fehlermeldung. Jeder Name darf nur einmal vergeben werden (den "Namensraum" vergessen wir hier mal, kommt später).
+* Erzeugen der benötigten Durchmesser mit einer gezählten Schleife. Besonderheit: die Fortschaltung ist hier eine Multiplikation mit 10: <code>durchmesser *= 10</code>. Das ist die Kurzschreibweise für <code>durchmesser = durchmesser * 1000</code>
+* Berechnen der Zwischenergebnisse <code>flaeche</code> und <code>vol</code>: Die Variablen dürfen nicht die gleichen Namen wie die Funktionen haben, ansonsten käme es zu einer Fehlermeldung. Denn jeder Name darf nur einmal vergeben werden (für Fortgeschrittene: den "Namensraum" vergessen wir hier mal, das kommt später).
 
 Kleiner Ausflug: Interpretation der berechneten Tabelle
 * Frage: warum sind kleine Tiere relativ viel robuster als große Tiere: Wird eine Ameise vom Hochhaus geworfen, passiert ihr gar nichts. Einem Hund aber schon. (Bitte nur als Gedankenexperiment!)

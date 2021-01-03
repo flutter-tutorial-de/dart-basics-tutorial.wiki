@@ -1,6 +1,7 @@
 = Motivation =
 
-Eine Grundregel der Programmierung lautet: Sowenig komplex wie möglich! Teile die zu lösende Aufgabe in Teilschritte, so dass jeder Teilschritt übersichtlich wird! Eine Möglichkeit zur Zerlegung einer Aufgabe bietet eine Funktion.
+Eine Grundregel der Programmierung lautet: So wenig komplex wie möglich, teile die zu lösende Aufgabe in Teilschritte, so dass jeder Teilschritt übersichtlich wird!
+Eine Möglichkeit zur Zerlegung einer Aufgabe bietet eine Funktion.
 
 Weitere Vorteile:
 

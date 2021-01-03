@@ -134,7 +134,7 @@ Die main-Funktion haben wir ja schon kennengelernt: sie muss in jedem Dart-Progr
 
 = Beispiel 2: Passwortgenerator =
 
-Wir generieren ein gut lesbares bzw. merkbares Passwort: Es soll zufällige Buchstaben enthalten, aber abwechselnd Vokale und Konsonanten, damit das Ergebnis lesbar wird. Am Ende soll noch eine 2-stellige Zahl stehen. Vorkommen sollen sowohl Groß- als auch Kleinbuchstaben, der Einfachheit halber die Vokale klein, dieKonsonanten groß.
+Wir generieren ein gut lesbares bzw. merkbares Passwort: Es soll zufällige Buchstaben enthalten, aber abwechselnd Vokale und Konsonanten, damit das Ergebnis lesbar wird. Am Ende soll noch eine 2-stellige Zahl stehen. Vorkommen sollen sowohl Groß- als auch Kleinbuchstaben, der Einfachheit halber die Vokale klein geschrieben, die Konsonanten groß.
 
 <pre>int _seed = 584028490;
 int zufall() {
@@ -187,14 +187,14 @@ void main() {
 '''Einschub''': Hier wird zum ersten mal ein Gleichheitsvergleich angestellt: <code>length % 2 == 0</code>: 
 Es wird verglichen, ob die Werte <code>length % 2</code gleich 0 ist. Hier wird nicht '=' benutzt, da '=' schon für Zuweisungen vergeben ist. Näheres siehe [[Formel]].
 
-* Wir brauchen einen (Pseudo-)Zufallsgenerator: Dazu definieren wir die Variable <code>int _seed = 584028490;</code>
-* Diese Zahl wird in der Funktion <code>zufall()</code> geändert und das Ergebnis zurückgeliefert. Das ist dann eine nicht einfach vorhersehbare Zahl, was uns als "Zufall" vorkommt.
+* Wir brauchen einen (Pseudo-)Zufallsgenerator: Dazu definieren wir die Variable <code>int _seed = 584028490;</code>.
+* Diese Zahl wird in der Funktion <code>zufall()</code> geändert und deren Wert zurückgeliefert. Das Ergebnis ist eine nicht einfach vorhersehbare Zahl, was uns als "Zufall" vorkommt.
 * In der Funktion <code>vokal()</code> wird aus der Zufallszahl genau ein Vokal generiert, wobei 'y' auch als Vokal gilt, da "sprechend".
 * Besonderheit in <code>vokal()</code>: in der Fallunterscheidung braucht es kein "break", weil dafür ein <code>return</code> steht.
 * In der Funktion <code>konsonant()</code> entsteht so ein zufälliger Konsonant.
 * In der Funktion password() werden abwechselnd Vokale und Konsonanten mit den obigen Funktionen generiert und an das Passwort angehängt.
 * Hier wird ausgenutzt, dass mit '+' zwei Strings zusammengefügt werden können. <code>String rc = 'a'; rc += 'b';</code> sorgt dafür, dass rc den Wert 'ab' hat. <code>rc += 'b'</code> ist die Abkürzung für <code>rc = rc + 'b'</code>.
-* Am Ende von <code>password()</code> wird an das bisherige Passwort noch eine Zahl angehängt: Da an einen String nur ein String angehängt werden kann, müssen wir die Zahl <code>(zufall() % 100)</code) in eine String verwandeln. Das erledigt das angehängte <code>.toString()</code>.
+* Am Ende von <code>password()</code> wird an das bisherige Passwort noch eine Zahl angehängt: Da an einen String nur ein String angehängt werden kann, müssen wir die Zahl <code>(zufall() % 100)</code> in eine String verwandeln. Das erledigt das angehängte <code>.toString()</code>.
 Hinweise:
 * Das hier verwendete Konzept einer globalen Variablen (_seed) ist schlechter Stil, solange wir aber noch keine Klassen vorgestellt haben, in diesem Beispiel notwendig.
 * Das Programm liefert immer das gleiche Passwort. Ändere <code>_seed</code> in der 1.ten Zeile und ein anderes wird generiert.

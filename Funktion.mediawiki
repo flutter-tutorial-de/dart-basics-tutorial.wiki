@@ -84,7 +84,7 @@ Kleiner Ausflug: Interpretation der berechneten Tabelle
 ** Verhältnis Robustheit zu Gewicht: 1 Million / 1 Millarde = 1/1000. Eine Ameise ist also 1000 mal robuster als ein Hund. Eine Ameise kann das 600-fache ihres Eigengewichts tragen, ein Hund nicht!
 
 == Aufgaben Zinseszinsrechnung==
-* Gib für die Jahre 1 bis 10 aus, wie sich das Kapital entwickelt, wenn der Zinssatz 3 % beträgt. Zinsformel für ein Jahr: <code>kapital2 = kapital1*(1 + zinssatz/100.0)</code>
+* Gib für die Jahre 1 bis 10 aus, wie sich das Kapital entwickelt, wenn der Zinssatz 3 % beträgt. Zinsformel für ein Jahr: <code>kapital2 = kapital*(1 + zinssatz/100.0)</code>
 * Wie lange braucht es, bis sich das Jahr bei 3 % verdoppelt?
 
 = Allgemeine Funktionen =
@@ -97,7 +97,7 @@ Für allgemeine Funktionen gibt es den zusätzlichen Ergebnistyp '''void''': das
 == Syntax ==
 ''ergebnistyp'' ''name'' ( ''parameter-liste'' ) ''anweisungs-block'''
 
-* Die Parameterliste ist entweder leer oder eine Aufzählung von Parametern, getrennt mit Komma: ''parameter-typ'' ''parameter-name''
+* Die Parameterliste ist entweder leer oder eine Aufzählung von Parametern, getrennt mit Komma: ''parameter-typ'' ''parameter-name''.
 
 == Return-Anweisung ==
 
@@ -134,7 +134,7 @@ Die main-Funktion haben wir ja schon kennengelernt: sie muss in jedem Dart-Progr
 
 = Beispiel 2: Passwortgenerator =
 
-Wir generieren ein gut lesbares bzw. merkbares Passwort: Enthält zufällige Buchstaben, aber abwechselnd Vokale und Konsonanten, damit das Ergebnis lesbar wird. Am Ende steht noch eine 2-stellige Zahl. Es kommen Groß- und Kleinbuchstaben vor, der Einfachheit halber aber nur Vokale klein, Konsonanten groß.
+Wir generieren ein gut lesbares bzw. merkbares Passwort: Es soll zufällige Buchstaben enthalten, aber abwechselnd Vokale und Konsonanten, damit das Ergebnis lesbar wird. Am Ende soll noch eine 2-stellige Zahl stehen. Vorkommen sollen sowohl Groß- als auch Kleinbuchstaben, der Einfachheit halber die Vokale klein, dieKonsonanten groß.
 
 <pre>int _seed = 584028490;
 int zufall() {

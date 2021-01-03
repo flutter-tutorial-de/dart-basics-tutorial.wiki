@@ -11,25 +11,26 @@ Weitere Vorteile:
 '''Beispiel:'''
 * schlecht lesbar, ohne Funktion: v = 1.4*1.4*1.4*4.0/3*3.14
 * gut lesbar, mit Funktion: double kugelvolumen(double radius) => radius*radius*radius*4.0/3*3.14; volumen = kugelVolumen(1.4)
-Obwohl die 2.te Variante mehr Platz braucht, ist sie auf einen Blick erfassbar, die erste dagegen nicht unbedingt.
+Obwohl die zweite Variante mehr Platz braucht, ist sie auf einen Blick erfassbar, die erste dagegen eher nicht.
 
 == Beispiel zur Problemzerlegung ==
 
-Es soll ein Programm erstellt werden, das die Reichweite von Elektorautos für bestimmte Strecken errechnet.
+Es soll ein Programm erstellt werden, das die Reichweite von Elektoautos für bestimmte Strecken errechnet.
 
 Physikalische Grundlagen:
 
-* Rollreibung entzieht Energie. Diese ist näherungsweise nur von der zurückgelegten Strecke abhängig
-* Bergauffahrten entziehen Energie: Diese ist näherungsweise nur von der Summe der Höhenmeter der Bergaufstrecken abhängig
-* Bergabfahrten gewinnen Energie (Rekuperation): Diese ist näherungsweise von der Summe der Höhenmeter der Bergabfahrten und einem Effizienzfaktor abhängig
+* Rollreibung entzieht Energie. Diese ist näherungsweise nur von der zurückgelegten Strecke abhängig.
+* Bergauffahrten entziehen Energie: Diese ist näherungsweise nur von der Summe der Höhenmeter der Bergaufstrecken abhängig.
+* Bergabfahrten gewinnen Energie (Rekuperation): Diese ist näherungsweise von der Summe der Höhenmeter der Bergabfahrten und einem Effizienzfaktor abhängig.
 
-Aufgabe: Wieviel Energie braucht ein Auto von München nach Venedig
+Aufgabe: Wie viel Energie braucht ein Auto von München nach Venedig?
+Vorgehensweise:
 
-* Erstellung einer Funktion, die die Energie der Rollreibung in Abhängigkeit von der Entfernung berechnet
-* Erstellung einer Funktion, die die Energie einer Bergauffahrt in Abhängigkeit von den Höhenmetern berechnet
-* Erstellung einer Funktion, die die Energie einer Bergabfahrt in Abhängigkeit von den Höhenmetern berechnet
-* Ermitteln der Teilstrecken von München nach Venedig, jeweils mit Entfernung, Höhenmetern bergauf und bergab
-* Anwenden der 3 obigen Funktionen für jede Teilstrecke
+* Erstellung einer Funktion, die die Energie der Rollreibung in Abhängigkeit von der Entfernung berechnet.
+* Erstellung einer Funktion, die die Energie einer Bergauffahrt in Abhängigkeit von den Höhenmetern berechnet.
+* Erstellung einer Funktion, die die Energie einer Bergabfahrt in Abhängigkeit von den Höhenmetern berechnet.
+* Ermitteln der Teilstrecken von München nach Venedig, jeweils mit Entfernung, Höhenmetern bergauf und bergab.
+* Anwenden der drei obigen Funktionen für jede Teilstrecke.
 
 = Minifunktionen =
 

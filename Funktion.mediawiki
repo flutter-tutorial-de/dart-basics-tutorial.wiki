@@ -205,7 +205,7 @@ Es kann sinnvoll sein, dass ein Parameter einen Standardwert hat und nur in Ausn
 
 '''Funktionsdefinition''': Optionale Parameter stehen immer am Ende der Parameterliste und werden zwischen eckigen Klammern definiert.
 
-'''Funktionsaufruf:''': Optionale Parameter brauchen nicht angegeben werden, allerdings nur "von hinten her": Wird ein optionaler Parameter beim Aufruf angegeben, müssen alle vorher definierten optionalen Parameter auch angegeben werden.
+'''Funktionsaufruf''': Optionale Parameter brauchen nicht angegeben werden, allerdings kann dies "von hinten her" notwendig werden: Wird ein optionaler Parameter beim Aufruf angegeben, müssen alle vorher definierten optionalen Parameter auch angegeben werden.
 
 <pre>void drucke(String ort, String postleitzahl, [String land = 'D']){
   print("$land-$postleitzahl $ort");
@@ -216,16 +216,16 @@ void main(){
   drucke('Wien', '1012', 'A');
 }
 </pre>
-* Der Parameter <code>land</code> ist optional, daher innerhalb der eckigen Klammern. Er ist mit dem String 'D' vorbelegt.
+* Der Parameter <code>land</code> ist optional, da er innerhalb der eckigen Klammern steht. Er ist mit dem String 'D' vorbelegt.
 * Für die Mehrzahl der Aufrufe gilt die Voreinstellung 'D', daher wird der Parameter nicht angegeben.
 
 = Benannte Parameter =
 
-Es kommt vor, dass eine Funktion viele Parameter hat, die beim Aufruf nicht unterscheidbar sind. Dann sind benannte Parameter eine große Hilfe. Das wird vor allem bei GUI-Klassen von Flutter äußerst hilfreich, da da auch mal 100 Parameter auftreten können.
+Es kommt vor, dass eine Funktion viele Parameter hat, die beim Aufruf nicht unterscheidbar sind. Dann sind benannte Parameter eine große Hilfe. Das wird vor allem bei GUI-Klassen von Flutter äußerst hilfreich, da dort durchaus 100 Parameter und mehr auftreten können.
 
 ''Funktionsdefinition''': Benannte Parameter stehen am Ende der Parameterliste und werden mit '{' und '}' geklammert.
 
-'''Funktionsaufruf:''': Hier wird vor jedem benannten Parameter der Name des Parameters angegeben. Die Reihenfolge ist egal.
+'''Funktionsaufruf:''': Hier wird vor jedem benannten Parameter der Name des Parameters angegeben. Die Reihenfolge ist nicht wichtig.
 
 <pre>void drucke(String ort, { String postleitzahl, String land = 'D'}){
   print("$land-$postleitzahl $ort");
@@ -243,7 +243,7 @@ void main(){
 
 == Mischen von optionalen und benannten Parametern ==
 
-Ein Mischen ist nicht möglich: Entweder optionale oder benannte Parameter in einer Funktion, nicht beides gleichzeitig.
+Ein Mischen der Parametern ist nicht möglich: Entweder man benutzt optionale oder benannte Parameter in einer Funktion, beides gleichzeitig ist nicht möglich!
 
 <hr>
 Weiter geht es mit Kapitel [[Formel]].

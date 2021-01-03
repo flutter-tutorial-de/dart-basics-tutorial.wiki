@@ -45,8 +45,8 @@ Minifunktionen enthalten im Funktionsrumpf nur genau eine Formel.
 == Namenskonvention ==
 
 * Der Name einer Funktion beginnt mit einem Kleinbuchstaben.
-* Wenn möglich, verwende ein Verb als name: verwnde "berechne()" statt "formel()". Zusammen mit der Namenskonvention für Variable (da werden Substantive verwndet) verhindert dies Überschneidungen.
-* Setzt sich der Name aus mehreren Teilen zusammen, ist, wie eingangs erwähnt, die "Kamelschreibweise" (camel case) üblich: Die Anfangsbuchstaben von Wörtern werden groß geschrieben: holeKonfiguration(), getService().
+* Wenn möglich, verwende ein Verb als name: verwende "berechne()" statt "formel()". Zusammen mit der Namenskonvention für Variable (da werden Substantive verwendet) verhindert dies Überschneidungen.
+* Setzt sich der Name aus mehreren Teilen zusammen, ist, wie bereits erwähnt, die "Kamelschreibweise" (camel case) üblich: Die Anfangsbuchstaben von Wörtern werden groß geschrieben: holeKonfiguration(), getService().
 
 == Aufgabe ==
 

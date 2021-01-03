@@ -72,15 +72,13 @@ Die '''switch'''-Anweisung ist eine Verallgemeinerung, sie findet Anwendung bei 
 
 == Aufgabe ==
 
-Ausgabe einer Schlangenlinie.
-
-Konkreter: Die Ausgabe von Strings, die eine Schlangenlinie ergeben.
+Ausgabe einer Schlangenlinie, genauer gesagt die Ausgabe von Strings, die eine Schlangenlinie ergeben.
 
 == Syntax == 
 
 '''switch''' ( ''selektor'' ) { ''alternative1'' ''alternative2'' ... '''rest-alternative''' }
 
-* Eine Alternative schaut so aus:
+* Eine Alternative hat folgende Form:
 
 '''case ''' ''wert'' : ''anweisungen'' '''break;'''
 * oder:
@@ -130,7 +128,7 @@ Konkreter: Die Ausgabe von Strings, die eine Schlangenlinie ergeben.
 
 '''Einschub: ''': die Rechenoperation '%' repräsentiert den Divisionsrest:
 
-Beispiel: 21 % 10 ist der Rest der Operation 21 dividiert durch 10, also 1, 15 % 3 ist der Divisionsrest von 15 dividiert durch 3, also 0.
+Beispiel: 21 % 10 ist der Rest der Operation 21 dividiert durch 10, also 1. Entsprechend 15 % 3 ist der Divisionsrest von 15 dividiert durch 3, also 0.
 
 * Eine gezählte Schleife erzeugt die Zahlen 1 bis 30.
 * Im Schleifenblock:

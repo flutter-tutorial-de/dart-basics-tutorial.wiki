@@ -72,20 +72,20 @@ Gib eine Liste aus, in der Durchmesser, Oberfläche und Volumen einer Kugel für
 * Berechnen der Zwischenergebnisse <code>flaeche</code> und <code>vol</code>: Die Variablen dürfen nicht die gleichen Namen wie die Funktionen haben, ansonsten käme es zu einer Fehlermeldung. Denn jeder Name darf nur einmal vergeben werden (für Fortgeschrittene: den "Namensraum" vergessen wir hier mal, das kommt später).
 
 Kleiner Ausflug: Interpretation der berechneten Tabelle
-* Frage: Warum sind kleine Tiere relativ viel robuster als große Tiere? Wird eine Ameise vom Hochhaus geworfen, passiert ihr gar nichts, einem Hund dagegen schon (bitte nur als Gedankenexperiment!).
+* Frage: Warum sind kleine Tiere relativ viel robuster als große Tiere? Wird eine Ameise vom Hochhaus geworfen, passiert ihr gar nichts. Einem Hund dagegen schon (bitte als reines Gedankenexperiment!).
 * Die nachfolgenden Überlegungen liefern die Lösung, wenn man folgendes zugrunde legt (es geht hierbei lediglich um Größenordnungen, nicht um genaue Zahlen):
-** Der Sturzschaden ist linear abhängig vom Gewicht: Doppeltes Gewicht, doppelte Zerstörungskraft an den Knochen
-** Das Gewicht ist linear abhängig vom Volumen: ist das Volumen doppelt so groß, verdoppelt sich das Gewicht
+** Der Sturzschaden ist linear abhängig vom Gewicht: Doppeltes Gewicht, doppelte Zerstörungskraft an den Knochen.
+** Das Gewicht ist linear abhängig vom Volumen: ist das Volumen doppelt so groß, verdoppelt sich auch das Gewicht.
 ** Die Robustheit ist linear abhängig vom Querschnitt der "Bauteile": verdoppelt sich die Fläche, verdoppelt sich die Robustheit.
 * Vergleicht man eine Ameise (Länge: 1 mm) mit einem Hund (Länge: 1m = 1000 mm):
 ** Größenfaktor (Verhältnis der Durchmesser): 1000
 ** Gewichtsfaktor: (Verhältnis der Volumina): 1000*1000*1000 = 1 Milliarde
 ** Robustheitsfaktor: (Verhältnis der Flächen): 1000*1000 = 1 Million
-** Verhältnis Robustheit zu Gewicht: 1 Million / 1 Millarde = 1/1000. Eine Ameise ist also 1000 mal robuster als ein Hund. Eine Ameise kann das 600-fache Eigengewicht tragen, ein Hund eher nicht.
+** Verhältnis Robustheit zu Gewicht: 1 Million / 1 Millarde = 1/1000. Eine Ameise ist also 1000 mal robuster als ein Hund. Eine Ameise kann das 600-fache ihres Eigengewichts tragen, ein Hund nicht!
 
 == Aufgaben ==
-* Zinseszinsrechnung: gib für die Jahre 1 bis 10 aus, wie sich das Kapital entwickelt, wenn der Zinssatz 3% beträgt. Zinsformel für ein Jahr: <code>kapital2 = kapital*(1 + zinssatz/100.0)</code>
-* Wie lange braucht es, bis das Jahr bei 3% sich verdoppelt.
+* Zinseszinsrechnung: Gib für die Jahre 1 bis 10 aus, wie sich das Kapital entwickelt, wenn der Zinssatz 3 % beträgt. Zinsformel für ein Jahr: <code>kapital2 = kapital*(1 + zinssatz/100.0)</code>
+* Wie lange braucht es, bis das Jahr bei 3 % sich verdoppelt.
 
 = Allgemeine Funktionen =
 

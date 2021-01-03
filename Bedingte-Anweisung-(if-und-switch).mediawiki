@@ -60,15 +60,15 @@ Ist die Bedingung nicht erfüllt und gibt es einen ''falsch-block'', wird der ''
 </pre>
 
 * In der '''for'''-Schleife erzeugen wir die Zahlen 1 bis 12
-* Es folgt die Prüfung, ob eine einstellige Zahl vorliegt, also number kleiner als 10 ist
+* Es folgt die Prüfung, ob eine einstellige Zahl vorliegt, also ob number kleiner ist als 10.
 * Wenn ja, wird der String " $number" ausgegeben, also ein Leerzeichen und die Zahl.
-* Wenn nein, wird die Zahl ausgegeben.
+* Wenn nein, wird die Zahl ohne Leerzeichen ausgegeben.
 
 = Fallunterscheidung (switch) =
 
-Die '''if'''-Anweisung ist eigentlich ein Spezialfall: für maximal 2 Alternativen, nämlich Wahrblock oder Falschblock.
+Die '''if'''-Anweisung ist eigentlich ein Spezialfall: sie gilt für maximal 2 Alternativen, nämlich Wahrblock oder Falschblock.
 
-Die '''switch'''-Anweisung ist eine Verallgemeinerung, für viele Alternativen.
+Die '''switch'''-Anweisung ist eine Verallgemeinerung, sie findet Anwendung bei mehreren Alternativen.
 
 == Aufgabe ==
 

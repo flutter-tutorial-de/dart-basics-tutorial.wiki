@@ -25,6 +25,7 @@ Physikalische Grundlagen:
 
 Aufgabe: Wie viel Energie braucht ein Auto von München nach Venedig?
 
+
 Vorgehensweise:
 
 * Erstellung einer Funktion, die die Energie der Rollreibung in Abhängigkeit von der Entfernung berechnet.

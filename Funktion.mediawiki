@@ -24,6 +24,7 @@ Physikalische Grundlagen:
 * Bergabfahrten gewinnen Energie (Rekuperation): Diese ist näherungsweise von der Summe der Höhenmeter der Bergabfahrten und einem Effizienzfaktor abhängig.
 
 Aufgabe: Wie viel Energie braucht ein Auto von München nach Venedig?
+
 Vorgehensweise:
 
 * Erstellung einer Funktion, die die Energie der Rollreibung in Abhängigkeit von der Entfernung berechnet.

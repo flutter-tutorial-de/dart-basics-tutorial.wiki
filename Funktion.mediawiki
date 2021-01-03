@@ -203,7 +203,7 @@ Hinweise:
 
 Es kann sinnvoll sein, dass ein Parameter einen Standardwert hat und nur in Ausnahmefällen variiert wird. Dann kann man den Parameter optional machen, mit sinnvoller Vorbelegung.
 
-'''Funktionsdefinition''': Optionale Parameter stehen immer am Ende der Parameterliste und werden mit '[' und ']' geklammert.
+'''Funktionsdefinition''': Optionale Parameter stehen immer am Ende der Parameterliste und werden mit eckigen Klammern definiert.
 
 '''Funktionsaufruf:''': Optionale Parameter brauchen nicht angegeben werden, allerdings nur "von hinten her": Wird ein optionaler Parameter beim Aufruf angegeben, müssen alle vorher definierten optionalen Parameter auch angegeben werden.
 

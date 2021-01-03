@@ -132,7 +132,7 @@ Beispiel: Bei "21 % 10" ist der Rest der Operation 21 dividiert durch 10, also 1
 
 
 * Eine gezählte Schleife erzeugt die Zahlen 1 bis 30.
-  Im Schleifenblock:
+* Erklärung zum Schleifenblock:
 * Im Selektor <code>switch(counter % 10)</code> wird der Divisionsrest zu 10 berechnet, beispielsweise 23 % 10 ist 3 usw.
 * Der Selektor kann also die Werte 0 bis 9 annehmen.
 * Je nach Wert wird die String-Variable belegt.

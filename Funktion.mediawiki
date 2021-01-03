@@ -40,13 +40,13 @@ Minifunktionen enthalten im Funktionsrumpf nur genau eine Formel.
 == Syntax ==
 ''ergebnistyp'' ''name'' ( ''parameter-liste'' ) => ''ergebnis-formel'' ;
 
-* Die Parameterliste ist entweder leer oder eine Aufzählung von Parametern in Form von: ''parameter-typ'' ''parameter-name''
+* Die Parameterliste ist entweder leer oder eine Aufzählung von Parametern in Form von: ''parameter-typ'' ''parameter-name''.
 
 == Namenskonvention ==
 
 * Der Name einer Funktion beginnt mit einem Kleinbuchstaben.
 * Wenn möglich, verwende ein Verb als name: verwnde "berechne()" statt "formel()". Zusammen mit der Namenskonvention für Variable (da werden Substantive verwndet) verhindert dies Überschneidungen.
-* Setzt sich der Name aus mehreren Teilen zusammen, ist, wie eingangs erwähnt, die "Kamelschreibweise" (camel case) üblich: Die Anfangsbuchstaben von Wörtern werden groß geschrieben: holeKonfiguration(), getService()
+* Setzt sich der Name aus mehreren Teilen zusammen, ist, wie eingangs erwähnt, die "Kamelschreibweise" (camel case) üblich: Die Anfangsbuchstaben von Wörtern werden groß geschrieben: holeKonfiguration(), getService().
 
 == Aufgabe ==
 
@@ -65,7 +65,7 @@ Gib eine Liste aus, in der Durchmesser, Oberfläche und Volumen einer Kugel für
   }
 }
 </pre>
-* Definition von zwei Minifunktionen, jeweils mit Ergebnistyp double (Gleitpunktzahl) und einem Parameter "radius" mit Typ double.
+* Zuerst erfolgt die Definition von zwei Minifunktionen, jeweils mit Ergebnistyp double (Gleitpunktzahl) und einem Parameter "radius" mit Typ double.
 * Ausgabe der Überschrift der Tabelle: <code>print("Durchmesser: Fläche: Volumen:");</code>
 * Erzeugen der gewünschten Durchmesser mit einer gezählten Schleife. Besonderheit: die Fortschaltung ist hier eine Multiplikation mit 10: <code>durchmesser *= 10</code>. Das ist die Kurzschreibweise für <code>durchmesser = durchmesser * 1000</code>
 * Berechnen der Zwischenergebnisse <code>flaeche</code> und <code>vol</code>: Die Variablen dürfen nicht die gleichen Namen wie die Funktionen haben, wenn doch kommt es zu einer Fehlermeldung. Jeder Name darf nur einmal vergeben werden (den "Namensraum" vergessen wir hier mal, kommt später).

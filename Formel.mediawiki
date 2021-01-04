@@ -36,7 +36,7 @@ Für unsere Beispiele brauchen wir noch Hexadezimalzahlen, daher folgende Erläu
 Dart kennt verschiedene Notationen für Zahlen:
 * Dezimalzahl: 123456
 * Hexadezimalzahl: 0x12ab oder 0xFF3 Syntax: 0x gefolgt von Hexadezimalziffern (0, 1 ... 9, 'a', 'b', ... 'f'), in Groß oder Kleinschreibung.
-* wissenschaftliche Schreibweise für Gleitpunktzahl: 1.3E+3 (bedeutet 1.3 mal 10 hoch +3, also 1300).
+* wissenschaftliche Schreibweise für Gleitpunktzahlen: 1.3E+3 (bedeutet 1.3 mal 10 hoch +3, also 1300).
 '''Hinweis:''' Es existiert keine Schreibweise für Binärzahlen oder Oktalzahlen.
 
 = Numerische Ausdrücke =
@@ -48,17 +48,17 @@ Die meisten Operationen sind für numerische Operanden definiert, deshalb beginn
 * '+': Addition: Operanden haben den Typ '''int''' oder '''double'''.
 * '-': Subtraktion: Operanden haben den Typ '''int''' oder '''double'''.
 * '/': Division mit Ergebnis '''double'''. Operanden haben den Typ '''int''' oder '''double'''.
-* '~/': Division mit Ergebnis '''int''': es wird abgerundet. Beispiel: 7 / 4 ergibt 1.75. Dagegen erbringt 7 ~/ 4 den Wert 1. Operanden haben den Typ '''int''.
+* '~/: Division mit Ergebnis '''int''': es wird abgerundet. Beispiel: 7 / 4 ergibt 1.75. Dagegen erbringt 7 ~/ 4 den Wert 1. Operanden haben den Typ '''int''.
 * '%': modulo Operation, das ist der Divisionsrest. 7 % 3 ist der Divisionsrest von 7 / 3, also 1.  Operanden haben den Typ '''int''.
 
 Die folgenden Bit-Operationen sind nur für Spezialisten. Bit-Operationen sind nur für Operanden vom Typ '''int'''.
 
-* Bit-Operation: Es wird die Operation für jedes Bit von Operand1 mit dem entsprechenden Bit von Operand2 durchgeführt, vom 1.ten bis zum 64.ten Bit (in 64-Bit-Umgebungen).
-* '|' bit-Or, die Bits von Operand1 werden mit den Bits von Operand2 verodert: sind beide Bits 0 ist das Ergebnis 0 sonst 1. (0x101 | 0x10) ergibt 0x111
-* '&': bit-And, die Bits von Operand1 werden mit den Bits von Operand2 ver-AND-et: sind beide Bits 1, ist das Ergebnis 1, sonst 0 (0x1234 & 0xFF) ergibt 0x34
-* '^': bit-Xor, die Bits von Operand1 werden mit den Bits von Operand2 ver-XOR-t: sind beide Bits gleich, ist das Ergebnis 0, sonst 1 (0xffff ^ 0xff00) ergibt 0x00ff
-* '>>' Rechtsshift: Operand2 ist eine Ganzzahl. Operand1 wird um diese Anzahl nach rechts verschoben. (0x1400 >> 4) ergibt 0x140
-* <code><<</code> Linksshift: Operand2 ist eine Ganzzahl. Operand1 wird um diese Anzahl nach links verschoben. <code>(0x1400 << 4)</code> ergibt 0x14000
+* Bit-Operation: Es wird die Operation für jedes Bit von Operand1 mit dem entsprechenden Bit von Operand2 durchgeführt, vom ersten bis zum 64.ten Bit (in 64-Bit-Umgebungen).
+* '|' bit-Or, die Bits von Operand1 werden mit den Bits von Operand2 verodert: sind beide Bits 0 ist das Ergebnis 0, sonst 1. (0x101 | 0x10) ergibt 0x111.
+* '&': bit-And, die Bits von Operand1 werden mit den Bits von Operand2 ver-AND-et: sind beide Bits 1, ist das Ergebnis 1, sonst 0 (0x1234 & 0xFF) ergibt 0x34.
+* '^': bit-Xor, die Bits von Operand1 werden mit den Bits von Operand2 ver-XOR-t: sind beide Bits gleich, ist das Ergebnis 0, sonst 1 (0xffff ^ 0xff00) ergibt 0x00ff.
+* '>>' Rechtsshift: Operand2 ist eine Ganzzahl. Operand1 wird um diese Anzahl nach rechts verschoben. (0x1400 >> 4) ergibt 0x140.
+* <code><<</code> Linksshift: Operand2 ist eine Ganzzahl. Operand1 wird um diese Anzahl nach links verschoben. <code>(0x1400 << 4)</code> ergibt 0x14000.
 
 == Einstellige vorangestellte Operatoren ==
 
@@ -93,7 +93,7 @@ Dieser Operator kann nur bei einer Variable als Operand eigesetzt werden. Die Va
 
 Es gibt 2 einstellige nachgestellte Operatoren, '++' und '--'. Diese werden Postfix-Inkrement bzw. Postfix-Dekrement genannt.
 Wieder ist eine Variable für die Operatoren notwendig.
-Im Unterschied zu den Prefix-Operatoren wird findet die Veränderung der Variable erst nach der Berechnung des Ausdrucks statt.
+Im Unterschied zu den Prefix-Operatoren findet die Veränderung der Variable erst nach der Berechnung des Ausdrucks statt.
 
 <pre>void main() {
   var x = 4;

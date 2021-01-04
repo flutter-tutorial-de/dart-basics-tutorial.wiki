@@ -1,20 +1,20 @@
 = Einleitung =
 
 Die meisten Programme müssen Daten manipulieren, d.h. aus vorhandenen Daten neue generieren.
-Dies geschieht vor allem mit "Rechenoperationen". Dieses Kapitel befasst sich damit.
+Dies geschieht vor allem mit "Rechenoperationen". Damit befasst sich dieses Kapitel.
 
 Die Informatiker sprechen von einem '''Ausdruck''' (englisch: expression), was landläufig unter Formel verstanden wird, einer Verknüpfung von Operationen.
 
-Es gibt zweistellige Operationen, einstellige Operationen und in Dart eine 3-stelligen Operation.
+Es gibt einstellige Operationen, zweistellige Operationen und in Dart eine 3-stelligen Operation.
 
 == Einstellige Operationen ==
 
-Bei einstelligen Operationen wird der Operator (das "Rechenzeichen"), entweder davor oder danach notiert. Der bekannteste vorangestellte einstellige Operator ist das Minusvorzeichen, was mathematisch gesehen den punktsymetrischen Spiegelpunkt auf dem Zahlenstrahl mit Symetriezentum 0 liefert.
+Bei einstelligen Operationen wird der Operator (das "Rechenzeichen") entweder davor oder danach notiert. Der bekannteste vorangestellte einstellige Operator ist das Minusvorzeichen, beispielsweise bei -2, was mathematisch gesehen den punktsymetrischen Spiegelpunkt auf dem Zahlenstrahl mit Symetriezentrum 0 liefert.
 
 == Zweistellige Operationen ==
 
 * Eine zweistellig Operation hat die Form: operand operator operand
-* Der Operator ist ein "Rechenzeichen": + - / * usw.
+* Der Operator ist ein "Rechenzeichen", also + - / * usw.
 * Ein Operand ist eine Zahl, eine Variable, ein Funktionsaufruf oder eine evt. geklammerte Operation
 
 Beispiel: <code>3 + (5.3 / 9)*faktor - quadrat(44.3)</code>

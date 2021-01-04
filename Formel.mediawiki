@@ -25,30 +25,30 @@ Ist eine Operation geklammert, wird zuerst der Inhalt der Klammer berechnet.
 
 Beispiel: 1 + 3*(4 + 3)
 * '*' hat höhere Präzedenz als '+'
-* also wird zuerst die Operation 3*(4 + 3) berechnet.
+* Also wird zuerst die Operation 3*(4 + 3) berechnet.
 * (4 + 3) ist geklammert, wird also zuerst berechnet. Ergibt 7.
-* danach wird 3*7 berechnet, ergibt 21.
-* jetzt bleibt noch 1 + 21, das Ergebnis steht damit fest
+* Danach wird 3*7 berechnet, ergibt 21.
+* Schließlich bleibt noch 1 + 21, das Ergebnis steht damit fest.
 
 == Zahldarstellungen ==
-Für unsere Beispiele brauchen wir noch Hexadezimalzahlen, daher folgende Klarstellung:
+Für unsere Beispiele brauchen wir noch Hexadezimalzahlen, daher folgende Erläuterung:
 
 Dart kennt verschiedene Notationen für Zahlen:
 * Dezimalzahl: 123456
 * Hexadezimalzahl: 0x12ab oder 0xFF3 Syntax: 0x gefolgt von Hexadezimalziffern (0, 1 ... 9, 'a', 'b', ... 'f'), in Groß oder Kleinschreibung.
-* wissenschaftliche Schreibweise für Gleitpunktzahl: 1.3E+3 (ist 1.3 mal 10 hoch +3, also 1300)
-'''Hinweis:''' Es existiert keine Schreibweise für Binärzahlen oder Oktalzahlen
+* wissenschaftliche Schreibweise für Gleitpunktzahl: 1.3E+3 (bedeutet 1.3 mal 10 hoch +3, also 1300).
+'''Hinweis:''' Es existiert keine Schreibweise für Binärzahlen oder Oktalzahlen.
 
 = Numerische Ausdrücke =
 
-Die meisten Operationen sind für numerische Operanden definiert, fangen wir damit an.
+Die meisten Operationen sind für numerische Operanden definiert, deshalb beginnen wir mit ihnen.
 
 == Zweistellige numerische Operatoren ==
 
-* '+': Addition. Operanden haben den Typ '''int''' oder '''double'''.
+* '+': Addition: Operanden haben den Typ '''int''' oder '''double'''.
 * '-': Subtraktion: Operanden haben den Typ '''int''' oder '''double'''.
 * '/': Division mit Ergebnis '''double'''. Operanden haben den Typ '''int''' oder '''double'''.
-* '~/': Division mit Ergebnis '''int''': es wird abgerundet. 7 / 4 ergibt 1.75, 7 ~/ 4 ergibt 1. Operanden haben den Typ '''int''.
+* '~/': Division mit Ergebnis '''int''': es wird abgerundet. Beispiel: 7 / 4 ergibt 1.75. Dagegen erbringt 7 ~/ 4 den Wert 1. Operanden haben den Typ '''int''.
 * '%': modulo Operation, das ist der Divisionsrest. 7 % 3 ist der Divisionsrest von 7 / 3, also 1.  Operanden haben den Typ '''int''.
 
 Die folgenden Bit-Operationen sind nur für Spezialisten. Bit-Operationen sind nur für Operanden vom Typ '''int'''.

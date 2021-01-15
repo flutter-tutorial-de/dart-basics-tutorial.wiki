@@ -1,14 +1,14 @@
 = Einleitung =
 
-Eine wichtige Entwicklungstrategie in der Programmierung ist die '''Objektorientierung''', auch objektorientierte Programmierung (englisch: object oriented programming). Oft abgekürzt mit '''OO'''.
+Eine wichtige Entwicklungstrategie in der Programmierung ist die '''Objektorientierung''', auch objektorientierte Programmierung genannt(englisch: object oriented programming). Oft abgekürzt mit '''OO'''.
 
 Dart unterstützt Objektorientierung mit Klassen.
 
-Eine Klasse ist benutzerdefinierter Datentyp. Sie enthält:
+Eine Klasse ist ein benutzerdefinierter Datentyp. Sie enthält:
 * Klassenvariablen, auch Eigenschaften oder Attribute genannt: das sind klassenspezifische Variablen (wird unten erklärt).
 * Methoden: das sind klassenspezifische Funktionen, die Klassenvariablen auswerten oder verändern.
 
-Eine Klasse ist ein Datentyp, d.h. wir können Variablen mit diesem Typ definieren. Aber wie bekommt die Variable einen Wert?
+Eine Klasse ist ein Datentyp, d. h. wir können Variablen mit diesem Typ definieren. Aber wie bekommt die Variable einen Wert?
 Das geschieht durch eine spezielle Methode der Klasse, genannt Konstruktor. 
 Dieser Vorgang wird '''Instanziierung''' der Klasse genannt. Das Ergebnis wird ein '''Objekt der Klasse''' genannt.
 Der Konstruktor liefert also ein Objekt der Klasse.
@@ -22,12 +22,11 @@ Eine Klasse sollte ein Objekt in der realen Welt modellieren, beispielsweise ein
 
 == Namenskonvention ==
 Klassenname:
-* Klassennamen werden in "Kamelschreibweise", beginnend mit einem Großbuchstaben notiert. 
+* Klassennamen werden in "Kamelschreibweise", beginnend mit einem Großbuchstaben, notiert. 
 * Werden mehrere Wörter zusammengesetzt, wird der erste Buchstabe des Wortes groß geschrieben.
 * Die Klasse modelliert eine "Entität" (Oberbegriff von Ding und Idee) der realen Welt, also sollte der Name ein Substantiv sein.
-* Bei mehreren Wörtern sollte das "wichtigste" am Ende stehen: GameController TextContainer SearchEngine
+* Bei mehreren Wörtern sollte das "Wichtigste" am Ende stehen: z. B. GameController, TextContainer oder SearchEngine.
 
-Beispiele: GameController TextContainer SearchEngine
 
 Methode: Es gilt die Konvention für eine Funktion: Kamelschreibweise mit beginnendem Kleinbuchstaben...
 

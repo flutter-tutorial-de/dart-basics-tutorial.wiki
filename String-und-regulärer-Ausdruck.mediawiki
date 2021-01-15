@@ -106,7 +106,7 @@ Hier wird mit einer speziellen Notation die Suche beschrieben.
 ** ^: bezeichnet den Stringanfang.
 ** \d: sucht nach einer Dezimalziffer.
 ** \d+: bedeutet eine nichtleere Folge von Dezimalziffern.
-** \w: sucht nach Wortzeichen, das sind die Buchstaben 'a' bis 'z' und 'A' bis'Z', die Dezimalziffern '0' bis'9' sowie der Unterstrich.
+** \w: sucht nach Wortzeichen, wobei man unter Wortzeichen die Buchstaben 'a' bis 'z' und 'A' bis 'Z', die Dezimalziffern '0' bis '9' sowie den Unterstrich versteht.
 ** \w+: bezeichnet eine nichtleere Folge von Wortzeichen.
 ** Die runden Klammern gruppieren den gefundenen Teilstring. Die Gruppen können dann später abgefragt werden. Gruppe1 ist also eine Dezimalzahl (evt. mit mehreren Ziffern), Gruppe2 ist ein Wort
 ** $ bezeichnet das Stringende

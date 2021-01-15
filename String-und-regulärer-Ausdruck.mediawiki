@@ -106,12 +106,12 @@ Hier wird mit einer speziellen Notation die Suche beschrieben.
 ** ^: bezeichnet den Stringanfang.
 ** \d: sucht nach einer Dezimalziffer.
 ** \d+: bedeutet eine nichtleere Folge von Dezimalziffern.
-** \w: sucht nach Wortzeichen, wobei man unter Wortzeichen die Buchstaben 'a' bis 'z' und 'A' bis 'Z', die Dezimalziffern '0' bis '9' sowie den Unterstrich versteht.
+** \w: sucht nach Wortzeichen. Unter Wortzeichen versteht man die Buchstaben 'a' bis 'z' und 'A' bis 'Z', die Dezimalziffern '0' bis '9' sowie den Unterstrich.
 ** \w+: bezeichnet eine nichtleere Folge von Wortzeichen.
-** Die runden Klammern gruppieren den gefundenen Teilstring. Die Gruppen können dann später abgefragt werden. Gruppe1 ist also eine Dezimalzahl (evt. mit mehreren Ziffern), Gruppe2 ist ein Wort
-** $ bezeichnet das Stringende
+** Die runden Klammern gruppieren den gefundenen Teilstring. Die Gruppen können dann später abgefragt werden. Gruppe1 ist also eine Dezimalzahl (evt. mit mehreren Ziffern), Gruppe2 ist ein Wort.
+** $ bezeichnet das Stringende.
 ** Der Ausdruck <code>^(\d+),(\w+)$</code> bedeutet also: Finde einen Text, der am Anfang eine Dezimalzahl, dann ein ',' dann ein Wort hat, wobei hinter dem Wort nichts mehr kommt.
-** Wenn der Suchausdruck auf die erste Zeile von heap "<code>Id,Name</code>" angewendet wird, ergibt die Suche nichts, weil am Anfang von ja keine Dezimalzahl steht, sondern "Id". Alle weiteren Zeilen passen aber zum Suchausdruck.
+** Wenn der Suchausdruck auf die erste Zeile von heap "<code>Id,Name</code>" angewendet wird, ergibt die Suche nichts, weil am Anfang ja keine Dezimalzahl steht, sondern "Id". Alle weiteren Zeilen passen aber zum Suchausdruck.
 * <code>for (var line in heap.split('\n'))</code> Der mehrzeilige Text wird mit split('\n') in eine Liste von Einzelzeilen zerlegt, die dann dank der '''for'''-Schleife Zeile für Zeile abgearbeitet wird.
 * <code>final match = regExp.firstMatch(line);</code> erledigt die Suche: Das Ergebnis ist entweder null (dann passt line nicht zum Suchtext) oder ein Objekt, das das Suchergebnis repräsentiert.
 * <code>match.group(1)</code> liefert die erste Gruppe (also den Text, der in der Suchsprache mit den ersten Klammern markiert ist.

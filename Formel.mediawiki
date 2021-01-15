@@ -148,11 +148,11 @@ Beispiel:
 
 == Vergleichsoperatoren ==
 
-* '==': Prüfung auf Gleichheit. Sind Operand1 und Operand2 gleich, ist das Ergebnis '''true''', sonst '''false'''. Die Operanden können jeden Datentyp haben, auch verschiedene: Wird eine Zahl mit einem String verglichen, ist das Ergebnis immer '''false'''. 
+* '==': Prüfung auf Gleichheit. Sind Operand1 und Operand2 gleich, ist das Ergebnis '''true''', sonst '''false'''. Die Operanden können jeden Datentyp haben, auch unterschiedliche: Wird eine Zahl mit einem String verglichen, ist das Ergebnis immer '''false'''. 
 * '!=': Prüfung auf Ungleichheit. Sind Operand1 und Operand2 gleich, ist das Ergebnis '''false''', sonst '''true'''. Die Operanden können jeden Datentyp haben, auch verschiedene: Wird eine Zahl mit einem String verglichen, ist das Ergebnis immer '''true'''.
 * '>': Größer als. Liefert '''true''', wenn Operand1 echt größer als Operand2 ist. Die Operanden müssen numerisch sein.
 * <code>'<'</code>: Kleiner als. Liefert '''true''', wenn Operand1 echt kleiner als Operand2 ist. Die Operanden müssen numerisch sein.
-* '>=': Größer oder gleich. Liefert '''true''', wenn Operand1 größer als Operand2 oder wenn beide gleich sind. Die Operanden müssen numerisch sein.
+* '>=': Größer oder gleich. Liefert '''true''', wenn Operand1 größer als Operand2 ist oder wenn beide gleich groß sind. Die Operanden müssen numerisch sein.
 * '<=': Kleiner oder gleich. Liefert '''true''', wenn Operand1 kleiner als Operand2 ist oder wenn beide gleich sind. Die Operanden müssen numerisch sein.
 
 == Einstelliger logischer Operator ==
@@ -170,7 +170,7 @@ Es gibt einen einstelligen logischen Operator, er wird vor den Operanden gestell
 
 Der Datentyp '''String''' kennt zwei zweistellige Operatoren:
 
-* '+': Konkatenation: das Ergebnis ist die Zusammensetzung von Operand1 und Operand2
+* '+': Konkatenation: das Ergebnis ist die Zusammensetzung von Operand1 und Operand2.
 * '*': Operand1 hat den Typ String, Operand2 den Typ '''int'''. Das Ergebnis ist das mehrfache Aneinanderreihen von Operand1, genau so oft wie Operand2 angibt.
 Beispiel:
 <pre>void main() {
@@ -194,7 +194,7 @@ Wie in allen C-ähnlichen Sprachen ist die Zuweisung an Variable eine zweistelli
   print("a: $a b: $b");
 }
 </pre>
-* Zuerst wird <code>b = 'Hi'</code> ausgeführt, die Variable b bekommt also den Wert 'Hi';
+* Zuerst wird <code>b = 'Hi'</code> ausgeführt, die Variable b bekommt also den Wert 'Hi'.
 * Das Ergebnis der Zuweisung ist der Wert der Variablen, also hier der Wert von b nämlich 'Hi'.
 * Dieser Wert wird der Variablen a zugewiesen.
 

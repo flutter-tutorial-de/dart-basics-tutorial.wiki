@@ -50,7 +50,7 @@ Die Map verallgemeinert dieses Prinzip auf beliebige Indizes von beliebigem Date
 
 Definition: Eine Map ist ein Container von Schlüssel-Wert-Paaren. Ist der Schlüssel eines Paares bekannt, kann mittels dieses Schlüssels auf den Wert zugegriffen werden.
 
-Der Datentyp aller Schlüssels einer Map sind gleich, der Datentyp aller Werte sind gleich, Schlüsseltyp und Wertetyp können verschieden sein.
+Der Datentyp aller Schlüssel einer Map sind gleich, der Datentyp aller Werte sind gleich, Schlüsseltyp und Wertetyp können verschieden sein.
 
 == Beispiel ==
 <pre>void main() {
@@ -69,7 +69,7 @@ Der Datentyp aller Schlüssels einer Map sind gleich, der Datentyp aller Werte s
 * <code>final yearOfUser = <String, int>{};</code> Wir vereinbaren eine Variable yearOfUser mit Schlüsseltyp '''String''' und Wertetyp '''int''' und initialisieren sie mit 2 Schlüssel-Wert-Paaren.
 * <code>yearOfUser['adam'] = 1970;</code> Wir fügen ein Paar mit Schlüssel 'adam' und Wert 1970 hinzu.
 * <code>if (! yearOfUser.containsKey('joe'))</code> Hier wird abgefragt, ob der Schlüssel 'joe' in der Map vorkommt.
-* <code>for (var user in yearOfUser.keys())</code> Die Methode keys() liefert eine Liste der Schlüssel der Map yearOfUser. Die Schleife durchläuft also alle Schlüssel der Map, d.h. die Variable user bekommt der Reihe nach alle Schlüssel zugewiesen.
+* <code>for (var user in yearOfUser.keys())</code> Die Methode keys() liefert eine Liste der Schlüssel der Map yearOfUser. Die Schleife durchläuft also alle Schlüssel der Map, d. h. die Variable 'user' bekommt der Reihe nach alle Schlüssel zugewiesen.
 * <code>final year = yearOfUser[user];</code> Es wird das Geburtsjahr des Benutzers aus der Map geholt.
 
 = Menge (Set) =
@@ -108,9 +108,9 @@ void main(){
 * <code>set1.add(1);</code> Es wird ein einzelnes Element zur Menge hinzugefügt.
 * <code>if (! set1.contains(1))</code> Hier wird abgefragt, ob die Zahl 1 schon in der Menge enthalten ist.
 * <code>set1.addAll({ 2, 4});</code> Hier wird die Menge <code>{ 2, 4}</code> zur Menge set1 hinzugefügt.
-* <code>final set2 = set1.union({2, 3, 5});</code> union() bildet die Vereinigungsmenge von set1 und der angegebenen Menge <code>{2, 3, 5}</code>: Die Vereinigung von 2 Mengen sind alle Elemente der einen und die der zweiten, wobei es (wie immer bei Mengen) keine Dupletten gibt.
+* <code>final set2 = set1.union({2, 3, 5});</code> union() bildet die Vereinigungsmenge von set1 und der angegebenen Menge <code>{2, 3, 5}</code>: Die Vereinigung von zwei Mengen sind alle Elemente der einen und die der zweiten, wobei es (wie immer bei Mengen) keine Dupletten gibt.
 * <code>final set3 = set1.intersection({1, 3, 1000});</code> intersection() bildet die Schnittmenge, das ist die Menge der Elemente, die in beiden Mengen vorkommen.
-* <code>final set3 = set1.difference({2, 3, 1000});</code> difference() zieht von set1 die Menge <code>{2, 3, 1000}</code> ab, d.h. die Ergebnismenge ist set1 ohne die Elemente <code>{2, 3, 1000}</code>.
+* <code>final set3 = set1.difference({2, 3, 1000});</code> difference() zieht von set1 die Menge <code>{2, 3, 1000}</code> ab, d. h. die Ergebnismenge ist set1 ohne die Elemente <code>{2, 3, 1000}</code>.
 
 <hr>
 Weiter geht es mit Kapitel* [[String und regulärer Ausdruck]].

@@ -23,8 +23,8 @@ Beispiel 2:
 }
 </pre>
 * Erst wird eine Liste namens users definiert, die leer ist (kein Element zwischen den eckigen Klammern). Der Datentyp wird als String festgelegt.
-* Dann werden 2 Elemente eingetragen. Das geschieht nicht durch Zuweisung, sondern durch die Methode add(). Eine Methode ist eine Art Funktion, die mittels '.' an den Variablennamen users angehängt wird und die Variable in diesem Fall ändert. Näheres in Kapitel [[Klasse]].
-* <code>users.length</code> Mit dem Attribut length wird die Anzahl der Elemente in der Liste users abgefragt.
+* Dann werden 2 Elemente eingetragen. Das geschieht nicht durch Zuweisung, sondern durch die Methode add(). Eine Methode ist eine Art Funktion, die mittels '.' an den Variablennamen 'users' angehängt wird und die Variable in diesem Fall ändert. Näheres in Kapitel [[Klasse]].
+* <code>users.length</code> Mit dem Attribut length wird die Anzahl der Elemente in der Liste 'users' abgefragt.
 * <code>users[0]</code> Liefert das Element mit Positionsnummer 0, das erste Element.
 * <code>users[1]</code> Liefert das Element mit Positionsnummer 1, das zweite Element.
 * <code>users.isEmpty() ? 'nicht ' : ''</code> Prüfung, ob Liste leer ist.
@@ -41,7 +41,7 @@ Für Listen gibt es eine spezielle '''for'''-Anweisung:
   }
 }
 </pre>
-* <code>for (var element in [2, 4, 6, 8])</code> erzeugt eine Variable namens element, die im Schleifenblock nacheinander die Wert aus der Liste, also 2, 4, 6 und 8 annimmt.
+* <code>for (var element in [2, 4, 6, 8])</code> erzeugt eine Variable namens 'element', die im Schleifenblock nacheinander die Wert aus der Liste, also 2, 4, 6 und 8 annimmt.
 
 = Map =
 

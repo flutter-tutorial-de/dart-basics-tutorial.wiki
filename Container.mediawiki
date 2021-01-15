@@ -6,7 +6,8 @@ Im Folgenden werden drei neue Typen vorgestellt, die das Programmieren in Dart e
 
 Eine Liste (Datentyp List) ist ein Behälter, der Elemente von gleichem Datentyp enthalten kann. Die Elemente habe eine Reihenfolge, die sich durch das Einfügen ergibt. Mittels des Index (der Positionsnummer, beginnend mit 0) kann auf ein Listenelement zugegriffen werden.
 
-Beispiel 1: <code>final hours = [ 2, 4, 6, 8 ];</code>
+Beispiel 1:
+<code>final hours = [ 2, 4, 6, 8 ];</code>
 * Hier wird eine Liste namens hours definiert, die die Ganzzahlen 2, 4, 6 und 8 enthält.
 * <code>hours[0]</code> liefert 2, <code>hours[1]</code> liefert 4
 Beispiel 2:

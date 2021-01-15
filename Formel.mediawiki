@@ -107,7 +107,7 @@ Im Unterschied zu den Prefix-Operatoren findet die Veränderung der Variable ers
 
 Syntax: ''bedingung'' ? ''wahr-wert'' : ''falsch-wert''
 
-Es wird die Bedingung überprüft, ist sie wahr, ist das Ergebnis der Wahrwert, sonst der Falschwert.
+Es wird die Bedingung überprüft. Ist sie wahr, ist das Ergebnis der Wahrwert, sonst der Falschwert.
 
 <pre>void main() {
    for (var zahl=1; zahl <= 4; zahl++){
@@ -120,7 +120,7 @@ Es wird die Bedingung überprüft, ist sie wahr, ist das Ergebnis der Wahrwert, 
 
 = Boolsche Operatoren (Bedingungen) =
 
-Die zweite wichtige Gruppe von Operationen haben Wahrheitswerte (Datentyp '''bool''') als Ergebnis. Sie kommen z.B. in Bedingungen vor.
+Die zweite wichtige Gruppe von Operationen haben Wahrheitswerte (Datentyp '''bool''') als Ergebnis. Sie kommen beispielsweise in Bedingungen vor.
 
 == Der Datentyp '''bool''' ==
 
@@ -138,13 +138,13 @@ Mit diesen Werten können sogenannte logische Operationen vorgenommen werden:
 In der Logik gibt es unter anderem folgende Operationen (ich verwende hier die englischen Namen):
 * <code>A '''AND''' B</code>: Umgangsprachlich "sowohl als auch": A '''AND''' B ergibt '''true''', wenn A und B gleichzeitig '''true''' sind, sonst '''false'''.
 * <code>A '''OR''' B</code>: Umgangsprachlich "oder": A '''OR''' B ergibt '''false''', wenn A und B gleichzeitig '''false''' sind, sonst '''true'''.
-* NOT A: Das wird logischen Invertierung genannt. Wenn A '''true''' ist, ist das Ergebnis '''false''', ist A '''false''', ist das Ergebnis '''true'''.
+* NOT A: Das wird logische Invertierung genannt. Wenn A '''true''' ist, ist das Ergebnis '''false''', ist A '''false''', ist das Ergebnis '''true'''.
 
 Beispiel:
 
-* Ich habe Zahl x und ein Interval von 0 bis 10.
+* Ich habe Zahl x und ein Intervall von 0 bis 10.
 * Die Zahl liegt im Intervall, wenn x >= 0 AND x <= 10.
-* Ich prüfe die erste Bedingung: x >= 0 und dann die 2.te Bedingung x <= 10. Nur wenn beide Bedingungen wahr sind, liegt die Zahl im Intervall.
+* Ich prüfe die erste Bedingung: x >= 0 und dann die zweite Bedingung x <= 10. Nur wenn beide Bedingungen wahr sind, liegt die Zahl im Intervall.
 
 == Vergleichsoperatoren ==
 

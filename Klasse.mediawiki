@@ -58,12 +58,12 @@ void main(){
   print("Alter: $alter");
 }
 </pre>
-* Definition der Klasse "Person"
-* Es gibt Klassenvariablen: <code>name</code> und <code>geburtsjahr</code>
-* Drei Methoden werden definiert: <code>Person()</code>, <code>drucke()</code> und <code>alter()</code>
-* Der Konstruktor <code>Person()</code> benutzt hier eine Sonderform von Parametern, weiter unten erklärt. 
-* Die zwei anderen Methoden verwenden die verkürzte Version einer Funktion, beginnend mit <code>=></code> (siehe [[Funktion#minifunktionen| Minifunktionen]])
-* <code>final person1 = Person('Huber', 1989);</code> belegt die Variable <code>person1</code> mit einem Objekt der Klasser <code>Person</code>
+* Definition der Klasse "Person".
+* Es gibt Klassenvariablen: <code>name</code> und <code>geburtsjahr</code>.
+* Drei Methoden werden definiert: <code>Person()</code>, <code>drucke()</code> und <code>alter()</code>.
+* Der Konstruktor <code>Person()</code> benutzt hier eine Sonderform von Parametern, dies wird weiter unten erklärt. 
+* Die zwei anderen Methoden verwenden die verkürzte Version einer Funktion, beginnend mit <code>=></code> (siehe [[Funktion#minifunktionen| Minifunktionen]]).
+* <code>final person1 = Person('Huber', 1989);</code> belegt die Variable <code>person1</code> mit einem Objekt der Klasse <code>Person</code>.
 ** <code>person1</code> besitzt das Attribut <code>name</code> mit dem Wert "Huber" und das Attribut <code>geburtsjahr</code> mit Wert 1989.
 * <code>final person2 = Person('Meier', 2001);</code> merkt sich die Person mit den Attributen Name "Meier" und Geburtsjahr 2001.
 * <code>person1.drucke();</code> führt die Methode <code>drucke</code> für die Variable <code>person1</code> aus.
@@ -89,12 +89,12 @@ Ein "klassischer" Konstruktor für die Klasse Person sieht so aus:
   this.geburtsjahr = geburtsjahr;
 }
 </pre>
-Dart erlaubt eine verkürzte Schreibweise (nur beim Konstruktor): Statt einen "normalen" Parameter zu definieren, schreibt man die Klassenvariable mit Selbstreferenz hin.
+Dart erlaubt eine verkürzte Schreibweise (nur beim Konstruktor): Statt einen "normalen" Parameter zu definieren, notiert man die Klassenvariable mit Selbstreferenz.
 
-Die folgende Schreibweise erledigt das gleiche wie oben, mit viel weniger Schreibaufwand:
+Die folgende Schreibweise erledigt das gleiche wie oben, jedoch mit wesentlich weniger Schreibaufwand:
 <pre>Person(this.name, this.geburtsjahr);
 </pre>
-* Der Konstruktor besitzt zwei Parameter, wobei der erste der Klassenvariable <code>this.name</code> zugewiesen wird, der zweite der Klassenvariable <code>this.geburtsjahr</code>.
+* Der Konstruktor besitzt zwei Parameter, wobei der erste Parameter der Klassenvariablen <code>this.name</code> zugewiesen wird, der zweite der Klassenvariablen <code>this.geburtsjahr</code>.
 Auch mit der verkürzten Schreibweise können [[Funktion#optionale-parameter|optionale]] oder [[Funktion#benannte-parameter|benannte]] Parameter benutzt werden.
 
 == Beispiel ==

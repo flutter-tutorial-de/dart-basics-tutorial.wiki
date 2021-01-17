@@ -4,8 +4,7 @@ Eine Programmiersprache ist eine formale (im Gegensatz zu natürlicher) Sprache,
 Diese Problembeschreibung ("Programmcode" oder "Programm") wird von einem '''"Compiler"''' gelesen und in eine dem Rechner verständliche Form ("Binärcode") umgesetzt.
 
 Eine Programmiersprache ist also so ausgelegt, dass sowohl Mensch als auch Maschine (mittels Compiler) den Inhalt "verstehen" kann.
-Wegen der Maschinenlesbarkeit leiten sich strikte Regeln ab, die sogenannte '''"Syntax"'''. Der Compiler prüft die Regeln, werden sie nicht
-eingehalten, gibt er einen Fehler aus.
+Wegen der Maschinenlesbarkeit leiten sich strikte Regeln ab, die sogenannte '''"Syntax"'''. Der Compiler prüft den Programmcode, wird gegen eine Regel verstoßen, gibt er einen Fehler aus.
 
 == Formatfreiheit ==
 

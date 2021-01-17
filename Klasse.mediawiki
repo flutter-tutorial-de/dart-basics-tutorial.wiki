@@ -143,7 +143,7 @@ Und jetzt die Überraschung: auch die einfachen Datentypen '''int''', '''bool'''
 </pre>
 * Gemäß der Regeln aus [[Formel]] wird zuerst der Inhalt der Klammer <code>(24*3600*364)</code> berechnet, was die Ganzzahl 31449600 ergibt. Auf diese Zahl wird die Methode <code>toString()</code> angewendet, die die Zahl in einen String umwandelt.
 * Ohne diese Umwandlung würde der String 'Sekunden im Jahr: ' zu der Zahl 31449600 addiert, was der Compiler als Fehler markieren würde.
-* <code>print('Die Welt steht Kopf: ' + (2 < 1).toString());</code> Zuerst wird die Bedingung <code>2 < 1</code> ausgewertet, was einen Boolschen Wert <code>false</code> ergibt: 2 ist nicht kleiner als 1. Dieser Wert wird mit der Methode <code>toString()</code> in einen String umgewandelt, damit er mittels <code>+ <code> an den String <code>'Die Welt steht Kopf: '</code> angehängt werden darf.
+* <code>print('Die Welt steht Kopf: ' + (2 < 1).toString());</code> Zuerst wird die Bedingung <code>2 < 1</code> ausgewertet, was einen Boolschen Wert <code>false</code> ergibt: 2 ist nicht kleiner als 1. Dieser Wert wird mit der Methode <code>toString()</code> in einen String umgewandelt, damit er mittels <code>+ </code> an den String <code>'Die Welt steht Kopf: '</code> angehängt werden darf.
 
 
 = Ableitung einer Klasse =

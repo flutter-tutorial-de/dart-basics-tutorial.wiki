@@ -50,7 +50,7 @@ void main() {
 * <code>case Titel.doctor:</code> referenziert den entsprechenden Wert aus <code>Titel</code>.
 * Mit <code>for (var name in Titel.values)</code> werden alle Werte von Titel durchlaufen.
 * <code>name.toString().split('.')[1]</code>
-** Der Name aus dem '''enum''' wird mittels <code>toString()</code> in einen String gewandelt, der lautet z.B. 'Titel.professor'.
+** Der Name aus dem '''enum''' wird mittels <code>toString()</code> in einen String gewandelt, der lautet z. B. 'Titel.professor'.
 ** Dieser String wird in eine Liste zerteilt, mit '.' als Trenner. Aus <code>Titel.professor</code> wird <code>['Titel', 'professor']</code>.
-** Von dem Feld wird der <code>[1]</code der 2.te Eintrag genommen (der Index wird ab 0 gezählt).
-* <code>Person person1 = Person('Huber', Titel.diplIng);</code> Hier wird der 2.te Parameter mit einem Wert aus <code>Titel</code> belegt.
+** Von dem Feld wird der <code>[1]</code der zweite Eintrag genommen (der Index wird ab 0 gezählt).
+* <code>Person person1 = Person('Huber', Titel.diplIng);</code> Hier wird der zweite Parameter mit einem Wert aus <code>Titel</code> belegt.

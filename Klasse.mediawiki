@@ -148,13 +148,13 @@ Und jetzt die Überraschung: auch die einfachen Datentypen '''int''', '''bool'''
 
 = Ableitung einer Klasse =
 In der Realität gibt es Hierarchien von Begriffen (Stichwort "Oberbegriff"):
-Eine Birnbaum ist ein Baum ist eine Pflanze ist ein Lebewesen ist Materie.
+Eine Birnbaum ist ein Baum... ist eine Pflanze... ist ein Lebewesen... ist Materie.
 Das bedeutet, dass ein Birnbaum alle Eigenschaften eines Baums hat, ein Baum alle Eigenschaften einer Pflanze usw.
 
 In ähnlicher Weise können Klassen hirarchisch angeordnet werden:
-Oberklasse Materie hat als Unterklasse Lebewesen hat als Unterklasse Baum hat als Unterklasse Birnbaum.
+Oberklasse Materie hat als Unterklasse Lebewesen. Diese hat als Unterklasse Baum, die wiederum hat als Unterklasse Birnbaum.
 
-Für Ableitung gilt die Regel: eine Unterklasse ist immer die Spezialisierung einer Oberklasse.
+Für Ableitung gilt die Regel: Eine Unterklasse ist immer die Spezialisierung einer Oberklasse.
 
 == Beispiel ==
 <pre>class Position {
@@ -190,7 +190,7 @@ void main(){
 * Davon abgeleitet wird die Klasse <code>Kreis</code>, denn ein Kreis hat alle Eigenschaften einer Position.
 * Eine andere Ableitung von <code>Kreis</code> ist die Klasse <code>Rechteck</code>.
 * Von der Klasse <code>Rechteck</code> ist die Klasse <code>Quadrat</code> abgeleitet, denn ein Quadrat ist ein spezielles Rechteck mit gleicher Breite wie Länge.
-* Hat die Basisklasse einen Konstruktor, muss dieser in der abgeleiteten Klasse aufgerufen werden, mit dem Schlüsselwort '''super''':
+* Hat die Basisklasse einen Konstruktor, muss dieser in der abgeleiteten Klasse aufgerufen werden. Dies geschieht mit dem Schlüsselwort '''super''':
 ** <code>Kreis({this.radius, int x, int y}): super(x, y);</code> Der erste Parameter ist eine Klassenvariable, siehe [[Klasse#besondere-parameter|besonderer Parameter]].
 ** Die anderen zwei Parameter werden dem Konstruktor übergeben, und damit werden die Klassenvariablen der Oberklasse <code>Position</code> belegt.
 * <code>Rechteck({this.laenge, this.breite, int x, int y}): super(x: x, y: y);</code>
@@ -202,7 +202,7 @@ void main(){
 == Vorteile von Klassen ==
 * Durch die Vererbung reduziert sich der Codeumfang: Ohne Ableitung müssten in Rechteck die Attribute x und y zusätzlich definiert werden, in <code>Quadrat</code> wäre die Definition von <code>alsString()</code> notwendig usw.
 * Die Komplexität sinkt: Jede Klasse konzentriert sich auf ihre Attribute, die ja gegenüber der Nichtvererbung weniger sind.
-Diese Vorteile sind bei diesem Beispiel vielleicht nicht so ausgeprägt. Bei Klassen im Bereich von Oberflächenprogrammierung sind Dutzende von Attributen und Methoden üblich, und das bei Anzahl von Hierarchieebenen von 5 und mehr.
+Diese Vorteile sind bei diesem Beispiel vielleicht nicht so ausgeprägt. Bei Klassen im Bereich von Oberflächenprogrammierung sind Dutzende von Attributen und Methoden üblich, das macht sich bei 5 und mehr Hierarchieebenen durchaus bemerkbar!
 
 = Statische Klassenvariable =
 
@@ -242,14 +242,14 @@ Abendessen: 50.34
 }
 </pre>
 * <code>static final regExpInt = RegExp(r'^\d+\.\d+$');</code> Hier wird ein regulärer Ausdruck definiert, der untersucht, ob der Text eine Gleitpunktzahl ist:
-** <code>\d+</code> ist eine nichtleere Folge von Dezimalziffern. siehe auch [[String und regulärer Ausdruck]].
+** <code>\d+</code>: ist eine nichtleere Folge von Dezimalziffern. siehe auch [[String und regulärer Ausdruck]].
 ** <code>\d+\.\d+</code>: ist eine Ziffernfolge, gefolgt von einem Punkt, gefolgt von einer nichtleeren Ziffernfolge.
 ** Dieser Suchausdruck ist unabhängig von der Klasse, daher als statische Klassenvariable definiert.
 * <code>bool istZahl(String text) => regExpInt.firstMatch(text) != null;</code> Es wird geprüft, ob der Parameter text eine Zahl ist. Da diese Methode auf keine nichtstatische Klassenvariable zugreift, kann sie als statisch definiert werden.
-* <code>for (var wort in text.replaceAll('\n', ' ').split(' ')){</code> der Wert der Klassenvariablen text wird auf Zeilenwechsel untersucht und diese in ein Leerzeichen konvertiert. Dieser String wird dann in "Wörter" aufgespalten, das sind die Textteile zwischen Leerzeichen stehen (<code>split(' ')</code>). Das Ergebnis ist eine Liste von Wörtern. Diese Liste wird mit der '''for'''-Schleife abgearbeitet, jedes Wort landet in der Variablen <code>wort</code>.
+* <code>for (var wort in text.replaceAll('\n', ' ').split(' ')){</code> Der Wert der Klassenvariablen text wird auf Zeilenwechsel untersucht und diese in ein Leerzeichen konvertiert. Dieser String wird dann in "Wörter" aufgespalten, das sind die Textteile, die zwischen Leerzeichen stehen (<code>split(' ')</code>). Das Ergebnis ist eine Liste von Wörtern. Diese Liste wird mit der '''for'''-Schleife abgearbeitet, jedes Wort landet in der Variablen <code>wort</code>.
 * <code>if (istZahl(wort)){</code> Es wird geprüft, ob die Variable <code>wort</code> eine Zahl ist.
-* Wenn ja, wird mit <code>total += double.parse(wort);</code> das Wort in eine Gleitpunktzahl konvertiert, und dieser Wert zu der Varialen <code>total</code> addiert.
-* <code>Summator('''...''').summe().toString()</code> Hier wird eine Klasse Summator instantiiert (der Konstruktor aufgerufen), aber keiner Variablen zugewiesen. Dennoch liefert der Konstruktor ein Objekt ab, das halt keinen Namen hat. Folgerichtig kann damit die Methode <code>summe()</code> aufgerufen werden, die eine Gleitpunktzahl abliefert. Dieser Wert wird dann mittels <code>toString()</code> in einen String gewandelt.
+* Wenn ja, wird mit <code>total += double.parse(wort);</code> das Wort in eine Gleitpunktzahl konvertiert, anschließend dieser Wert zu der Varialen <code>total</code> addiert.
+* <code>Summator('''...''').summe().toString()</code> Hier wird eine Klasse Summator instantiiert (der Konstruktor aufgerufen), aber keiner Variablen zugewiesen. Dennoch liefert der Konstruktor ein Objekt ab, das allerdings keinen Namen hat. Folgerichtig kann damit die Methode <code>summe()</code> aufgerufen werden, die eine Gleitpunktzahl abliefert. Dieser Wert wird dann mittels <code>toString()</code> in einen String gewandelt.
 
 <hr>
 Weiter geht es mit Kapitel [[null]].

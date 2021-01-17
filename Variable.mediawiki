@@ -45,7 +45,7 @@ Dartpad unterstreicht jetzt <code>'Tag'</code>, was einen Fehler anzeigt: Rechts
 * Der Wert des Typs 'String' darf nicht einer Variablen mit Typ 'int' zugewiesen werden - Zeile 7
 
 Wir haben der Variablen day zuerst eine Zahl zugewiesen, nämlich das Ergebnis der Formel 24*60*60.
-Dart ist eine "typisierte" Sprache, d.h. eine Variable darf ihren Datentyp nicht ändern. Das ist höchst sinnvoll, da damit viele Fehler schon vom Compiler und nicht erst beim Ausführen des Programms erkannt werden.
+Dart ist eine "typisierte" Sprache, d. h. eine Variable darf ihren Datentyp nicht ändern. Das ist höchst sinnvoll, da damit viele Fehler schon vom Compiler und nicht erst beim Ausführen des Programms erkannt werden.
 
 Dart kennt unter anderem folgende Datentypen:
 * '''int''': Ganzzahlen, auch negativ

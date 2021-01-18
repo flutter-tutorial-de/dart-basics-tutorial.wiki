@@ -2,6 +2,7 @@
 
 Eine wichtige Entwicklungstrategie in der Programmierung ist die '''Objektorientierung''', auch objektorientierte Programmierung genannt(englisch: object oriented programming). Oft abgekürzt mit '''OO'''.
 
+
 Dart unterstützt Objektorientierung mit Klassen.
 
 Eine Klasse ist ein benutzerdefinierter Datentyp. Sie enthält:

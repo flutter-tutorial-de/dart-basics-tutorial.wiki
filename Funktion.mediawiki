@@ -28,11 +28,11 @@ Aufgabe: Wie viel Energie braucht ein Auto von München nach Venedig?
 
 Vorgehensweise:
 
-* Erstellung einer Funktion, die die Energie der Rollreibung in Abhängigkeit von der Entfernung berechnet.
-* Erstellung einer Funktion, die die Energie einer Bergauffahrt in Abhängigkeit von den Höhenmetern berechnet.
-* Erstellung einer Funktion, die die Energie einer Bergabfahrt in Abhängigkeit von den Höhenmetern berechnet.
-* Ermitteln der Teilstrecken von München nach Venedig, jeweils mit Entfernung, Höhenmetern bergauf und bergab.
-* Anwenden der drei obigen Funktionen für jede Teilstrecke.
+* Erstellung einer Funktion, die die Energie der Rollreibung in Abhängigkeit von der Entfernung berechnet. [[Musterlösung Rollreibung]]
+* Erstellung einer Funktion, die die Energie einer Bergauffahrt in Abhängigkeit von den Höhenmetern berechnet. [[Musterlösung Bergauf]]
+* Erstellung einer Funktion, die die Energie einer Bergabfahrt in Abhängigkeit von den Höhenmetern berechnet. [[Musterlösung Bergab]]
+* Ermitteln der Teilstrecken von München nach Venedig, jeweils mit Entfernung, Höhenmetern bergauf und bergab. [[Musterlösung Teilstrecken]]
+* Anwenden der drei obigen Funktionen für jede Teilstrecke. [[Musterlösung Reise]]
 
 = Minifunktionen =
 

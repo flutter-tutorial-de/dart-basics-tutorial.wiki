@@ -34,9 +34,9 @@ void main(){
 </pre>
 * <code>/// ...</code> Kommentar mit Erklärung der Parameter
 * <code>double fahrwiderstandsenergie(double masse, double geschwindigkeit, double distanz)</code>
-** Definition der Funktion <code>fahrwiderstandsenergie</code>, mit den Parametern <code>masse</code>, <code>geschwindigkeit</code> und <code>strecke</code> und Ergebnistyp <double>
+** Definition der Funktion <code>fahrwiderstandsenergie</code>, mit den Parametern <code>masse</code>, <code>geschwindigkeit</code> und <code>strecke</code> und Ergebnistyp <code>double</code>
 * <code>masse*0.1</code> Kraft aus dem Rollwiderstand, 0.1 ist die Zusammenfassung aller Konstanten
 * <code>0.36 * geschwindigkeit * geschwindigkeit</code> Kraft des Luftwiderstand, alle Konstanten sind zu 0.36 zusammengefasst
-* <code>* 2.77E-7</code> Umrechnungsfaktor von Joule und kWh
+* <code>* 2.77E-7</code> Umrechnungsfaktor von Joule in kWh
 
-* Das Hauptprogramm gibt ein Beispiel für den Aufruf des
+* Das Hauptprogramm zeigt ein Beispiel für den Aufruf der Funktion.

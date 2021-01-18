@@ -30,8 +30,6 @@ Klassenname:
 
 Methode: Es gilt die Konvention für eine Funktion: Kamelschreibweise mit beginnendem Kleinbuchstaben...
 
- 
-
 Klassenvariable: Es gilt die Konvention für eine Variable: Kamelschreibweise mit beginnendem Kleinbuchstaben...
 
 == Konstruktor ==

@@ -1,0 +1,42 @@
+= Links =
+* [[Funktion]]
+* [[Musterlösung Fahrwiderstand]]
+* [[Musterlösung Bergauf]]
+* [[Musterlösung Bergab]]
+* [https://www.google.de/maps/dir/Marienplatz,+80331+M%C3%BCnchen/Venedig,+Italien/@46.7356465,10.4448128,8z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x47a84e248d37632d:0xdead51b35f0e0bb3!2m2!1d11.5754485!2d48.1373932!1m5!1m1!1s0x477eb1daf1d63d89:0x7ba3c6f0bd92102f!2m2!1d12.3155151!2d45.4408474!3e1 München-Venedig mit Höhenangaben]
+= Zielsetzung =
+Es soll die Energie berechnet werden, die beim der Fahrt von München nach Venedig benötigt wird.
+
+= Dart-Programm =
+<pre>//// Energie für Bewegung in der Ebene.
+/// [masse] in kg, [geschwindigkeit] in m/sec
+/// Ergebnis: kWh
+double fahrwiderstand(int masse, double geschwindigkeit, int distanz){
+  return (masse*0.1 + 0.36 * geschwindigkeit * geschwindigkeit) * distanz * 2.77E-7;
+}
+/// Berechnet den Energiegewinn aus [masse] in kg und [hoehe] in m bei einem Wirkungsgrad von 60%.
+/// Ergebnis in kWh
+double bergab(int masse, int hoehe){
+  return masse * 10 * hoehe * 0.6 * 2.77E-7;
+}
+/// Berechnet Lageenergie aus [masse] in kg und [hoehe] in m.
+/// Ergebnis in kWh
+double bergauf(int masse, int hoehe){
+  return masse * 10 * hoehe * 2.77E-7;
+}
+/// Berechnet Gesamtenergie aus [masse] in kg, [distanz] in km, [bergAufHoehe] in m, [bergAbHoehe] in m und [geschwindigkeit] in km/h
+double energie(String strecke, int masse, int distanz, int bergAufHoehe, int bergAbHoehe, int geschwindigkeit){
+  double rc = fahrwiderstand(masse, geschwindigkeit / 3.6, distanz * 1000) + bergauf(masse, bergAufHoehe) - bergab(masse, bergAbHoehe);
+  print('$strecke ($distanz km, $bergAufHoehe m auf, $bergAbHoehe m ab), bei $geschwindigkeit km/h mit $masse kg: $rc');
+  return rc;
+}
+    
+void main(){
+ energie("München-Venedig", 1500, 490, 2518, 3035, 100);
+ energie("München-Venedig", 1000, 490, 2518, 3035, 80);
+}
+</pre>
+* Die Funktionen <code>fahrwiderstand()</code>, <code>bergauf()</code> und <code>bergab()</code> wurden aus den anderen Musterlösungen kopiert.
+* Die Funktion <code>energie()</code> kombiniert die obigen Funktionen zum Ergebnis und gibt es aus.
+* Zur einfacheren Nutzung nimmt <code>energie</code> die Geschwindigkeit in km/h entgegen und rechnet es beim Aufruf von <code>fahrwiderstand()</code> in m/sec um.
+* Die Ausgaben zeigen, dass rigorose Gepäckeinsparung (1000 kg statt 1500 kg) und geringfügige Geschwindigkeitsreduzierung (von 100 km/h auf 80 km/h) sich lohnen: Energiebedarf sinkt auf 2/3 (66%).

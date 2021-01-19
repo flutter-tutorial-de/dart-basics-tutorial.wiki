@@ -18,7 +18,7 @@ Dazu brauchen wir:
 
 = Dart-Programm =
 <pre>/// Energie für Bewegung in der Ebene.
-/// [masse] in kg, [geschwindigkeit] in m/sec
+/// [masse] in kg, [geschwindigkeit] in m/sec, [distanz] in m
 /// Ergebnis: kWh
 double fahrwiderstandsenergie(int masse, double geschwindigkeit, int distanz){
   return (masse*0.1 + 0.36 * geschwindigkeit * geschwindigkeit) * distanz * 2.77E-7;

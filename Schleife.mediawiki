@@ -2,7 +2,7 @@
 
 Am einfachsten kannst du die Beispiele in [https://dartpad.dev] ausführen:
 
-Programm im Tutorial markieren und kopieren (Strg-C), im DartPad einfügen (Strg-V) und auf "Run" klicken.
+Programm im Tutorial markieren und kopieren (Strg-C), im DartPad einfügen (Strg-V) und auf <code>Run</code> klicken.
 
 = Aufgabe =
 

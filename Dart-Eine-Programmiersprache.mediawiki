@@ -11,7 +11,7 @@ Wegen der Maschinenlesbarkeit leiten sich strikte Regeln ab, die sogenannte '''"
 '''Dart''' ist eine formatfreie Sprache, d. h. die Sprachelemente können beliebig auf verschiedene Zeilen verteilt bzw. mit Leerzeichen ergänzt werden. Im Gegensatz dazu sind die Einrückungen bei der Programmiersprache Python Teil der Syntax.
 
 Auf der anderen Seite gibt es ein Werkzeug, das ein Dart-Programm in eine "normierte" Form bringt, das sogenannte "Formatieren".
-Ich rate '''dringenst''' dazu, dieses Werkzeug zu benutzen und nicht Zeit mit eigenem Formatieren zu verschwenden!
+Ich rate '''dringendst''' dazu, dieses Werkzeug zu benutzen und nicht Zeit mit eigenem Formatieren zu verschwenden!
 
 == Der Zeichensatz bei Namen ==
 * Werden in Dart Namen definiert, so sind nur folgende Zeichen zugelassen: 
@@ -35,7 +35,7 @@ Beim zweiten Durchlauf sollte genug Wissen angesammelt sein um alles zu verstehe
 
 Für das erste Programm verwenden wir einen Browser mit der Adresse [https://dartpad.dev]. Öffne diese Adresse in einem zweiten Fenster des Browsers, damit du diese Anleitung und das Dartpad gleichzeitig auf dem Bildschirm sehen kannst.
 
-* Klicke rechts oben auf "Samples", dann auf den Eintrag "Hello World"
+* Klicke rechts oben auf <code>Samples</code>, dann auf den Eintrag <code>Hello World</code>
 
 Es erscheint links das Programm:
 <pre>// Copyright 2015 the Dart project authors. All rights reserved.

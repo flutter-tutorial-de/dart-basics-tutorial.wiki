@@ -1,6 +1,6 @@
 = Einleitung =
 
-Die meisten Programme müssen Daten manipulieren, d.h. aus vorhandenen Daten neue generieren.
+Die meisten Programme müssen Daten manipulieren, d. h. aus vorhandenen Daten neue generieren.
 Dies geschieht vor allem mit "Rechenoperationen". Damit befasst sich dieses Kapitel.
 
 Die Informatiker sprechen von einem '''Ausdruck''' (englisch: expression), was landläufig unter Formel verstanden wird, einer Verknüpfung von Operationen.
@@ -91,7 +91,7 @@ Dieser Operator kann nur bei einer Variable als Operand eigesetzt werden. Die Va
 
 == Einstellige nachgestellte Operatoren ==
 
-Es gibt 2 einstellige nachgestellte Operatoren, '++' und '--'. Diese werden Postfix-Inkrement bzw. Postfix-Dekrement genannt.
+Es gibt zwei einstellige nachgestellte Operatoren, '++' und '--'. Diese werden Postfix-Inkrement bzw. Postfix-Dekrement genannt.
 Wieder ist eine Variable für die Operatoren notwendig.
 Im Unterschied zu den Prefix-Operatoren findet die Veränderung der Variable erst nach der Berechnung des Ausdrucks statt.
 
@@ -182,7 +182,7 @@ Beispiel:
   print('Bewertung: ' + stern * bewertung); 
 }
 </pre>
-* <code>print(anrede + ' ' + name);</code>: Hier werden die 3 Strings mittels '+' zusammengefügt und dann ausgegeben.
+* <code>print(anrede + ' ' + name);</code>: Hier werden die drei Strings mittels '+' zusammengefügt und dann ausgegeben.
 * <code>print('Bewertung: ' + stern * bewertung);</code>: Da '*' höhere Präzedenz als '+' hat, wird zuerst die <code>stern * bewertung</code> berechnet, was '*****' ergibt. Diese Zwischenergebnis wird an 'Bewertung: ' angehängt und ausgegeben.
 
 = Zuweisungsoperatoren =

@@ -70,15 +70,15 @@ Strings sind unveränderliche Objekte: sie können nicht verändert werden. Stri
   print('toUpperCase(): ${leader.toUpperCase()}');
 }</pre>
 * <code>leader.length</code> liefert die Länge des Strings.
-* <code>leader.contains("a")</code> testet, ob der Teilstring 'a' in leader vorkommt, liefert also '''true'''.
+* <code>leader.contains("a")</code> testet, ob der Teilstring <code>'a'</code> in leader vorkommt, liefert also '''true'''.
 * <code>leader.compareTo(member)</code> vergleicht den Inhalt von leader mit dem Textinhalt von member. Ist leader alphabetisch "kleiner" als member, wird ein negativer Wert, z. B. -1, geliefert. Sind die Strings gleich, ergibt compareTo() 0, sonst einen positiven Wert, z. B. 1.
-* <code>leader.endsWith("m")</code> testet, ob "m" am Ende des Strings steht.
-* <code>leader.startWith("m")</code> testet, ob "m" am Anfang des Strings steht.
+* <code>leader.endsWith("m")</code> testet, ob <code>m</code> am Ende des Strings steht.
+* <code>leader.startWith("m")</code> testet, ob <code>m</code> am Anfang des Strings steht.
 * <code>leader.padLeft(10, '.')</code> verlängert leader auf die Länge 10, mit führenden Füllzeichen '.'.
 * <code>leader.padRight(10, '.')</code> verlängert leader auf die Länge 10, mit nachfolgenden Füllzeichen '.'.
 * <code>replaceAll('a', 'A')</code> ersetzt alle 'a' in leader durch 'A', genauer einer Kopie von leader, denn leader wird nicht verändert.
 * <code>replaceFirst('a', 'A')</code> ersetzt das erste Auftreten von 'a' in leader durch 'A'.
-* <code>names.split(',')</code> zerteilt den String in Teilstrings, wobei ',' als Trennzeichen benutzt wird. Es entsteht also eine Liste mit 2 Elementen, <code>[ 'bob', 'jonny']</code>.
+* <code>names.split(',')</code> zerteilt den String in Teilstrings, wobei ',' als Trennzeichen benutzt wird. Es entsteht also eine Liste mit zwei Elementen, <code>[ 'bob', 'jonny']</code>.
 
 = Reguläre Ausdrücke =
 Ein mächtiges Mittel für die Suche in Strings sind reguläre Ausdrücke (englisch: regular expressions).
@@ -111,7 +111,7 @@ Hier wird mit einer speziellen Notation die Suche beschrieben.
 ** Die runden Klammern gruppieren den gefundenen Teilstring. Die Gruppen können dann später abgefragt werden. Gruppe1 ist also eine Dezimalzahl (evt. mit mehreren Ziffern), Gruppe2 ist ein Wort.
 ** $ bezeichnet das Stringende.
 ** Der Ausdruck <code>^(\d+),(\w+)$</code> bedeutet also: Finde einen Text, der am Anfang eine Dezimalzahl, dann ein ',' dann ein Wort hat, wobei hinter dem Wort nichts mehr kommt.
-** Wenn der Suchausdruck auf die erste Zeile von heap "<code>Id,Name</code>" angewendet wird, ergibt die Suche nichts, weil am Anfang ja keine Dezimalzahl steht, sondern "Id". Alle weiteren Zeilen passen aber zum Suchausdruck.
+** Wenn der Suchausdruck auf die erste Zeile von heap "<code>Id,Name</code>" angewendet wird, ergibt die Suche nichts, weil am Anfang ja keine Dezimalzahl steht, sondern <code>Id</code>. Alle weiteren Zeilen passen aber zum Suchausdruck.
 * <code>for (var line in heap.split('\n'))</code> Der mehrzeilige Text wird mit split('\n') in eine Liste von Einzelzeilen zerlegt, die dann dank der '''for'''-Schleife Zeile für Zeile abgearbeitet wird.
 * <code>final match = regExp.firstMatch(line);</code> erledigt die Suche: Das Ergebnis ist entweder null (dann passt line nicht zum Suchtext) oder ein Objekt, das das Suchergebnis repräsentiert.
 * <code>match.group(1)</code> liefert die erste Gruppe (also den Text, der in der Suchsprache mit den ersten Klammern markiert ist.

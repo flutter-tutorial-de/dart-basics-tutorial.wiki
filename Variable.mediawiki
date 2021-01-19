@@ -7,8 +7,8 @@ In der vorigen Aufgabe [[Dart-Eine-Programmiersprache#ein-formelrechner]] ist ei
   print('Tag: $day Jahr: $year');
 }
 </pre>
-* Wir definieren eine '''"Variable"''', das ist nichts anderes als ein Platzhalter für einen Wert. Das geschieht mit dem Wort '''var''' und einem Namen, hier "day".
-* der Variablen namens "day" weisen wir einen Wert zu, hier das Ergebnis der Formel 24*60*60: <code>var day = 24*60*60;</code>
+* Wir definieren eine '''Variable''', das ist nichts anderes als ein Platzhalter für einen Wert. Das geschieht mit dem Wort '''var''' und einem Namen, hier <code>day</code>.
+* der Variablen namens <code>day</code> weisen wir einen Wert zu, hier das Ergebnis der Formel 24*60*60: <code>var day = 24*60*60;</code>
 * Jetzt können wir statt der Formel die Variable verwenden und benutzen die für die Berechnung der zweiten Variable: <code>var year = day*365;</code>
 * Wir können also die Variable day einfach in einer Formel verwenden. Der Compiler schaut nach, welchen Wert die Variable day hat und setzt diesen Wert in die Formel <code>day * 365</code> ein.
 * Wir dürfen Variablen auch in einem Text verwenden und zwar mit einem vorausgehenden Dollarzeichen '$'. Daher funktioniert die Anweisung <code>print('Tag: $day Jahr: $year');</code>
@@ -31,7 +31,7 @@ Wir können den Wert einer Variable ändern, z. B. wenn ein Schaltjahr vorliegt:
 }
 </pre>
 * Wir addieren zu year einfach noch einen Tag und weisen das Ergebnis der Variablen year zu.
-* Da die Variable year bereits existiert, darf nicht mehr der Ausdruck "var" davor stehen. Dies ist nur bei der jeweils ersten Verwendung einer Variablen, der sogenannten Definition, notwendig.
+* Da die Variable year bereits existiert, darf nicht mehr das Schlüsselwort '''var''' davor stehen. Dies ist nur bei der jeweils ersten Verwendung einer Variablen, der sogenannten Definition, notwendig.
 
 Da wir nun den Wert einer Variablen ändern können, probieren wir folgendes aus:
 <pre>void main() {
@@ -66,10 +66,10 @@ Dart kennt unter anderem folgende Datentypen:
 * <code>number = 4*3600+3*60+22;</code> ist eine Zuweisung: die Variable number bekommt den Wert 4*3600+3*60+22, also 14602.
 * Warum steht da eine Formel und nicht gleich das Ergebnis 14602? Weil das beispielsweise eine Umrechnung von Stunden, Minuten und Sekunden in Sekunden ist, was mit der Formel nachvollzogen werden kann. Und der Programmierer muss seinen Kopf nicht mit Kopfrechnen "belasten".
 * Der Compiler erkennt den Typ oft selbstständig: die Formel 33+2 ist die Summe von 2 Ganzzahlen, was wieder eine Ganzzahl ist.
-* Wenn der Typ nicht erkannt werden kann, dann darf nicht "var" bei der Definition der Variablen verwendet werden, sondern der Datentyp: <code>String text2;</code>
+* Wenn der Typ nicht erkannt werden kann, dann darf nicht '''var''' bei der Definition der Variablen verwendet werden, sondern der Datentyp: <code>String text2;</code>
 * <code>text2 = text + '!';</code>: text2 wird aus dem Wert von Variable text und einem dahintergesetzten Ausrufezeichen berechnet. Näheres in [[Formel]].
 '''Hinweis:''' Es ist also ein Unterschied, ob <code>var number = 3;</code> oder <code>var number = 3.0;</code> dasteht.
-Im ersten Fall wird eine Variable mit Datentyp "int", im zweiten Fall mit Datentyp "double" vereinbart.
+Im ersten Fall wird eine Variable mit Datentyp '''int''', im zweiten Fall mit Datentyp '''double''' vereinbart.
 
 = Konstanten =
 

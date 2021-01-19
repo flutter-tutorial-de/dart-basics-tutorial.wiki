@@ -9,9 +9,14 @@ Weitere Vorteile:
 
 '''Lesbarkeit''': wird der Name der Funktion gut gewählt, sieht man auf den ersten Blick, was ein Programm leistet:
 
-'''Beispiel: Berechnung des Kugelvolumens'''
-* schlecht lesbar, ohne Funktion: v = 1.4*1.4*1.4*4.0/3*3.14
-* gut lesbar, mit Funktion: double kugelvolumen(double radius) => radius*radius*radius*4.0/3*3.14; volumen = kugelVolumen(1.4)
+'''Beispiel: Berechnung des Kugelvolumens der Erde'''
+* Hinweis: Die Formel für das Kugelvolumen mit Radius r lautet: v = 4/3*pi*r³
+* Hinweis: Der durchschnittliche Erdradius beträgt: 6371 km
+* schlecht lesbar, ohne Funktion: v = 4 / 3 * 3.14 * 6371 * 6371 * 6371
+* gut lesbar, mit Funktion: 
+<pre>double kugelvolumen(double r) => 4 / 3 * 3.14 * r * r * r;
+volumenErde = kugelVolumen(6371);
+</pre>
 Obwohl die zweite Variante mehr Platz braucht, ist sie auf einen Blick erfassbar, die erste dagegen eher nicht.
 
 == Beispiel zur Problemzerlegung ==
@@ -20,7 +25,7 @@ Es soll ein Programm erstellt werden, das die Reichweite von Elektoautos für be
 
 Physikalische Grundlagen:
 
-* Rollreibung entzieht Energie. Diese ist näherungsweise nur von der zurückgelegten Strecke abhängig.
+* Fahrwiderstand entzieht Energie. Diese ist näherungsweise nur von der zurückgelegten Strecke und der Geschwindigkeit abhängig.
 * Bergauffahrten entziehen Energie: Diese ist näherungsweise nur von der Summe der Höhenmeter der Bergaufstrecken abhängig.
 * Bergabfahrten gewinnen Energie (Rekuperation): Diese ist näherungsweise von der Summe der Höhenmeter der Bergabfahrten und einem Effizienzfaktor abhängig.
 
@@ -28,11 +33,17 @@ Aufgabe: Wie viel Energie braucht ein Auto von München nach Venedig?
 
 Vorgehensweise:
 
-* Erstellung einer Funktion, die die Energie des Fahrwiderstandes in der Ebene in Abhängigkeit von der Entfernung berechnet. [[Musterlösung Fahrwiderstand]] [https://www.energie-lexikon.info/fahrwiderstand.html Physikalische Grundlagen]
-* Erstellung einer Funktion, die die Energie einer Bergauffahrt in Abhängigkeit von den Höhenmetern berechnet. [[Musterlösung Bergauf]]
-* Erstellung einer Funktion, die die Energie einer Bergabfahrt in Abhängigkeit von den Höhenmetern berechnet. [[Musterlösung Bergab]]
+* Gegeben ist die Masse des Autos: 1500 kg, die Durchschnittsgeschwindigkeit 100 km/h.
+* Erstellung einer Funktion, die die Energie des Fahrwiderstandes in der Ebene in Abhängigkeit von der Entfernung berechnet. [https://www.energie-lexikon.info/fahrwiderstand.html Physikalische Grundlagen] [[Musterlösung Fahrwiderstand]] 
+* Erstellung einer Funktion, die die Energie einer Bergauffahrt in Abhängigkeit von den Höhenmetern und Masse berechnet. [[Musterlösung Bergauf]]
+* Erstellung einer Funktion, die die Energie einer Bergabfahrt in Abhängigkeit von den Höhenmetern und Masse berechnet. [[Musterlösung Bergab]]
 * Ermitteln der Teilstrecken von München nach Venedig, jeweils mit Entfernung, Höhenmetern bergauf und bergab. [[Musterlösung Teilstrecken]]
 * Anwenden der drei obigen Funktionen für jede Teilstrecke. [[Musterlösung Reise]]
+
+'''Anmerkung''': Die Musterlösungen können erst verstanden werden, nachdem der Rest des Kapitels gelesen und verstanden ist. 
+Das Beispiel oben soll nur aufzeigen, wie ein komplexes Problem mittels
+Funktionen in kleine, verständliche Portionen aufgeteilt wird, die dann mehr
+oder weniger leicht zu lösen sind.
 
 = Minifunktionen =
 
@@ -56,8 +67,8 @@ Gib eine Liste aus, in der Durchmesser, Oberfläche und Volumen einer Kugel für
 == Musterlösung ==
 <pre>void main() {
   const pi = 3.14159265;
-  double oberflaeche(double radius) => radius*radius*4*pi;
-  double volumen(double radius) => radius*radius*radius*4/3*pi;
+  double oberflaeche(double r) => 4 * pi * r*r;
+  double volumen(double r) => 4 / 3 * pi * r*r*r;
   print("Durchmesser: Fläche: Volumen:");
   for (var durchmesser=0.1; durchmesser<=1000; durchmesser*=10){
      final flaeche = oberflaeche(durchmesser/2);
@@ -84,8 +95,8 @@ Kleiner Ausflug: Interpretation der berechneten Tabelle
 ** Verhältnis Robustheit zu Gewicht: 1 Million / 1 Millarde = 1/1000. Eine Ameise ist also 1000 mal robuster als ein Hund. Eine Ameise kann das 600-fache ihres Eigengewichts tragen, ein Hund nicht!
 
 == Aufgaben Zinseszinsrechnung==
-* Gib für die Jahre 1 bis 10 aus, wie sich das Kapital entwickelt, wenn der Zinssatz 3 % beträgt. Zinsformel für ein Jahr: <code>kapital2 = kapital*(1 + zinssatz/100.0)</code>
-* Wie lange braucht es, bis sich das Jahr bei 3 % verdoppelt?
+* Gib für die Jahre 1 bis 10 aus, wie sich das Kapital entwickelt, wenn der Zinssatz 3 % beträgt. Zinsformel für ein Jahr: <code>kapital2 = kapital*(1 + zinssatz/100.0)</code> [[Musterlösung Zinseszins]]
+* Wie lange braucht es, bis sich das Jahr bei 3 % verdoppelt? [[Musterlösung Kapitalverdoppelung]]
 
 = Allgemeine Funktionen =
 
@@ -185,7 +196,7 @@ void main() {
 </pre>
 
 '''Einschub''': Hier wird zum ersten mal ein Gleichheitsvergleich angestellt: <code>length % 2 == 0</code>: 
-Es wird verglichen, ob die Werte <code>length % 2</code gleich 0 ist. Hier wird nicht '=' benutzt, da '=' schon für Zuweisungen vergeben ist. Näheres siehe [[Formel]].
+Es wird verglichen, ob die Werte <code>length % 2</code> gleich 0 ist. Das Zeichen für Gleichheit ist '==' und nicht '=', da '=' schon für Zuweisungen vergeben ist. Näheres siehe [[Formel]].
 
 * Wir brauchen einen (Pseudo-)Zufallsgenerator: Dazu definieren wir die Variable <code>int _seed = 584028490;</code>.
 * Diese Zahl wird in der Funktion <code>zufall()</code> geändert und deren Wert zurückgeliefert. Das Ergebnis ist eine nicht einfach vorhersehbare Zahl, was uns als "Zufall" vorkommt.

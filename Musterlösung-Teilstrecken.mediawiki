@@ -8,7 +8,8 @@
 Es soll die Energie berechnet werden, die beim der Fahrt von München nach Venedig benötigt wird.
 
 = Dart-Programm =
-<pre>//// Energie für Bewegung in der Ebene.
+<pre>
+/// Energie für Bewegung in der Ebene.
 /// [masse] in kg, [geschwindigkeit] in m/sec
 /// Ergebnis: kWh
 double fahrwiderstand(int masse, double geschwindigkeit, int distanz){
@@ -30,7 +31,6 @@ double energie(String strecke, int masse, int distanz, int bergAufHoehe, int ber
   print('$strecke ($distanz km, $bergAufHoehe m auf, $bergAbHoehe m ab), bei $geschwindigkeit km/h mit $masse kg: $rc');
   return rc;
 }
-    
 void main(){
  energie("München-Venedig", 1500, 490, 2518, 3035, 100);
  energie("München-Venedig", 1000, 490, 2518, 3035, 80);

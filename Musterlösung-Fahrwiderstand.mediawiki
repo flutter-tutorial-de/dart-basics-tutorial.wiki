@@ -20,7 +20,7 @@ Dazu brauchen wir:
 <pre>/// Energie für Bewegung in der Ebene.
 /// [masse] in kg, [geschwindigkeit] in m/sec
 /// Ergebnis: kWh
-double fahrwiderstandsenergie(double masse, double geschwindigkeit, double distanz){
+double fahrwiderstandsenergie(int masse, double geschwindigkeit, int distanz){
   return (masse*0.1 + 0.36 * geschwindigkeit * geschwindigkeit) * distanz * 2.77E-7;
 }
 void main(){

@@ -11,7 +11,7 @@ Physikalisch wird also die Differenz der Lageenergie benötigt:
 = Programmcode =
 <pre>/// Berechnet Lageenergie aus [masse] in kg und [hoehe] in m.
 /// Ergebnis in kWh
-double bergauf(double masse, double hoehe){
+double bergauf(int masse, int hoehe){
   return masse * 10 * hoehe * 2.77E-7;
 }
 </pre>

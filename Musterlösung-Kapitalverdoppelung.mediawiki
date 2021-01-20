@@ -1,0 +1,32 @@
+= Links =
+* [[Funktion]]
+
+= Zielsetzung =
+Wieviele Jahre dauert es, bis das Kapital bei einem Jahreszinssatz von 3% sich verdoppelt hat?
+
+Zinsformel für ein Jahr: kapital2 = kapital*(1 + zinssatz/100)
+
+= Programmcode =
+<pre>/// Berechnet das Kapital nach einer [laufzeit] mit [zinssatz] und Startwert [kaptial].
+double kapitalEntwicklung(double kapital, double zinssatz, int laufzeit){
+  for (var jahr=1; jahr <= laufzeit; jahr++){
+    kapital = kapital * (1 + zinssatz/100);
+  }
+  return kapital;
+}
+void main(){
+  final kapital = 1000.0;
+  var jahr = 0;
+  do{
+    jahr++;
+  } while(kapitalEntwicklung(kapital, 3, jahr) < 2*kapital);
+  print('Es dauert $jahr Jahre zur Verdoppelung');
+}
+</pre>
+* Wir übernehmen die Berechnung des Kapitals aus der [[Musterlösung Zinseszins]].
+* <code>void main()</code> Damit das Programm in dartpad.dev ausprobiert werden kann, brauchen wir ein Hauptprogramm.
+* <code>final kapital = 1000.0;</code> Zur besseren Lesbarkeit speichern wir den Wert des Kapitals in der Variable <code>kapital</code>. Damit der Datentyp '''double''' ist, verwenden wir die Gleitpunktzahl <code>1000.0</code> und nicht die Ganzzahl <code>1000</code>.
+* Wir verwenden hier eine nichtabweisende Schleife <code>do ... while()</code>, da die Berechung mindestens einmal durchgeführt werden muss.
+* <code>jahr++;</code> In jedem Schleifendurchlauf muss sich die Variable <code>jahr</code> um eins erhöhen.
+* <code>while(kapitalEntwicklung(kapital, 3, jahr) < 2*kapital);</code> Die Schleife läuft so lange, wie das berechnete Endkapital kleiner als das Doppelte des Startkapitals ist.
+* <code>print(...);</code> Das Ergebnis wird ausgegeben.

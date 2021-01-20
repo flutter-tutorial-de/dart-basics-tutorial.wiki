@@ -1,0 +1,37 @@
+= Links =
+* [[Funktion]]
+
+= Zielsetzung =
+Gib für die Jahre 1 bis 10 aus, wie sich das Kapital von 1000 entwickelt, wenn der Zinssatz 3 % beträgt.
+
+Zinsformel für ein Jahr: kapital2 = kapital*(1 + zinssatz/100)
+
+= Programmcode =
+<pre>/// Berechnet das Kapital nach einer [laufzeit] mit [zinssatz] und Startwert [kaptial].
+double kapitalEntwicklung(double kapital, double zinssatz, int laufzeit){
+  for (var jahr=1; jahr <= laufzeit; jahr++){
+    kapital = kapital * (1 + zinssatz/100);
+  }
+  return kapital;
+}
+void main(){
+  final kapital = 1000.0;
+  for (var jahr=1; jahr <= 10; jahr++){
+    final kapital2 = kapitalEntwicklung(kapital, 3, jahr);
+    print('Startkapital: $kapital Jahr: $jahr Kapital: $kapital2');
+  }
+}
+</pre>
+* <code>/// Berechnet ...</code> Beschreibung der Funktion, Parameternamen werden in eckigen Klammern geschrieben.
+* <code>double kapitalEntwicklung(double kapital, double zinssatz, int laufzeit)</code>
+** Wir definieren eine Funktion namens <code>kapitalEntwicklung</code> ...
+** ... mit den Parametern <code>kapital</code>, <code>zinssatz</code> und <code>laufzeit</code>.
+** Ergebnistyp ist '''double''', also eine Gleitpunktzahl.
+* <code>for (var jahr=1; jahr <= laufzeit; jahr++)</code> Mit dieser Schleife wird die Berechnung für jedes Jahr der Laufzeit wiederholt.
+* <code>kapital = kapital * (1 + zinssatz/100);</code> Wir verwenden den Parameter <kapital> wie eine Variable und merken uns damit das Zwischenergebnis nach jedem Schleifendurchlauf.
+* <code>return kapital;</code> Das letzte Zwischenergebnis wird als Funktionsergebnis abgeliefert.
+* <code>void main()</code> Damit das Programm in dartpad.dev ausprobiert werden kann, brauchen wir ein Hauptprogramm.
+* <code>final kapital = 1000.0;</code> Zur besseren Lesbarkeit speichern wir den Wert des Kapitals in der Variable <code>kapital</code>. Damit der Datentyp '''double''' ist, verwenden wir die Gleitpunktzahl <code>1000.0</code> und nicht die Ganzzahl <code>1000</code>.
+* <code>for (var jahr=1; jahr <= 10; jahr++)</code> Diese Schleife liefert die Jahre 1 bis 10.
+* <code>final kapital2 = kapitalEntwicklung(kapital, 3, jahr);</code> Es wird das Endkapital berechnet...
+* <code>print(...)</code> ... und ausgegeben.

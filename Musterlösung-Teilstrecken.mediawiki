@@ -26,14 +26,14 @@ double bergauf(int masse, int hoehe){
   return masse * 10 * hoehe * 2.77E-7;
 }
 /// Berechnet Gesamtenergie aus [masse] in kg, [distanz] in km, [bergAufHoehe] in m, [bergAbHoehe] in m und [geschwindigkeit] in km/h
-double energie(String strecke, int masse, int distanz, int bergAufHoehe, int bergAbHoehe, int geschwindigkeit){
+double energie(String strecke, { int masse, int distanz, int bergAufHoehe, int bergAbHoehe, int geschwindigkeit }){
   double rc = fahrwiderstand(masse, geschwindigkeit / 3.6, distanz * 1000) + bergauf(masse, bergAufHoehe) - bergab(masse, bergAbHoehe);
   print('$strecke ($distanz km, $bergAufHoehe m auf, $bergAbHoehe m ab), bei $geschwindigkeit km/h mit $masse kg: $rc');
   return rc;
 }
 void main(){
- energie("München-Venedig", 1500, 490, 2518, 3035, 100);
- energie("München-Venedig", 1000, 490, 2518, 3035, 80);
+ energie("München-Venedig", masse: 1500, distanz: 490, bergAufHoehe: 2518, bergAbHoehe: 3035, geschwindigkeit: 100);
+ energie("München-Venedig", masse: 1000, distanz: 490, bergAufHoehe: 2518, bergAbHoehe: 3035, geschwindigkeit: 80);
 }
 </pre>
 * Die Funktionen <code>fahrwiderstand()</code>, <code>bergauf()</code> und <code>bergab()</code> wurden aus den anderen Musterlösungen kopiert.

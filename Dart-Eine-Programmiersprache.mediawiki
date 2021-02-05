@@ -86,14 +86,14 @@ Bitte ändere das vorige Programm um: (markiere den Programmtext mit der Maus, k
 Einfach die Formel hinter die Klammer von print() schreiben und ausführen.
 */
 void main() {
-  print(3.5*7+4.2*9-3/(32.7-33.1));
+  print(3.5*2+4*9-3/(36-30));
 }
 </pre>
 * Zum Ausführen des Programms immer den Button "Run" drücken.
 * Anmerkung: Zahlen werden im Englischen mit Dezimalpunkt statt Dezimalkomma geschrieben, daher steht im Programmtext statt "3,5" die Zahl als "3.5" usw.
 * Am Anfang steht ein "Kommentar": Das ist Text, der vom Compiler ignoriert wird und nur zur Erklärung für den menschlichen Leser gedacht ist. Ein mehrzeiliger Kommentar beginnt mit <code>/*</code> und endet mit <code>*/</code>.
 * Es gibt auch einzeilige Kommentare, die mit <code>//</code> beginnen und mit dem Zeilenende enden. Ein Beispiel folgt im nächsten Abschnitt.
-* Das Programm beherrscht die Regel "Punkt vor Strich" und berücksichtigt Klammern, also 3/(32.7-33.1)
+* Das Programm beherrscht die Regel "Punkt vor Strich" und berücksichtigt Klammern, im Beispiel 3/(36-30).
 * Das Ergebnis kannst du mit einem Taschenrechner überprüfen.
 * Denk dran: die äußeren runden Klammern sind Teil der Syntax der Anweisung print, dürfen also nicht weggelassen werden.
 

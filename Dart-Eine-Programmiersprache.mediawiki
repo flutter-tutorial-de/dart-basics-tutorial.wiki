@@ -28,7 +28,7 @@ Für das Tutorial gibt es ein Problem, das mit dem "Henne-Ei"-Problem verwandt i
 Daher meine Empfehlung: Dieses Tutorial zweimal durcharbeiten! Beim ersten Mal muss nicht alles verstanden werden. 
 Konzentriere dich auf das, was erklärt wird. Und habe Spaß dabei, schnell die Fortschritte und das Ergebnis deiner Versuche zu sehen!
 
-Beim zweiten Durchlauf sollte genug Wissen angesammelt sein um alles zu verstehen.
+Beim zweiten Durchlauf sollte dann genug Wissen angesammelt sein um alles zu verstehen.
 
 
 = Das erste Programm =

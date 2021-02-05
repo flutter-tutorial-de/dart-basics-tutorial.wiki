@@ -77,7 +77,7 @@ Jetzt wird auch klar, warum sowohl " als auch ' als Textbegrenzer (engl. "delimi
 
 Ein Programm besteht im Allgemeinen aus mehreren Funktionen. Es stellt sich die Frage, mit welcher Funktion bei der Prgrammausführung angefangen werden soll.
 
-Für Dart gilt: Der auszuführende Programmcode beginnt stets mit der Funktion <code>main()</code>.
+Für Dart gilt: Der auszuführende Programmcode beginnt stets mit der Funktion <code>main()</code>!
 
 = Ein Formelrechner =
 
@@ -89,10 +89,10 @@ void main() {
   print(3.5*7+4.2*9-3/(32.7-33.1));
 }
 </pre>
-* Immer brav den Button "Run" drücken, dann wird das Programm ausgeführt.
+* Zum Ausführen des Programms immer den Button "Run" drücken.
 * Anmerkung: Zahlen werden im Englischen mit Dezimalpunkt statt Dezimalkomma geschrieben, daher steht im Programmtext statt "3,5" die Zahl als "3.5" usw.
-* Am Anfang steht ein "Kommentar": Das ist Text, der vom Compiler ignoriert wird, und nur zur Erklärung für den menschlichen Leser gedacht ist. Ein mehrzeiliger Kommentar beginnt mit <code>/*</code> und endet mit <code>*/</code>.
-* Es gibt auch einzeilige Kommentare, die beginnen mit <code>//</code> und enden mit dem Zeilenende, Beispiel kommt im nächsten Abschnitt.
+* Am Anfang steht ein "Kommentar": Das ist Text, der vom Compiler ignoriert wird und nur zur Erklärung für den menschlichen Leser gedacht ist. Ein mehrzeiliger Kommentar beginnt mit <code>/*</code> und endet mit <code>*/</code>.
+* Es gibt auch einzeilige Kommentare, die mit <code>//</code> beginnen und mit dem Zeilenende enden. Ein Beispiel folgt im nächsten Abschnitt.
 * Das Programm beherrscht die Regel "Punkt vor Strich" und berücksichtigt Klammern, also 3/(32.7-33.1)
 * Das Ergebnis kannst du mit einem Taschenrechner überprüfen.
 * Denk dran: die äußeren runden Klammern sind Teil der Syntax der Anweisung print, dürfen also nicht weggelassen werden.
@@ -108,7 +108,7 @@ void main() {
   print(24*60*60*365);
 }
 </pre>
-* Die erste Zeile ist ein einzeiliger Kommentar, wird vom Compiler ignoriert, dient nur der Lesbarkeit für den Menschen. Ein einzeiliger Kommentar beginnt mit <code>//</code> und endet mit dem Zeilenende.
+* Die erste Zeile ist ein einzeiliger Kommentar, sie wird vom Compiler ignoriert und dient nur der Lesbarkeit für den Menschen. Ein einzeiliger Kommentar beginnt mit <code>//</code> und endet mit dem Zeilenende.
 * Wir können nicht nur eine print-Anweisung geben, sondern auch mehrere hintereinander.
 * Wir geben abwechselnd einen Text und dann eine Zahl aus.
 * Die print-Anweisung fügt automatisch einen Zeilenwechsel ein.
@@ -124,8 +124,8 @@ void main() {
 * Die Funktion main enthält einen Anweisungsblock.
 
 '''Hinweis:''' Ein Anweisungsblock kann auch eine einzelne Anweisung (dann ohne Klammern) sein. 
-Viele Programmierer (und ich auch) befolgen die Konvention, immer die Klammervariante zu benutzen, auch wenn es nur eine Anweisung darin gibt.
+Viele Programmierer (und ich auch) befolgen die Konvention, immer die Klammervariante zu benutzen, auch wenn nur eine einzige Anweisung enthalten ist.
 
 Der Grund dafür ist die geringere Verwechslungsgefahr und die leichte Änderbarkeit.
 
-Weiter geht's mit dem Kapitel [[Variable]]
+Weiter geht's mit dem Kapitel [[Variable]].

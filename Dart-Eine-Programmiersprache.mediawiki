@@ -3,12 +3,12 @@
 Eine Programmiersprache ist eine formale (im Gegensatz zu natürlicher) Sprache, die ein Problem beschreibt, das ein Rechner lösen soll.
 Diese Problembeschreibung ("Programmcode" oder "Programm") wird von einem '''"Compiler"''' gelesen und in eine dem Rechner verständliche Form ("Binärcode") umgesetzt.
 
-Eine Programmiersprache ist also so ausgelegt, dass sowohl Mensch als auch Maschine (mittels Compiler) den Inhalt "verstehen" kann.
+Eine Programmiersprache ist also so ausgelegt, dass sowohl Menschen als auch Maschinen (mittels Compiler) den Inhalt "verstehen" können.
 Wegen der Maschinenlesbarkeit leiten sich strikte Regeln ab, die sogenannte '''"Syntax"'''. Der Compiler prüft den Programmcode und gibt er einen Fehler aus, wenn gegen eine Regel verstoßen wird.
 
 == Formatfreiheit ==
 
-'''Dart''' ist eine formatfreie Sprache, d. h. die Sprachelemente können beliebig auf verschiedene Zeilen verteilt bzw. mit Leerzeichen ergänzt werden. Im Gegensatz dazu sind die Einrückungen bei der Programmiersprache Python Teil der Syntax.
+'''Dart''' ist eine formatfreie Sprache, d. h. die Sprachelemente können beliebig auf verschiedene Zeilen verteilt und mit Leerzeichen ergänzt werden. Im Gegensatz dazu sind die Einrückungen bei der Programmiersprache Python Teil der Syntax.
 
 Auf der anderen Seite gibt es ein Werkzeug, das ein Dart-Programm in eine "normierte" Form bringt, das sogenannte "Formatieren".
 Ich rate '''dringendst''' dazu, dieses Werkzeug zu benutzen und nicht Zeit mit eigenem Formatieren zu verschwenden!

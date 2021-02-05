@@ -16,7 +16,7 @@ Ich rate '''dringendst''' dazu, dieses Werkzeug zu benutzen und nicht Zeit mit e
 == Der Zeichensatz bei Namen ==
 * Werden in Dart Namen definiert, so sind nur folgende Zeichen zugelassen: 
 <code>abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_</code>
-* Es dürfen also bei Namen keine Umlaute, keine Buchstaben mit Akzent oder Leerzeichen, Bindestriche verwendet werden.
+* Es dürfen also bei Namen keine Umlaute, keine Buchstaben mit Akzent, Leerzeichen oder Bindestriche verwendet werden.
 * Namen dürfen nicht mit einer Ziffer beginnen.
 
 = Empfohlene Vorgehensweise =

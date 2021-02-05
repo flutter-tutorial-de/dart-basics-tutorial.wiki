@@ -49,7 +49,7 @@ void main() {
 }
 
 </pre>
-Das bitte ändern in:
+Das änderst du bitte in:
 <pre>void main() {
   print("Hi");
 }
@@ -64,14 +64,14 @@ Erklärung:
 * Im Rumpf gibt es "Anweisungen", englisch "statements".
 * Unser Rumpf hat die Anweisung <code>print("Hi");</code>, die dafür sorgt, dass das, was zwischen den runden Klammern "(" sowie ")" steht, ausgegeben wird.
 * Der Compiler muss Programmcode von Texten unterscheiden können: Texte werden in Anführungszeichen gesetzt, entweder Gänsefüßchen '''"''' oder Apostrophe '.
-* <code>print("Hi");</code> heißt also: Gib den Text "Hi" aus. Wie du siehst, erscheinen die Anführungszeichen nicht in der Ausgabe, sie dienen ja nur dem Compiler als Hinweis, dass "Hi" ein Text ist.
+* <code>print("Hi");</code> Diese Anweisung bedeutet: Gib den Text "Hi" aus. Wie du siehst, erscheinen die Anführungszeichen nicht in der Ausgabe, sie dienen nur dem Compiler als Hinweis, dass "Hi" ein Text ist.
 * Warum sind die Anführungszeichen nötig? Beispiel: Du willst ein komplettes Dartprogramm ausgeben, das folgendermaßen aussieht:
 <pre>void main() {
  print("void main { print('Hallo'); }"); 
 }
 </pre>
 Wenn der Text nicht durch die Anführungszeichen geschützt wäre, würde der Compiler zweimal die Funktion main erkennen, was ein Fehler wäre.
-Jetzt wird auch klar, warum sowohl " als auch ' als Textbegrenzer (engl. "delimiter") verwendet werden dürfen: Kommt im Text " vor, verwenden wir ' als Textbegrenzer, kommt der Apostroph ' vor verwenden wir " als Textbegrenzer.
+Jetzt wird auch klar, warum sowohl " als auch ' als Textbegrenzer (engl. "delimiter") verwendet werden dürfen: Kommt im Text " vor, verwenden wir ' als Textbegrenzer, kommt der Apostroph ' vor, verwenden wir " als Textbegrenzer!
 
 == Einschub: die Funktion main() ==
 
@@ -81,7 +81,7 @@ Für Dart gilt: Der auszuführende Programmcode beginnt stets mit der Funktion <
 
 = Ein Formelrechner =
 
-Bitte ändere das vorige Programm in (markiere den Programmtext mit der Maus, kopiere mit Strg-C und füge ihn im Dartpad ein mit Strg-V):
+Bitte ändere das vorige Programm um: (markiere den Programmtext mit der Maus, kopiere mit Strg-C und füge ihn im Dartpad ein mit Strg-V):
 <pre>/* Dieses Programm demonstriert eine Art Taschenrechner:
 Einfach die Formel hinter die Klammer von print() schreiben und ausführen.
 */

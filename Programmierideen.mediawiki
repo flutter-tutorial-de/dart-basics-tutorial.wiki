@@ -3,6 +3,11 @@
 * Fibunaccizahlen F(x) = F(x-2) + F(x-1), F(1) = F(0) = 1
 * Primzahlen (Sieb des Eratosthenes)
 * Lotto: Generieren von Zahlen "6 aus 49" mit Zusatzzahl
+* banner: generieren von ASCII-Grafik mit "großen Buchstaben"
+** Parameter: Text
+** "Schreibrichtung" ist von oben nach unten
+** Je Buchstabe wird eine "ASCII-Graphik" ausgegeben, die das Zeichen darstellt, entweder mit '*' oder mit dem Buchstaben selber.
+* computerpoet: Ausgabe von Nonsens-Sätzen aus zufälligen Wörtern.
 
 == Einfach ==
 * passwordgen: Mindestlänge, Maximallänge, lesbare Passwörter: Abwechselnd Vokal Konsonant, eingestreute Sonderzeichen
@@ -10,6 +15,7 @@
 * zeiterfassung: Speichern von An-/Abmeldungen in einer Datei je Tag
 ** Kommandos: start / pause / ende
 ** Optional: Kommentar
+* asciidiagram: Ausgabe von Testwerten einer CSV-Datei als ASCII-Diagramm
 
 == Komplex ==
 * Auswertung von Logdateien: Ermitteln von Besuchern auf Webseite

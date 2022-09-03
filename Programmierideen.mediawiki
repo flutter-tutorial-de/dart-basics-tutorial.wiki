@@ -7,11 +7,23 @@
 == Einfach ==
 * passwordgen: Mindestlänge, Maximallänge, lesbare Passwörter: Abwechselnd Vokal Konsonant, eingestreute Sonderzeichen
 * timeinfo: Eingabe Datum/Zeit oder Sekunden seit 1.1.1970, Ausgabe Datum/Zeit, Sekunden nach 1.1.1970, Tag seit 1.Jan, Wochentag, Wochennummer
+* zeiterfassung: Speichern von An-/Abmeldungen in einer Datei je Tag
+** Kommandos: start / pause / ende
+** Optional: Kommentar
 
 == Komplex ==
 * Auswertung von Logdateien: Ermitteln von Besuchern auf Webseite
 
 = Gui =
+== Sehr einfach ==
+* stopuhr: Buttons: Start/Stop, Zeitmessung, Anzeige verstrichene Zeit.
+
+== Einfach ==
+* scrambler: Verschlüsseln mit Passwort, AES.
+** Eingabe: Passphrase, Text, Button "Verschlüsseln" + "Entschlüsseln"
+** Ausgabe: Ver/entschlüsselter Text
+
+== Komplex ==
 * bookmarker: Verwaltet Lesezeichen, gespeichert in einer HTML-Datei.
 ** Inhaltsverzeichnis mit Kapiteln
 ** Je Kapitel Tabelle mit 6 Spalten

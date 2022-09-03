@@ -7,6 +7,14 @@
 ** Parameter: Text
 ** "Schreibrichtung" ist von oben nach unten
 ** Je Buchstabe wird eine "ASCII-Graphik" ausgegeben, die das Zeichen darstellt, entweder mit '*' oder mit dem Buchstaben selber.
+** Ausgabe für den Text "Hi!" 
+<pre>
+HHHHHHH
+   H
+HHHHHHH
+iiii ii
+!! !!!!
+</pre>
 * computerpoet: Ausgabe von Nonsens-Sätzen aus zufälligen Wörtern.
 
 == Einfach ==

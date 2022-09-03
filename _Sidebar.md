@@ -12,4 +12,5 @@
 * [[enum]]
 * [[Ausnahme oder Exception]]
 ---
+* [[Programmierideen]]
 * [[Für Autoren]]

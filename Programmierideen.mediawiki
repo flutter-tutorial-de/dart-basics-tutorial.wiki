@@ -15,7 +15,7 @@ HHHHHHH
 iiii ii
 !! !!!!
 </pre>
-* mycat: Textdatei ausgeben mit Zeilennummer
+* mycat: Textdatei ausgeben mit Zeilennummern. Erkennen von Binärdatei.
 * counter: Zeilen-, Wörter- und Zeichenzahl ausgeben.
 
 == Einfach ==

@@ -113,6 +113,12 @@ void main() {
 * Wir geben abwechselnd einen Text und dann eine Zahl aus.
 * Die print-Anweisung fügt automatisch einen Zeilenwechsel ein.
 
+== Aufgaben ==
+Berechne:
+* Wie groß ist das Volumen des Zimmers, in dem du bist, in m³.
+* Wieviel Tonnen Teer braucht eine Autobahnstrecke mit Länge 100 km, mit 2 Bahnen (hin und rück), 2 Fahrstreifen von je 4m und Standstreifen von 3 m, Fahrbahndicke 20 cm. Masse eines m³ Teer: 1.8 t
+* Wieviel Tonnen Bauholz kann man aus einem Wald entnehmen? Waldfläche: 10 * 5 km? Ein Baum hat die Dicke unten von 1 m, oben  cm, Höhe 20 m, nutzbare Höhe: 10 m, Abstand zu Nachbarn: 5m, ein m³ Holz hat 0.9 t Masse, alle 30 Jahre soll der Wald erneuert werden.
+
 = Anweisungsblock =
 
 == Syntax ==

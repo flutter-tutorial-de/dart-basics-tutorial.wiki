@@ -66,7 +66,11 @@ Die folgenden Bit-Operationen sind nur für Spezialisten. Bit-Operationen sind n
 * '+' ändert den Ausdruck nicht. +(3+1) ist 4.
 * '++': Inkrement. Wird unten erklärt.
 * '--': Dekrement. Wird unten erklärt.
-* '~': Einserkomplement: Bit-Operation (also nur für Spezialisten). Alle Bits werden invertiert (0 wird zu 1 und 1 zu 0). ~0xff121 ergibt 0xfff00ede
+* '~': Einserkomplement: Bit-Operation (also nur für Spezialisten). Alle Bits werden invertiert (0 wird zu 1 und 1 zu 0). ~0xff121 ergibt 0xfff00ede 
+** Erklärung für die Hexziffer '1' (kommt bei 0xff121 an 3.ter und 5.ter Stelle vor):
+** 1 als 4-stellige Binärzahl geschrieben: 0001
+** Bits vertauschen (aus 1 wird 0 und umgekehrt): 1110
+** Wandlung in Hexadezimal: 1*8 + 1*4 + 1*2 + 0*1 = 14 = 0xe
 
 === Prefix-Inkrement und -Dekrement ===
 

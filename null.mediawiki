@@ -24,7 +24,7 @@ full = (vorname == null ? 'Hans' : vorname) + ' ' + (name == null ? '' : 'Muster
 * Der Kombinationsoperator <code>??=</code> funktioniert analog:
 <pre>name ??= 'Mustermann';
 // Das ist das gleiche wie:
-name = name == null ? name : 'Mustermann';
+name = name != null ? name : 'Mustermann';
 // Oder noch anderst formuliert:
 if (name == null) {
   name = 'Mustermann';

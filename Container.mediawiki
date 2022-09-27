@@ -79,6 +79,7 @@ Eine Menge (Datentyp '''Set''') ist eine spezielle Form der Map, bei der kein We
 Im Unterschied zur Liste kann jeder Schlüssel nur einmal in der Menge existieren. Der Datentyp ist für alle Schlüssel gleich.
 
 = Beispiel =
+<pre>
 void show(String prefix, Set set) {
   var rc = '(';
   for (var item in set) {

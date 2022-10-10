@@ -13,7 +13,7 @@ Beispiel 1:
 * <code>hours[0]</code> liefert 2, <code>hours[1]</code> liefert 4
 Beispiel 2:
 <pre>void main(){
-  final users = <int>[];
+  final users = <String>[];
   users.add('adam');
   users.add('eve');
   final userCount = users.length;

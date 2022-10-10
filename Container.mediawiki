@@ -20,7 +20,7 @@ Beispiel 2:
   final element1 = users[0];
   final element2 = users[1];
   print('Anzahl: $userCount Elemente: $element1 $element2');
-  print('Benutzer ' + (users.isEmpty() ? 'nicht ' : '') + 'vorhanden');
+  print('Benutzer ' + (users.isEmpty ? 'nicht ' : '') + 'vorhanden');
   users[0] = 'charly';
   print(users);
 }
@@ -30,7 +30,7 @@ Beispiel 2:
 * <code>users.length</code> Mit dem Attribut length wird die Anzahl der Elemente in der Liste users abgefragt.
 * <code>users[0]</code> Liefert das Element mit Index 0, das erste Element.
 * <code>users[1]</code> Liefert das Element mit Index 1, das zweite Element.
-* <code>users.isEmpty() ? 'nicht ' : ''</code> Prüfung, ob Liste leer ist.
+* <code>users.isEmpty ? 'nicht ' : ''</code> Prüfung, ob Liste leer ist. Wenn ja wird "nicht ", sonst "" abgeliefert.
 * <code>users[0] = "charly";</code> Elemente in der Liste können geändert werden.
 Dem ganz aufmerksamen Leser wird auffallen, dass die Liste mit <code>final users</code> als unveränderlich markiert ist, 
 aber dann problemlos geändert werden kann: die Variable ist ja ein Container, und der Container (als Behälter) wird nicht geändert, sondern nur der Inhalt.
@@ -71,7 +71,7 @@ Der Datentyp aller Schlüssel einer Map sind gleich, der Datentyp aller Werte si
   if (! yearOfUser.containsKey('joe')){
     print('missing joe');
   }
-  for (var user in yearOfUser.keys()) {
+  for (var user in yearOfUser.keys) {
     final year = yearOfUser[user];
     print("$user: $year");
   }
@@ -80,7 +80,7 @@ Der Datentyp aller Schlüssel einer Map sind gleich, der Datentyp aller Werte si
 * <code>final yearOfUser = <String, int>{};</code> Wir vereinbaren eine Variable yearOfUser mit Schlüsseltyp '''String''' und Wertetyp '''int''' und initialisieren sie mit zwei Schlüssel-Wert-Paaren.
 * <code>yearOfUser['adam'] = 1970;</code> Wir fügen ein Paar mit Schlüssel 'adam' und Wert 1970 hinzu.
 * <code>if (! yearOfUser.containsKey('joe'))</code> Hier wird abgefragt, ob der Schlüssel 'joe' in der Map vorkommt.
-* <code>for (var user in yearOfUser.keys())</code> Die Methode keys() liefert eine Liste der Schlüssel der Map yearOfUser. Die Schleife durchläuft also alle Schlüssel der Map, d. h. die Variable 'user' bekommt der Reihe nach alle Schlüssel zugewiesen.
+* <code>for (var user in yearOfUser.keys)</code> Das Attribut <code>keys</code> liefert eine Liste der Schlüssel der Map yearOfUser. Die Schleife durchläuft also alle Schlüssel der Map, d. h. die Variable 'user' bekommt der Reihe nach alle Schlüssel zugewiesen.
 * <code>final year = yearOfUser[user];</code> Es wird das Geburtsjahr des Benutzers aus der Map geholt.
 
 = Menge (Set) =

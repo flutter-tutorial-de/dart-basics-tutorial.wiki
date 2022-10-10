@@ -120,7 +120,6 @@ Beispiel:
 </pre>
 Ist der Funktionsergebnistyp <code>void</code>, steht keine Formel nach dem return. Eine solche Funktion braucht am Ende kein <code>return</code>, das wird automatisch ergänzt.
 
-<pre>
 Beispiel:
 <pre>void gewinn(int zahl){
   if (zahl < 6){
@@ -237,7 +236,7 @@ Es kommt vor, dass eine Funktion viele Parameter hat, die beim Aufruf nicht unte
 
 '''Funktionsaufruf:''': Hier wird vor jedem benannten Parameter der Name des Parameters angegeben. Die Reihenfolge ist nicht wichtig.
 
-<pre>void drucke(String ort, { String postleitzahl, String land = 'D'}){
+<pre>void drucke(String ort, { required String postleitzahl, String land = 'D'}){
   print("$land-$postleitzahl $ort");
 }
 void main(){
@@ -250,6 +249,7 @@ void main(){
 * Der Quellcode wird durch benannte Parameter wesentlich besser lesbar.
 * Benannte Parameter können beim Aufruf auch weggelassen werden, sind also automatisch optional.
 * Die Reihenfolge im Aufruf ist egal.
+* Wenn ein benannter Parameter keine Vorbelegung hat, muss ein <code>required</code> davor angegeben werden.
 
 == Mischen von optionalen und benannten Parametern ==
 

@@ -102,10 +102,10 @@ Hier wird mit einer speziellen Notation die Suche beschrieben.
 }</pre>
 * Zuerst wird ein mehrzeiliger Text definiert mit dem Namen heap.
 * <code>final regExp = RegExp(r'^(\d+),(\w+)$');</code> definiert den regulären Ausdruck. Da der Gegenstrich '\' Teil der Suchsprache ist, wird ein "roher" String mit Präfix 'r' verwendet.
-* <code>\d+</code> Bedeutung der Suchsprache:
+* Bedeutung der Suchsprache:
 ** ^: bezeichnet den Stringanfang.
 ** \d: sucht nach einer Dezimalziffer.
-** \d+: bedeutet eine nichtleere Folge von Dezimalziffern.
+** \d+: bedeutet eine nichtleere Folge von Dezimalziffern, also mindestens eine Ziffer.
 ** \w: sucht nach Wortzeichen. Unter Wortzeichen versteht man die Buchstaben 'a' bis 'z' und 'A' bis 'Z', die Dezimalziffern '0' bis '9' sowie den Unterstrich.
 ** \w+: bezeichnet eine nichtleere Folge von Wortzeichen.
 ** Die runden Klammern gruppieren den gefundenen Teilstring. Die Gruppen können dann später abgefragt werden. Gruppe1 ist also eine Dezimalzahl (evt. mit mehreren Ziffern), Gruppe2 ist ein Wort.

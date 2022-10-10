@@ -97,7 +97,7 @@ Ausgabe einer Schlangenlinie, genauer gesagt die Ausgabe von Strings, die eine S
 
 <pre>void main() {
   for (var count=1; count <= 30; count++){
-    String line;
+    String line = '';
     switch(count % 10) {
     case 0:
       line = '<';

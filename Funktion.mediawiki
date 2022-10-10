@@ -15,7 +15,7 @@ Weitere Vorteile:
 * schlecht lesbar, ohne Funktion: v = 4 / 3 * 3.14 * 6371 * 6371 * 6371
 * gut lesbar, mit Funktion: 
 <pre>double kugelvolumen(double r) => 4 / 3 * 3.14 * r * r * r;
-volumenErde = kugelVolumen(6371);
+final volumenErde = kugelVolumen(6371);
 </pre>
 Obwohl die zweite Variante mehr Platz braucht, ist sie auf einen Blick erfassbar, die erste dagegen eher nicht.
 

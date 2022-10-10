@@ -21,14 +21,17 @@ Beispiel 2:
   final element2 = users[1];
   print('Anzahl: $userCount Elemente: $element1 $element2');
   print('Benutzer ' + (users.isEmpty() ? 'nicht ' : '') + 'vorhanden');
+  users[0] = 'charly';
+  print(users);
 }
 </pre>
 * Erst wird eine Liste namens users definiert, die leer ist (kein Element zwischen den eckigen Klammern). Der Datentyp wird als String festgelegt.
 * Dann werden zwei Elemente eingetragen. Das geschieht nicht durch Zuweisung, sondern durch die Methode add(). Eine Methode ist eine Art Funktion, die mittels '.' an den Variablennamen users angehängt wird und die Variable in diesem Fall ändert. Näheres in Kapitel [[Klasse]].
 * <code>users.length</code> Mit dem Attribut length wird die Anzahl der Elemente in der Liste users abgefragt.
-* <code>users[0]</code> Liefert das Element mit Positionsnummer 0, das erste Element.
-* <code>users[1]</code> Liefert das Element mit Positionsnummer 1, das zweite Element.
+* <code>users[0]</code> Liefert das Element mit Index 0, das erste Element.
+* <code>users[1]</code> Liefert das Element mit Index 1, das zweite Element.
 * <code>users.isEmpty() ? 'nicht ' : ''</code> Prüfung, ob Liste leer ist.
+* <code>users[0] = "charly";</code> Elemente in der Liste können geändert werden.
 Dem ganz aufmerksamen Leser wird auffallen, dass die Liste mit <code>final users</code> als unveränderlich markiert ist, 
 aber dann problemlos geändert werden kann: die Variable ist ja ein Container, und der Container (als Behälter) wird nicht geändert, sondern nur der Inhalt.
 
@@ -43,6 +46,13 @@ Für Listen gibt es eine spezielle '''for'''-Anweisung:
 }
 </pre>
 * <code>for (var element in [2, 4, 6, 8])</code> erzeugt eine Variable namens element, die im Schleifenblock nacheinander die Wert aus der Liste, also 2, 4, 6 und 8 annimmt.
+
+== Strings sind spezielle Listen ==
+Der Datentyp String ist eine spezielle Liste von Zeichen: Viele Methoden/Attribute, die es bei Listen gibt, gibt es auch bei Strings:
+* <code>"abc".length</code> ist die Anzahl Zeichen, hier also 3.
+* "Jippi"[2] liefert "p" (das (2+1).te Zeichen.
+* Strings sind nicht änderbar, also funktioniert s.add() nicht.
+* Die Listen-for-Schleife geht nicht bei Strings.
 
 = Map =
 

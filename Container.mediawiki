@@ -32,6 +32,8 @@ Beispiel 2:
 * <code>users[1]</code> Liefert das Element mit Index 1, das zweite Element.
 * <code>users.isEmpty ? 'nicht ' : ''</code> Prüfung, ob Liste leer ist. Wenn ja wird "nicht ", sonst "" abgeliefert.
 * <code>users[0] = "charly";</code> Elemente in der Liste können geändert werden.
+* <code>users.contains("charly");</code> Test, ob "charly" in der Liste ist.
+
 Dem ganz aufmerksamen Leser wird auffallen, dass die Liste mit <code>final users</code> als unveränderlich markiert ist, 
 aber dann problemlos geändert werden kann: die Variable ist ja ein Container, und der Container (als Behälter) wird nicht geändert, sondern nur der Inhalt.
 
